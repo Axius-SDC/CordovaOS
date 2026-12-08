@@ -42,10 +42,10 @@ CIVIL = f'{SDC4}i-civil000000000000000001'
 HEALTH = f'{SDC4}i-health00000000000000001'
 EMPLOY = f'{SDC4}i-employ00000000000000001'
 BIZ = f'{SDC4}i-biz00000000000000000001'
-DM_CIVIL = f'{SDC4}dm-etkbxubkngv0v81yvqz77xrs'
-DM_HEALTH = f'{SDC4}dm-dcsd8bxr8a6lzcptwwyms44t'
-DM_EMPLOY = f'{SDC4}dm-v1v3f0pe0y9hhcplq271zh5i'
-DM_BIZ = f'{SDC4}dm-nb7gtyimcusmritzx0o0x40o'
+DM_CIVIL = f'{SDC4}dm-k1xp40lysir74t23pq1963na'
+DM_HEALTH = f'{SDC4}dm-j42v6g5ybulq3yevh6dghfc0'
+DM_EMPLOY = f'{SDC4}dm-y2qrp3i3nzx8frh5htwdhcs0'
+DM_BIZ = f'{SDC4}dm-tw3m79gsi8d0c5fpd0ub3ytt'
 
 
 def client():
@@ -59,11 +59,11 @@ def client():
                 {'inst': HEALTH, 'label': 'Medical Record Number', 'v': 'MRN-000001'},
                 {'inst': EMPLOY, 'label': 'Employee Occupation', 'v': 'Deckhand'},
                 {'inst': BIZ, 'label': 'Organization Name', 'v': 'Cordova Shipping'}],
-        values=[{'a': CIVIL, 'la': 'National ID (CID)', 'mc': f'{SDC4}mc-nj7s1gk45tfgyooxpz0qaha3', 'v': 'COR-AL01-271845'},
-                {'a': HEALTH, 'la': 'National ID (CID)', 'mc': f'{SDC4}mc-nj7s1gk45tfgyooxpz0qaha3', 'v': 'COR-AL01-271845'},
-                {'a': BIZ, 'la': 'Business Registry Number', 'mc': f'{SDC4}mc-l8f0m7op4xhrxqy1jrnvbuly', 'v': 'BIZ-000573'},
-                {'a': EMPLOY, 'la': 'Business Registry Number', 'mc': f'{SDC4}mc-l8f0m7op4xhrxqy1jrnvbuly', 'v': 'BIZ-000573'},
-                {'a': CIVIL, 'la': 'City', 'mc': f'{SDC4}mc-atdtdfzruh7tya0iv5cz365l', 'v': 'Campoluz'}],
+        values=[{'a': CIVIL, 'la': 'National ID (CID)', 'mc': f'{SDC4}mc-fqp0tz4huaky1x4ube9aqoij', 'v': 'COR-AL01-271845'},
+                {'a': HEALTH, 'la': 'National ID (CID)', 'mc': f'{SDC4}mc-fqp0tz4huaky1x4ube9aqoij', 'v': 'COR-AL01-271845'},
+                {'a': BIZ, 'la': 'Business Registry Number', 'mc': f'{SDC4}mc-sw5pnp15ao9u4wgxhuwl5psl', 'v': 'BIZ-000573'},
+                {'a': EMPLOY, 'la': 'Business Registry Number', 'mc': f'{SDC4}mc-sw5pnp15ao9u4wgxhuwl5psl', 'v': 'BIZ-000573'},
+                {'a': CIVIL, 'la': 'City', 'mc': f'{SDC4}mc-hwhzdmk0gg8aytjiisot0aml', 'v': 'Campoluz'}],
         parties=[],
     )
 
@@ -75,7 +75,7 @@ class EntityGraphTests(SimpleTestCase):
         by = {n['iri']: n for n in g['nodes'] if n['type'] == 'record'}
         self.assertEqual(set(by), {CIVIL, HEALTH, EMPLOY, BIZ})
         self.assertEqual(by[CIVIL]['title'], 'Carlos Mendoza')
-        self.assertEqual(by[CIVIL]['console_url'], '/console/instance/etkbxubkngv0v81yvqz77xrs/i-civil000000000000000001/')
+        self.assertEqual(by[CIVIL]['console_url'], '/console/instance/k1xp40lysir74t23pq1963na/i-civil000000000000000001/')
         self.assertEqual(by[HEALTH]['status'], 'invalid')
         self.assertEqual(by[BIZ]['workbench_url'],
                          'http://wb.example:7200/graphs-visualizations?uri=' + BIZ.replace(':', '%3A').replace('/', '%2F'))
@@ -107,7 +107,7 @@ class EntityGraphTests(SimpleTestCase):
         for comps in eg.JOIN_KEYS.values():
             for ct in comps:
                 self.assertIn(f'/dm/v_{ct}_civil000000000000000001>', value_query)   # the reifier of the component in the record
-        self.assertNotIn('v_kv5qqs3o4jwcwz9javgw1pzh_', value_query)  # Province has three values: not a join
+        self.assertNotIn('v_zbtauckr6lu51mrs65dw0t0u_', value_query)  # Province has three values: not a join
 
     def test_a_record_the_store_cannot_describe_still_counts(self):
         ghost = f'{SDC4}i-ghost0000000000000000001'

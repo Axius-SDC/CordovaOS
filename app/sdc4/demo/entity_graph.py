@@ -38,15 +38,15 @@ RECORD_VAR = re.compile(r'inst(_\d+)?')
 #: record by the same number.
 JOIN_KEYS: Dict[str, Dict[str, str]] = {
     'person': {
-        'nj7s1gk45tfgyooxpz0qaha3': 'National ID (CID)',
+        'fqp0tz4huaky1x4ube9aqoij': 'National ID (CID)',
     },
     'business': {
-        'l8f0m7op4xhrxqy1jrnvbuly': 'Business Registry Number',
-        'hcfz6urx5c2ayvt8npjl0t4l': 'Source Record ID',
+        'sw5pnp15ao9u4wgxhuwl5psl': 'Business Registry Number',
+        'gmdnx7r45emyry9v5dh7k5pq': 'Source Record ID',
     },
     'place': {
-        'ncxxt7wgs7soxw7kbmapxvg3': 'Address (Line 1)',
-        'atdtdfzruh7tya0iv5cz365l': 'City',
+        'uolciu8znbc6w3uztej9q5za': 'Address (Line 1)',
+        'hwhzdmk0gg8aytjiisot0aml': 'City',
     },
 }
 
@@ -57,16 +57,16 @@ PARTY_REF_PREFIX = 'urn:cordova:brn:'
 #: Which components name a record on screen, per data model. First present wins,
 #: several are joined with a space (given name + surname).
 TITLE_LABELS: Dict[str, List[List[str]]] = {
-    'etkbxubkngv0v81yvqz77xrs': [['Given Name (Person)', 'Surname (Person)'], ['National ID (CID)']],   # Civil Registry
-    'sokc3go551qsp4s72lo6ys9c': [['Certificate Number']],                                               # Vital Statistics
-    'dcsd8bxr8a6lzcptwwyms44t': [['Medical Record Number'], ['National ID (CID)']],                      # Healthcare
-    'mtwtwhn0csuhbw56sjx01ol8': [['Student ID'], ['National ID (CID)']],                                 # Education
-    'v1v3f0pe0y9hhcplq271zh5i': [['Employee Occupation'], ['National ID (CID)']],                        # Employment
-    'apc16uwrj02wgitw7ji1utng': [['Filing ID']],                                                         # Tax and Revenue
-    'nb7gtyimcusmritzx0o0x40o': [['Organization Name'], ['Business Registry Number']],                   # Business Registry
-    'goc13fg5a97ghcqv64h782af': [['Parcel Number'], ['Address (Line 1)']],                               # Property Registry
-    'v42afzhs22bvschuo56rdpzi': [['Vessel Name', 'Port Call ID'], ['Vessel Name']],                      # Maritime
-    'zdhuex1xwf8s5niriw878e0o': [['Activity Identification']],                                          # Law Enforcement
+    'k1xp40lysir74t23pq1963na': [['Given Name (Person)', 'Surname (Person)'], ['National ID (CID)']],   # Civil Registry
+    'emwvuplhtcl3dek5lhyg9reh': [['Certificate Number']],                                               # Vital Statistics
+    'j42v6g5ybulq3yevh6dghfc0': [['Medical Record Number'], ['National ID (CID)']],                      # Healthcare
+    'of8ciqg8afcfh43eshxctfwj': [['Student ID'], ['National ID (CID)']],                                 # Education
+    'y2qrp3i3nzx8frh5htwdhcs0': [['Employee Occupation'], ['National ID (CID)']],                        # Employment
+    'h4pz085y24mzgphwjm59b0te': [['Filing ID']],                                                         # Tax and Revenue
+    'tw3m79gsi8d0c5fpd0ub3ytt': [['Organization Name'], ['Business Registry Number']],                   # Business Registry
+    'n0clpyvvhh7pjzhgc9n0lufc': [['Parcel Number'], ['Address (Line 1)']],                               # Property Registry
+    'tkjpku2zg8h2mvkrucifoirc': [['Vessel Name', 'Port Call ID'], ['Vessel Name']],                      # Maritime
+    'snzixcq8onhus4y95ib32wup': [['Activity Identification']],                                          # Law Enforcement
 }
 
 MAX_RECORDS = 150

@@ -21,7 +21,7 @@ def test_paths_resolve_by_label_and_ambiguity_is_refused():
     s = _by_title("Healthcare Record")
     assert s.cluster("Patient Record").startswith("ms-")
     comp, adapter = s.leaf("Patient Record/National ID (CID)")
-    assert comp == "ms-nj7s1gk45tfgyooxpz0qaha3" and adapter.startswith("ms-")   # the kept Cordova CID, its adapter minted per model
+    assert comp == "ms-fqp0tz4huaky1x4ube9aqoij" and adapter.startswith("ms-")   # the kept Cordova CID, its adapter minted per model
     assert s.enums("Encounter/Encounter Status")[:2] == ["planned", "arrived"]
     assert s.units("Vital Signs Panel/Body Temperature") == "Temperature (SI - Metric)"
     assert s.temporal_kinds("Condition/Onset Date") == ["xdtemporal-datetime"]
@@ -42,8 +42,8 @@ def test_paths_resolve_by_label_and_ambiguity_is_refused():
 
 def test_a_component_keeps_one_adapter_across_the_sub_records_that_compose_it():
     v = _by_title("Vital Statistics Record")
-    hits = {(comp, adapter) for p, comp, adapter in v.paths if comp == "nj7s1gk45tfgyooxpz0qaha3"}
-    assert len(hits) == 1 and len([p for p, comp, a in v.paths if comp == "nj7s1gk45tfgyooxpz0qaha3"]) == 4
+    hits = {(comp, adapter) for p, comp, adapter in v.paths if comp == "fqp0tz4huaky1x4ube9aqoij"}
+    assert len(hits) == 1 and len([p for p, comp, a in v.paths if comp == "fqp0tz4huaky1x4ube9aqoij"]) == 4
     assert v.leaf("Birth Record/National ID (CID)") == v.leaf("Death Record/National ID (CID)")
 
 
@@ -53,7 +53,7 @@ def test_every_model_has_a_governed_record_and_a_bound_workflow():
         if not m:
             continue
         s = Schema.for_dm(m.group(1))
-        assert s.label[s.dm].endswith(("4.4.0", "4.4.2")), s.label[s.dm]   # a model's title carries the release that last revised it
+        assert s.label[s.dm].endswith("4.5.0"), s.label[s.dm]   # a model's title carries the release that last revised it
         assert s.states(), s.label[s.dm]
         data = [p for p, comp, a in s.paths if len(p) == 1 and s.base.get(comp) == "ClusterType"]
         assert data and data[0][0].endswith("Governed Record"), (s.label[s.dm], data)

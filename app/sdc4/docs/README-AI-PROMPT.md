@@ -45,14 +45,14 @@ When using this template with an AI assistant, instruct it to:
 | Label | Type | CT ID | Constraints |
 |-------|------|-------|-------------|
 | **Civil Registry Record** | Cluster | `bgjt4mvgvkxcn6hurg37u21b` | 11 components; 3 sub-cluster(s) |
-|   National ID (CID) | XdString | `nj7s1gk45tfgyooxpz0qaha3` | exactLen=16; pattern=`COR-(AL|BR|CE)0[1-3]-[0-9]{6}` |
+|   National ID (CID) | XdString | `fqp0tz4huaky1x4ube9aqoij` | exactLen=16; pattern=`COR-(AL|BR|CE)0[1-3]-[0-9]{6}` |
 |   Country of Birth | XdString | `cfg2l8ym4ve833ritrxu765t` | minLen=1; maxLen=200 |
 |   Given Name (Person) | XdString | `kfyzf8u8gdafcpt5kfh2qg3q` | minLen=1; maxLen=100 |
 |   Middle Name (Person) | XdString | `oit0ueglhjfcyq80z22kl2z3` | minLen=1; maxLen=100 |
 |   Surname (Person) | XdString | `v8jgjo2sml12jo7zrb8swoxi` | minLen=1; maxLen=100 |
-|   City | XdToken | `atdtdfzruh7tya0iv5cz365l` | 9 enum(s) |
+|   City | XdToken | `hwhzdmk0gg8aytjiisot0aml` | 9 enum(s) |
 |   Marital Status (Cordova) | XdToken | `vjfgimlbb90ds2xg55tfn941` | 5 enum(s) |
-|   Province | XdToken | `kv5qqs3o4jwcwz9javgw1pzh` | 3 enum(s) |
+|   Province | XdToken | `zbtauckr6lu51mrs65dw0t0u` | 3 enum(s) |
 |   Gender Identity | XdToken | `cymq16em5zb20whgtfzki6n5` | 9 enum(s) |
 |   Sex | XdToken | `mw9qdn71urog8egjbp5t3y00` | 4 enum(s) |
 |   Birth Date | XdTemporal | `g3k6bj8su3rvkszg2700dhyh` | -- |
@@ -63,8 +63,8 @@ When using this template with an AI assistant, instruct it to:
 |   **Current Address** | Cluster | `ytctcqbr30kxsmvx4jk7lae2` | 4 components |
 |     Address (Line 1) | XdString | `l338k7nlvnq2am0owa19yxfc` | maxLen=200 |
 |     Address (Line 2) | XdString | `ek5h6dsqpd9kz0l4mcckmxpt` | maxLen=200 |
-|     City | XdToken | `atdtdfzruh7tya0iv5cz365l` | 9 enum(s) |
-|     Province | XdToken | `kv5qqs3o4jwcwz9javgw1pzh` | 3 enum(s) |
+|     City | XdToken | `hwhzdmk0gg8aytjiisot0aml` | 9 enum(s) |
+|     Province | XdToken | `zbtauckr6lu51mrs65dw0t0u` | 3 enum(s) |
 |   **Family Relationships** | Cluster | `l9k2fmlc5vn477r3kpi1ufal` | 1 assert(s); 3 components |
 |     Relationship Type | XdToken | `be9apjt8mvjjv86qzycorcjl` | 7 enum(s) |
 |     Relationship End Date | XdTemporal | `o7vjxwswi0pxo543hq504jjx` | -- |

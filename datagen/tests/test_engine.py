@@ -89,7 +89,7 @@ def _every_leaf(t: Template):
 
 
 @pytest.mark.parametrize("title", sorted(MODELS))
-def test_every_model_fills_every_leaf_and_validates_except_the_one_stated_absence(title):
+def test_every_model_fills_every_leaf_and_validates_with_the_one_stated_absence(title):
     ct = MODELS[title]["ct_id"]
     t = Template.for_dm(ct)
     vals, ev_path = _every_leaf(t)
@@ -99,8 +99,9 @@ def test_every_model_fills_every_leaf_and_validates_except_the_one_stated_absenc
                      audit={"system_id": "urn:cordova:system:x", "user": "Cordova System"}, attestation={"reason": "Test", "committer": "Registrar", "pending": False})
     assert "_PH_" not in xml
     errors = [str(e) for e in _schema(ct).iter_errors(xml)]
-    assert len(errors) == 1, (title, errors[:3])   # exactly the Exceptional Value in place of a required value: invalid on purpose
-    assert "-value" in errors[0], errors[0]
+    # 4.5.0: every model is published so an Exceptional Value can stand in place of a value (SDCStudio 4.24.0), so
+    # the stated absence is valid. Before 4.5.0 it was the one error, a required value missing.
+    assert errors == [], (title, errors[:3])
     assert "<ev-name>Asked but Unknown</ev-name>" in xml
     # without the absence, valid
     units = t.schema.units_enums(ev_path)
