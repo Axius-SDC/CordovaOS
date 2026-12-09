@@ -15,9 +15,9 @@ PREFIX dc:   <http://purl.org/dc/elements/1.1/>
 SELECT ?category ?detail_label ?detail_value ?inst ?inst_2
 WHERE {
   {
-    ?brn_reifier rdf:reifies <<sdc4:mc-l8f0m7op4xhrxqy1jrnvbuly ?vpBrn "BIZ-000847">> ;
+    ?brn_reifier rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?vpBrn "BIZ-000847">> ;
                  sdc4:inInstance ?biz_inst ;
-                 sdc4:inDataModel sdc4:dm-nb7gtyimcusmritzx0o0x40o .
+                 sdc4:inDataModel sdc4:dm-tw3m79gsi8d0c5fpd0ub3ytt .
     ?comp_reifier sdc4:inInstance ?biz_inst ;
                   rdfs:label ?detail_label ;
                   rdf:reifies <<?mcComp ?vpComp ?detail_value>> .
@@ -30,17 +30,17 @@ WHERE {
     # the BIND is not a barrier in front of the education join.
     {
       SELECT ?biz_inst2 (STR(?loc_name) AS ?inst_city) WHERE {
-        ?brn_reifier2 rdf:reifies <<sdc4:mc-l8f0m7op4xhrxqy1jrnvbuly ?vpBrn2 "BIZ-000847">> ;
+        ?brn_reifier2 rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?vpBrn2 "BIZ-000847">> ;
                       sdc4:inInstance ?biz_inst2 ;
-                      sdc4:inDataModel sdc4:dm-nb7gtyimcusmritzx0o0x40o .
+                      sdc4:inDataModel sdc4:dm-tw3m79gsi8d0c5fpd0ub3ytt .
         ?biz_loc_reifier sdc4:inInstance ?biz_inst2 ;
                          rdfs:label "Location Name" ;
-                         rdf:reifies <<sdc4:mc-ouramzsx8f7nis27vjj265l9 ?vpBizLoc ?loc_name>> .
+                         rdf:reifies <<sdc4:mc-jd577x6y151dm9v161efnq0c ?vpBizLoc ?loc_name>> .
       }
     }
-    ?edu_city_reifier rdf:reifies <<sdc4:mc-atdtdfzruh7tya0iv5cz365l ?vpEduCity ?inst_city>> ;
+    ?edu_city_reifier rdf:reifies <<sdc4:mc-hwhzdmk0gg8aytjiisot0aml ?vpEduCity ?inst_city>> ;
                       sdc4:inInstance ?edu_inst ;
-                      sdc4:inDataModel sdc4:dm-mtwtwhn0csuhbw56sjx01ol8 .
+                      sdc4:inDataModel sdc4:dm-of8ciqg8afcfh43eshxctfwj .
     ?edu_comp sdc4:inInstance ?edu_inst ;
               rdfs:label ?detail_label ;
               rdf:reifies <<?mcEdu ?vpEdu ?detail_value>> .

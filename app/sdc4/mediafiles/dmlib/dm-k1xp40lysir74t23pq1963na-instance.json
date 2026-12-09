@@ -1,0 +1,1300 @@
+{
+  "@context": "https://semanticdatacharter.com/ns/sdc4/",
+  "dm_id": "k1xp40lysir74t23pq1963na",
+  "dm_type": "dm-k1xp40lysir74t23pq1963na",
+  "metadata": {
+    "dm_language": "en-US",
+    "dm_label": "Civil Registry 4.5.0",
+    "dm_encoding": "utf-8",
+    "instance_id": "smc2ed7dx161r2neb41ssjbm",
+    "instance_version": "1.0",
+    "creation_timestamp": "2026-12-08T18:20:26.599028",
+    "current_state": ""
+  },
+  "data": {
+    "component_id": "cf1lky0vf69x46dr5xy6lrv1",
+    "label": "Civil Registry Governed Record",
+    "type": "Cluster",
+    "description": "A civil registry record. The governed record: the data cluster, the PROV activity and agent and the audit event from the ProvGov library by identifier, and the digital signature proof. Members: Civil Registry Record; prov-activity (Provgov); prov-agent (Provgov); audit-event (Provgov); Digital Signature Proof.",
+    "items": [
+      {
+        "component_id": "gug5dhtqfv7exbgmm2raxpkq",
+        "label": "Digital Signature Proof",
+        "type": "XdFile",
+        "description": "Cryptographic proof of attestation (digital signature)",
+        "value": "/path/to/sample/file.txt"
+      },
+      {
+        "component_id": "xdi5zn4v7qusx3sxuevhn0pz",
+        "label": "Audit Event",
+        "type": "Cluster",
+        "description": "A logged access or custody event as data: what was done, by whom, on what, with what outcome and for what purpose. The audit-only case of sdc5 issue 002; state-changing operations are workflow transitions.",
+        "items": [
+          {
+            "component_id": "lbz0n3t5ggbamot6ktib1vd0",
+            "label": "Audit Agent Reference",
+            "type": "XdString",
+            "description": "The acting agent (FHIR AuditEvent.agent.who). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "dl72d4nnlio02iw0arfyf8b8",
+            "label": "Audit Entity Reference",
+            "type": "XdString",
+            "description": "The entity the event concerns (FHIR AuditEvent.entity.what). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "wajedlimje6qywslsmgjf7yu",
+            "label": "Audit Event Identifier",
+            "type": "XdString",
+            "description": "The identifier of the audit event.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "qu30uaogycv7p18tb58alubk",
+            "label": "Data Subject Reference",
+            "type": "XdString",
+            "description": "The data subject or patient the event concerns (FHIR AuditEvent.patient; SDC DM.subject). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lgam25khvx0jgajxrp2nc5mv",
+            "label": "On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The party on whose behalf the agent acted (FHIR agent.onBehalfOf; prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "cdbzc0blnnj8q2bjxrk5zz5c",
+            "label": "System Identifier",
+            "type": "XdString",
+            "description": "The system that handled the item (FHIR AuditEvent.source.observer; SDC AuditType.system-id).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "eh0rrl3vu0lppj2gsx75bdz2",
+            "label": "System Location Name",
+            "type": "XdString",
+            "description": "The site or facility that handled the item (FHIR AuditEvent.agent.location; prov:atLocation).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "o77vwg7rktjazt7tdxhx7juk",
+            "label": "Audit Event Action",
+            "type": "XdToken",
+            "description": "The operation performed in a logged access event (FHIR AuditEvent.action). Read and Execute change no state and are audit facts, not workflow moves.",
+            "value": "D",
+            "constraints": {
+              "enumerations": [
+                "C",
+                "R",
+                "U",
+                "D",
+                "E"
+              ]
+            }
+          },
+          {
+            "component_id": "orfh3fk40nv9ofmsosafgp1v",
+            "label": "Audit Event Outcome",
+            "type": "XdToken",
+            "description": "The result of an audited event (FHIR AuditEvent.outcome).",
+            "value": "4",
+            "constraints": {
+              "enumerations": [
+                "0",
+                "4",
+                "8",
+                "12"
+              ]
+            }
+          },
+          {
+            "component_id": "x5axon2x8uymw61i9npwjry9",
+            "label": "Confidentiality",
+            "type": "XdToken",
+            "description": "The level of protection the information requires (HL7 v3 Confidentiality). At assembly the value populates a component's act tag.",
+            "value": "N",
+            "constraints": {
+              "enumerations": [
+                "U",
+                "L",
+                "M",
+                "N",
+                "R",
+                "V"
+              ]
+            }
+          },
+          {
+            "component_id": "z8khthbfgqvxxc6jkp6r9mdl",
+            "label": "Provenance Agent Type",
+            "type": "XdToken",
+            "description": "The functional role of an agent in an activity (FHIR Provenance.agent.type).",
+            "value": "performer",
+            "constraints": {
+              "enumerations": [
+                "enterer",
+                "performer",
+                "author",
+                "editor",
+                "verifier",
+                "legal",
+                "attester",
+                "informant",
+                "custodian",
+                "transmitter",
+                "assembler",
+                "transformer",
+                "composer"
+              ]
+            }
+          },
+          {
+            "component_id": "q1dmrnj9tdcoxcvjd0348mpr",
+            "label": "Purpose of Use",
+            "type": "XdToken",
+            "description": "Why the information was used (HL7 v3 ActReason purpose of use). Activity context, not an access-control tag.",
+            "value": "CLINTRCH",
+            "constraints": {
+              "enumerations": [
+                "TREAT",
+                "ETREAT",
+                "COC",
+                "HPAYMT",
+                "HOPERAT",
+                "HRESCH",
+                "CLINTRCH",
+                "PUBHLTH",
+                "PATRQT",
+                "HLEGAL",
+                "HMARKT"
+              ]
+            }
+          },
+          {
+            "component_id": "xhwniq5a43lg0f3e8yu7bydv",
+            "label": "Audit Recorded At",
+            "type": "XdTemporal",
+            "description": "When the audit event was recorded (FHIR AuditEvent.recorded).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "zwpg88z524e0lfts495frw06",
+        "label": "Civil Registry Record",
+        "type": "Cluster",
+        "description": "A resident of the Republic of Cordova as the civil registry holds them: the national ID, the Default person demographics (name, birth date, administrative gender, language, country) by identifier, gender identity (NIEM), the Default contact point, the Cordova address, marital status (HL7 v3, Default) and family relationships. Members: National ID (CID); person-demographics (Default); hs-person-gender-identity-code (NIEM); contact-point (Default); Address (Cordova); marital-status (Default); Family Relationship.",
+        "items": [
+          {
+            "component_id": "fqp0tz4huaky1x4ube9aqoij",
+            "label": "National ID (CID)",
+            "type": "XdString",
+            "description": "Cordova National Identity Number. Format: COR-PPCC-NNNNNN where PP is the two-letter province code (AL=Aldara, BR=Brevina, CE=Celara), CC is the two-digit city code (01-03), and NNNNNN is a six-digit sequence number. Issued at birth or naturalization. Required for all government transactions.",
+            "value": "DefaultString"
+          },
+          {
+            "component_id": "zpl6u6qj9mbjvxartbaed049",
+            "label": "Person Gender Identity Code",
+            "type": "XdToken",
+            "description": "A gender of a person's identity. The cultural meanings of patterns of behavior, experience, and personality that are labeled masculine or feminine. NIEM 6.0 hs:PersonGenderIdentityCode. Codes of hs:PersonGenderIdentityCodeSimpleType (9 values).",
+            "value": "Did not disclose",
+            "constraints": {
+              "enumerations": [
+                "Did not disclose",
+                "Female",
+                "Genderqueer/Gender Non-conforming",
+                "Intersex/Non-binary gender",
+                "Male",
+                "Transgender Female to Male (FTM)",
+                "Transgender General",
+                "Transgender Male to Female (MTF)",
+                "Unknown"
+              ]
+            }
+          },
+          {
+            "component_id": "kno6n8p7tg46oozbqkm1u3zk",
+            "label": "Marital Status",
+            "type": "XdToken",
+            "description": "The marital or civil status of a person, using the HL7 v3 MaritalStatus code system.",
+            "value": "T",
+            "constraints": {
+              "enumerations": [
+                "A",
+                "C",
+                "D",
+                "I",
+                "L",
+                "M",
+                "P",
+                "S",
+                "T",
+                "U",
+                "W"
+              ]
+            }
+          },
+          {
+            "component_id": "wrbyljeimvnd8v4th3x1dqha",
+            "label": "Address (Cordova)",
+            "type": "Cluster",
+            "description": "A postal address in the Republic of Cordova: the Default address lines and postal code by identifier, the Cordova city and province as the closed national lists. Members: address-line-1 (Default); address-line-2 (Default); City; Province; postal-code (Default).",
+            "items": [
+              {
+                "component_id": "uolciu8znbc6w3uztej9q5za",
+                "label": "Address (Line 1)",
+                "type": "XdString",
+                "description": "The first line of a street address: street number and name, or a post office box.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 200
+                }
+              },
+              {
+                "component_id": "f9pfpmznybrhl1qpjpevzuw1",
+                "label": "Address (Line 2)",
+                "type": "XdString",
+                "description": "The second line of a street address: apartment, suite, unit, building or floor, when the first line does not carry it.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 200
+                }
+              },
+              {
+                "component_id": "w6nfslk6scfpenoewq3eqnev",
+                "label": "Postal Code",
+                "type": "XdString",
+                "description": "The postal code of an address in any country, with no format constraint. Use US ZIP Code or Canada Postal Code where the format is known. ISO 19160-4 element 13.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 15
+                }
+              },
+              {
+                "component_id": "hwhzdmk0gg8aytjiisot0aml",
+                "label": "City",
+                "type": "XdToken",
+                "description": "One of the nine cities in the Republic of Cordova.",
+                "value": "Novaciudad",
+                "constraints": {
+                  "enumerations": [
+                    "Porto Sereno",
+                    "Vistamar",
+                    "Rioseco",
+                    "Campoluz",
+                    "Tierraverde",
+                    "Montecara",
+                    "Novaciudad",
+                    "Piedrasol",
+                    "Lagunavista"
+                  ]
+                }
+              },
+              {
+                "component_id": "zbtauckr6lu51mrs65dw0t0u",
+                "label": "Province",
+                "type": "XdToken",
+                "description": "One of the three provinces of the Republic of Cordova. Used across civil registry, property, tax, and all geographic records.",
+                "value": "Aldara",
+                "constraints": {
+                  "enumerations": [
+                    "Aldara",
+                    "Brevina",
+                    "Celara"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "component_id": "lsgw31cvaf6fahhpjjkp8jgf",
+            "label": "Contact Point",
+            "type": "Cluster",
+            "description": "Ways to reach a person or organization: phone, fax, email, website, and the method and use of the contact.",
+            "items": [
+              {
+                "component_id": "wriny2gz8aqcvffmfpwbompk",
+                "label": "Website URL",
+                "type": "XdLink",
+                "description": "The URL of a web page or online resource, such as an organization's website or a person's profile page.",
+                "value": "http://example.org/resource"
+              },
+              {
+                "component_id": "m3kg45siwbvy5vo386zxlm1i",
+                "label": "Email Address",
+                "type": "XdString",
+                "description": "An email address. The pattern requires a local part, an at sign and a domain with a dot; RFC 5321 limits the whole address to 254 characters.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 254
+                }
+              },
+              {
+                "component_id": "ol546gr9m1zb9gs7u1axsxy2",
+                "label": "Fax Number",
+                "type": "XdString",
+                "description": "A facsimile telephone number, optionally starting with a plus sign and country code, with digits, spaces, hyphens and parentheses allowed.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 20
+                }
+              },
+              {
+                "component_id": "z7rbrf0sayajokcyts6hgn77",
+                "label": "Phone Number",
+                "type": "XdString",
+                "description": "A telephone number, optionally starting with a plus sign and country code, with digits, spaces, hyphens and parentheses allowed.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 20
+                }
+              },
+              {
+                "component_id": "d7odwio85w8qjmmqv47hlwqf",
+                "label": "Contact Method",
+                "type": "XdToken",
+                "description": "The communication channel of a contact point.",
+                "value": "url",
+                "constraints": {
+                  "enumerations": [
+                    "phone",
+                    "fax",
+                    "email",
+                    "pager",
+                    "url",
+                    "sms",
+                    "other"
+                  ]
+                }
+              },
+              {
+                "component_id": "agwchlzmo8jdqns215uq2can",
+                "label": "Contact Use",
+                "type": "XdToken",
+                "description": "The purpose of a contact point.",
+                "value": "mobile",
+                "constraints": {
+                  "enumerations": [
+                    "home",
+                    "work",
+                    "temp",
+                    "old",
+                    "mobile"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "component_id": "wn4ljk3wb65gn55jy7lnce4b",
+            "label": "Family Relationship",
+            "type": "Cluster",
+            "description": "A family relationship recorded by the civil registry: the related person's national ID, the relationship to the subject (HL7 v3 RoleCode, Default) and the period it held. Members: National ID (CID); relationship-to-subject (Default); date-range (Default).",
+            "items": [
+              {
+                "component_id": "m311ypqz7cdyxi405xbawk10",
+                "label": "Relationship to Subject",
+                "type": "XdToken",
+                "description": "How a contact person is related to the subject of the record, from the HL7 v3 RoleCode personal relationship codes.",
+                "value": "DOMPART",
+                "constraints": {
+                  "enumerations": [
+                    "ONESELF",
+                    "SPS",
+                    "DOMPART",
+                    "PRN",
+                    "MTH",
+                    "FTH",
+                    "CHILD",
+                    "SIB",
+                    "GRPRN",
+                    "GRNDCHILD",
+                    "FAMMEMB",
+                    "GUARD",
+                    "CAREGIVER",
+                    "NOK",
+                    "ECON",
+                    "FRND",
+                    "NBOR",
+                    "ROOM"
+                  ]
+                }
+              },
+              {
+                "component_id": "nxiuv7e6yfeqkjnn1jo4aagb",
+                "label": "Date Range",
+                "type": "Cluster",
+                "description": "A period bounded by a start date and an end date.",
+                "items": [
+                  {
+                    "component_id": "itmu8xin6e1vxch30756p01u",
+                    "label": "Date Range End",
+                    "type": "XdTemporal",
+                    "description": "The last date of a period.",
+                    "value": "2024-01-01T00:00:00"
+                  },
+                  {
+                    "component_id": "pcon2g4gfrv41d8j2qu0p1mj",
+                    "label": "Date Range Start",
+                    "type": "XdTemporal",
+                    "description": "The first date of a period.",
+                    "value": "2024-01-01T00:00:00"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "component_id": "xi4dmklt25j27jfqlno580wk",
+            "label": "Person (Demographics)",
+            "type": "Cluster",
+            "description": "The demographic core of a person record: name, date of birth, administrative gender, language and country.",
+            "items": [
+              {
+                "component_id": "z9rwcfn0e4esjq6nx1m50rh1",
+                "label": "Administrative Gender",
+                "type": "XdToken",
+                "description": "The gender a person is recorded as for administrative purposes. Not clinical or biological sex; see Sex (Recorded).",
+                "value": "unknown",
+                "constraints": {
+                  "enumerations": [
+                    "male",
+                    "female",
+                    "other",
+                    "unknown"
+                  ]
+                }
+              },
+              {
+                "component_id": "ebi15sjp9r9dqy5we7x9ab5t",
+                "label": "Country Code ISO 3166",
+                "type": "XdToken",
+                "description": "The ISO 3166-1 alpha-2 code of a country or territory: the complete list of 249 officially assigned codes. Each value is defined by its Wikidata entity.",
+                "value": "GE",
+                "constraints": {
+                  "enumerations": [
+                    "AD",
+                    "AE",
+                    "AF",
+                    "AG",
+                    "AI",
+                    "AL",
+                    "AM",
+                    "AO",
+                    "AQ",
+                    "AR",
+                    "AS",
+                    "AT",
+                    "AU",
+                    "AW",
+                    "AX",
+                    "AZ",
+                    "BA",
+                    "BB",
+                    "BD",
+                    "BE",
+                    "BF",
+                    "BG",
+                    "BH",
+                    "BI",
+                    "BJ",
+                    "BL",
+                    "BM",
+                    "BN",
+                    "BO",
+                    "BQ",
+                    "BR",
+                    "BS",
+                    "BT",
+                    "BV",
+                    "BW",
+                    "BY",
+                    "BZ",
+                    "CA",
+                    "CC",
+                    "CD",
+                    "CF",
+                    "CG",
+                    "CH",
+                    "CI",
+                    "CK",
+                    "CL",
+                    "CM",
+                    "CN",
+                    "CO",
+                    "CR",
+                    "CU",
+                    "CV",
+                    "CW",
+                    "CX",
+                    "CY",
+                    "CZ",
+                    "DE",
+                    "DJ",
+                    "DK",
+                    "DM",
+                    "DO",
+                    "DZ",
+                    "EC",
+                    "EE",
+                    "EG",
+                    "EH",
+                    "ER",
+                    "ES",
+                    "ET",
+                    "FI",
+                    "FJ",
+                    "FK",
+                    "FM",
+                    "FO",
+                    "FR",
+                    "GA",
+                    "GB",
+                    "GD",
+                    "GE",
+                    "GF",
+                    "GG",
+                    "GH",
+                    "GI",
+                    "GL",
+                    "GM",
+                    "GN",
+                    "GP",
+                    "GQ",
+                    "GR",
+                    "GS",
+                    "GT",
+                    "GU",
+                    "GW",
+                    "GY",
+                    "HK",
+                    "HM",
+                    "HN",
+                    "HR",
+                    "HT",
+                    "HU",
+                    "ID",
+                    "IE",
+                    "IL",
+                    "IM",
+                    "IN",
+                    "IO",
+                    "IQ",
+                    "IR",
+                    "IS",
+                    "IT",
+                    "JE",
+                    "JM",
+                    "JO",
+                    "JP",
+                    "KE",
+                    "KG",
+                    "KH",
+                    "KI",
+                    "KM",
+                    "KN",
+                    "KP",
+                    "KR",
+                    "KW",
+                    "KY",
+                    "KZ",
+                    "LA",
+                    "LB",
+                    "LC",
+                    "LI",
+                    "LK",
+                    "LR",
+                    "LS",
+                    "LT",
+                    "LU",
+                    "LV",
+                    "LY",
+                    "MA",
+                    "MC",
+                    "MD",
+                    "ME",
+                    "MF",
+                    "MG",
+                    "MH",
+                    "MK",
+                    "ML",
+                    "MM",
+                    "MN",
+                    "MO",
+                    "MP",
+                    "MQ",
+                    "MR",
+                    "MS",
+                    "MT",
+                    "MU",
+                    "MV",
+                    "MW",
+                    "MX",
+                    "MY",
+                    "MZ",
+                    "NA",
+                    "NC",
+                    "NE",
+                    "NF",
+                    "NG",
+                    "NI",
+                    "NL",
+                    "NO",
+                    "NP",
+                    "NR",
+                    "NU",
+                    "NZ",
+                    "OM",
+                    "PA",
+                    "PE",
+                    "PF",
+                    "PG",
+                    "PH",
+                    "PK",
+                    "PL",
+                    "PM",
+                    "PN",
+                    "PR",
+                    "PS",
+                    "PT",
+                    "PW",
+                    "PY",
+                    "QA",
+                    "RE",
+                    "RO",
+                    "RS",
+                    "RU",
+                    "RW",
+                    "SA",
+                    "SB",
+                    "SC",
+                    "SD",
+                    "SE",
+                    "SG",
+                    "SH",
+                    "SI",
+                    "SJ",
+                    "SK",
+                    "SL",
+                    "SM",
+                    "SN",
+                    "SO",
+                    "SR",
+                    "SS",
+                    "ST",
+                    "SV",
+                    "SX",
+                    "SY",
+                    "SZ",
+                    "TC",
+                    "TD",
+                    "TF",
+                    "TG",
+                    "TH",
+                    "TJ",
+                    "TK",
+                    "TL",
+                    "TM",
+                    "TN",
+                    "TO",
+                    "TR",
+                    "TT",
+                    "TV",
+                    "TW",
+                    "TZ",
+                    "UA",
+                    "UG",
+                    "UM",
+                    "US",
+                    "UY",
+                    "UZ",
+                    "VA",
+                    "VC",
+                    "VE",
+                    "VG",
+                    "VI",
+                    "VN",
+                    "VU",
+                    "WF",
+                    "WS",
+                    "YE",
+                    "YT",
+                    "ZA",
+                    "ZM",
+                    "ZW"
+                  ]
+                }
+              },
+              {
+                "component_id": "fbe3w5tmobd1xjin07zmieko",
+                "label": "Language Code",
+                "type": "XdToken",
+                "description": "The ISO 639-1 two-letter code of a language: the complete list of 184 codes, which are also the BCP 47 primary language subtags. Each value is defined by its Wikidata entity.",
+                "value": "zh",
+                "constraints": {
+                  "enumerations": [
+                    "aa",
+                    "ab",
+                    "ae",
+                    "af",
+                    "ak",
+                    "am",
+                    "an",
+                    "ar",
+                    "as",
+                    "av",
+                    "ay",
+                    "az",
+                    "ba",
+                    "be",
+                    "bg",
+                    "bi",
+                    "bm",
+                    "bn",
+                    "bo",
+                    "br",
+                    "bs",
+                    "ca",
+                    "ce",
+                    "ch",
+                    "co",
+                    "cr",
+                    "cs",
+                    "cu",
+                    "cv",
+                    "cy",
+                    "da",
+                    "de",
+                    "dv",
+                    "dz",
+                    "ee",
+                    "el",
+                    "en",
+                    "eo",
+                    "es",
+                    "et",
+                    "eu",
+                    "fa",
+                    "ff",
+                    "fi",
+                    "fj",
+                    "fo",
+                    "fr",
+                    "fy",
+                    "ga",
+                    "gd",
+                    "gl",
+                    "gn",
+                    "gu",
+                    "gv",
+                    "ha",
+                    "he",
+                    "hi",
+                    "ho",
+                    "hr",
+                    "ht",
+                    "hu",
+                    "hy",
+                    "hz",
+                    "ia",
+                    "id",
+                    "ie",
+                    "ig",
+                    "ii",
+                    "ik",
+                    "io",
+                    "is",
+                    "it",
+                    "iu",
+                    "ja",
+                    "jv",
+                    "ka",
+                    "kg",
+                    "ki",
+                    "kj",
+                    "kk",
+                    "kl",
+                    "km",
+                    "kn",
+                    "ko",
+                    "kr",
+                    "ks",
+                    "ku",
+                    "kv",
+                    "kw",
+                    "ky",
+                    "la",
+                    "lb",
+                    "lg",
+                    "li",
+                    "ln",
+                    "lo",
+                    "lt",
+                    "lu",
+                    "lv",
+                    "mg",
+                    "mh",
+                    "mi",
+                    "mk",
+                    "ml",
+                    "mn",
+                    "mr",
+                    "ms",
+                    "mt",
+                    "my",
+                    "na",
+                    "nb",
+                    "nd",
+                    "ne",
+                    "ng",
+                    "nl",
+                    "nn",
+                    "no",
+                    "nr",
+                    "nv",
+                    "ny",
+                    "oc",
+                    "oj",
+                    "om",
+                    "or",
+                    "os",
+                    "pa",
+                    "pi",
+                    "pl",
+                    "ps",
+                    "pt",
+                    "qu",
+                    "rm",
+                    "rn",
+                    "ro",
+                    "ru",
+                    "rw",
+                    "sa",
+                    "sc",
+                    "sd",
+                    "se",
+                    "sg",
+                    "sh",
+                    "si",
+                    "sk",
+                    "sl",
+                    "sm",
+                    "sn",
+                    "so",
+                    "sq",
+                    "sr",
+                    "ss",
+                    "st",
+                    "su",
+                    "sv",
+                    "sw",
+                    "ta",
+                    "te",
+                    "tg",
+                    "th",
+                    "ti",
+                    "tk",
+                    "tl",
+                    "tn",
+                    "to",
+                    "tr",
+                    "ts",
+                    "tt",
+                    "tw",
+                    "ty",
+                    "ug",
+                    "uk",
+                    "ur",
+                    "uz",
+                    "ve",
+                    "vi",
+                    "vo",
+                    "wa",
+                    "wo",
+                    "xh",
+                    "yi",
+                    "yo",
+                    "za",
+                    "zh",
+                    "zu"
+                  ]
+                }
+              },
+              {
+                "component_id": "r4mbb5xawenvjobtz3f7fh09",
+                "label": "Date of Birth",
+                "type": "XdTemporal",
+                "description": "The date a person was born.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "zg5ivimazcfmkqq0ihwd8u08",
+                "label": "Full Name (Person)",
+                "type": "Cluster",
+                "description": "The parts of a person's name and how the name is used.",
+                "items": [
+                  {
+                    "component_id": "vp4kqty0pkvoq74zmms5off6",
+                    "label": "Given Name (Person)",
+                    "type": "XdString",
+                    "description": "The name given to a person at birth or naming, distinguishing them from others in the same family. Also called first name or forename.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "min_length": 1,
+                      "max_length": 100
+                    }
+                  },
+                  {
+                    "component_id": "ls6agzlezyz259d70j9yu4ht",
+                    "label": "Middle Name (Person)",
+                    "type": "XdString",
+                    "description": "An additional given name, placed between the first given name and the surname.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "min_length": 1,
+                      "max_length": 100
+                    }
+                  },
+                  {
+                    "component_id": "y6gmu1he2x39q1vcaqml0w55",
+                    "label": "Name Prefix",
+                    "type": "XdString",
+                    "description": "An honorific or title placed before a person's name, such as Mr., Ms., Dr. or Prof.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 20
+                    }
+                  },
+                  {
+                    "component_id": "xqydb4thjw74jjn01wwh75nw",
+                    "label": "Name Suffix",
+                    "type": "XdString",
+                    "description": "A suffix placed after a person's name, such as Jr., Sr., III, PhD, MD or Esq.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 20
+                    }
+                  },
+                  {
+                    "component_id": "snis7881x2bvdkfcjtjsqllf",
+                    "label": "Surname (Person)",
+                    "type": "XdString",
+                    "description": "The family name of a person, shared with other members of the family. Also called last name or family name.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "min_length": 1,
+                      "max_length": 100
+                    }
+                  },
+                  {
+                    "component_id": "m3ds67as49k3pnem1cvyfojg",
+                    "label": "Name Use",
+                    "type": "XdToken",
+                    "description": "The purpose or context of a person's name.",
+                    "value": "nickname",
+                    "constraints": {
+                      "enumerations": [
+                        "usual",
+                        "official",
+                        "temp",
+                        "nickname",
+                        "anonymous",
+                        "old",
+                        "maiden"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "component_id": "u6vp5b222b9jcd63wovly6rj",
+        "label": "PROV Activity",
+        "type": "Cluster",
+        "description": "A PROV activity: what it was, when it ran, its status, and the entities, activities, agent and plan it relates to.",
+        "items": [
+          {
+            "component_id": "urbto5aks1vceh8evrhzziep",
+            "label": "Activity Description",
+            "type": "XdString",
+            "description": "A description of what the activity does and why.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "yfhcn4ujfgqko6zd1j0iodjz",
+            "label": "Activity Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV activity: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "xtl5i6u2xoz0f2eelyv5rmg0",
+            "label": "Activity Label",
+            "type": "XdString",
+            "description": "A human-readable label for a PROV activity.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ap28gmkpaudhgotuoug0ufzv",
+            "label": "Activity Location",
+            "type": "XdString",
+            "description": "Where the activity took place (prov:atLocation), as text.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "rroiv41j2gljpn25ivl25i02",
+            "label": "Activity Type",
+            "type": "XdString",
+            "description": "The kind of activity, in the vocabulary of the domain (prov:type).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ithawno454b9s0icatoz70kg",
+            "label": "Error Message",
+            "type": "XdString",
+            "description": "The error the activity reported, if it failed.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "y6gmgdstub2r1k1rm565awtk",
+            "label": "Had Plan Reference",
+            "type": "XdString",
+            "description": "The plan the activity followed (prov:hadPlan). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vutnulo7rwl7cjvmbj1adprz",
+            "label": "Used Entity Reference",
+            "type": "XdString",
+            "description": "An entity the activity used (prov:used). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "e81q10qaepnka2jia3apted1",
+            "label": "Was Associated With Reference",
+            "type": "XdString",
+            "description": "The agent associated with the activity (prov:wasAssociatedWith). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vebq05x1azwstngz1fiuipxe",
+            "label": "Was Ended By Reference",
+            "type": "XdString",
+            "description": "The entity that ended the activity (prov:wasEndedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "xuup8sfy7ed8noq4ilzsdzql",
+            "label": "Was Informed By Reference",
+            "type": "XdString",
+            "description": "An activity that informed this one (prov:wasInformedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "z6b6bm8vwva4qxaylwunz5im",
+            "label": "Was Started By Reference",
+            "type": "XdString",
+            "description": "The entity that started the activity (prov:wasStartedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lt8gq0d1x5bdff7zrs7zz4ew",
+            "label": "Activity Status",
+            "type": "XdToken",
+            "description": "The state of an activity, from the Data Privacy Vocabulary activity status concepts.",
+            "value": "ActivityProposed",
+            "constraints": {
+              "enumerations": [
+                "ActivityProposed",
+                "ActivityPlanned",
+                "ActivityOngoing",
+                "ActivityHalted",
+                "ActivityCompleted",
+                "ActivityNotCompleted"
+              ]
+            }
+          },
+          {
+            "component_id": "fwffccxv8esthcgff02lf1z3",
+            "label": "Ended At",
+            "type": "XdTemporal",
+            "description": "When the activity ended (prov:endedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          },
+          {
+            "component_id": "jzo85vycye8l4vdshgrgpbm1",
+            "label": "Started At",
+            "type": "XdTemporal",
+            "description": "When the activity started (prov:startedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "s7h1g0a5mndprwfk38ypflwu",
+        "label": "PROV Agent",
+        "type": "Cluster",
+        "description": "A PROV agent: a person, organization or software agent, with its identity, contact and delegation.",
+        "items": [
+          {
+            "component_id": "g59d6kmh6yzt1o2ljjbwd1m1",
+            "label": "Acted On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The agent on whose behalf this agent acted (prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lhttl1j5dijqwitqrsiwf3n2",
+            "label": "Agent Description",
+            "type": "XdString",
+            "description": "A description of the agent and its responsibilities.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "bvxa7u1gx89nrlyjl4l0x4rb",
+            "label": "Agent Email",
+            "type": "XdString",
+            "description": "The agent's email address (foaf:mbox).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "e2oitaxu8qmc3tmv354ytkz7",
+            "label": "Agent Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV agent: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "zgnshka17odaq1oroprf59uq",
+            "label": "Agent Name",
+            "type": "XdString",
+            "description": "The name of the agent (foaf:name).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "diazzuoyvp2ahyt34za2oct8",
+            "label": "Agent Organization Name",
+            "type": "XdString",
+            "description": "The organization the agent belongs to or is.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "z11a8fxljsa85hl9vya7oxds",
+            "label": "Software Name",
+            "type": "XdString",
+            "description": "The name of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "tyqb17v2attbuu35cvpd07vy",
+            "label": "Software Version",
+            "type": "XdString",
+            "description": "The version of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 60
+            }
+          },
+          {
+            "component_id": "qnu4571wlhiqe1w451vjqix2",
+            "label": "PROV Agent Type",
+            "type": "XdToken",
+            "description": "The kind of PROV agent: person, organization or software agent.",
+            "value": "SoftwareAgent",
+            "constraints": {
+              "enumerations": [
+                "Person",
+                "Organization",
+                "SoftwareAgent"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

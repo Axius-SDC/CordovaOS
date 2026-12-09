@@ -2,7 +2,7 @@
 # All government touchpoints for a single person across all domains.
 # Input: National ID (CID) value, e.g. "COR-AL01-271845"
 #
-# Join mechanism: Shared component ct_id mc-nj7s1gk45tfgyooxpz0qaha3
+# Join mechanism: Shared component ct_id mc-fqp0tz4huaky1x4ube9aqoij
 # (National ID) appears in Civil Registry, Vital Statistics, Healthcare,
 # and Education. Other domains joined via City/Province shared components.
 
@@ -14,7 +14,7 @@ SELECT ?domain ?component_label ?value ?inst
 WHERE {
   {
     SELECT ?inst ?dm ?component_label ?value WHERE {
-      ?cid_reifier rdf:reifies <<sdc4:mc-nj7s1gk45tfgyooxpz0qaha3 ?vpCid "COR-AL01-271845">> ;
+      ?cid_reifier rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?vpCid "COR-AL01-271845">> ;
                    sdc4:inInstance ?inst ;
                    sdc4:inDataModel ?dm .
       ?comp_reifier sdc4:inInstance ?inst ;

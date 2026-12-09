@@ -1,0 +1,2561 @@
+{
+  "@context": "https://semanticdatacharter.com/ns/sdc4/",
+  "dm_id": "j42v6g5ybulq3yevh6dghfc0",
+  "dm_type": "dm-j42v6g5ybulq3yevh6dghfc0",
+  "metadata": {
+    "dm_language": "en-US",
+    "dm_label": "Healthcare Record 4.5.0",
+    "dm_encoding": "utf-8",
+    "instance_id": "hml8ytlgrrx6e126w3cg1yfi",
+    "instance_version": "1.0",
+    "creation_timestamp": "2026-12-08T18:21:56.922872",
+    "current_state": ""
+  },
+  "data": {
+    "component_id": "xvp4oww6t5rr0ssicz7oozeo",
+    "label": "Healthcare Governed Record",
+    "type": "Cluster",
+    "description": "A healthcare record. The governed record: the data cluster, the PROV activity and agent and the audit event from the ProvGov library by identifier, and the digital signature proof. Members: Patient Record; prov-activity (Provgov); prov-agent (Provgov); audit-event (Provgov); Digital Signature Proof.",
+    "items": [
+      {
+        "component_id": "gug5dhtqfv7exbgmm2raxpkq",
+        "label": "Digital Signature Proof",
+        "type": "XdFile",
+        "description": "Cryptographic proof of attestation (digital signature)",
+        "value": "/path/to/sample/file.txt"
+      },
+      {
+        "component_id": "xdi5zn4v7qusx3sxuevhn0pz",
+        "label": "Audit Event",
+        "type": "Cluster",
+        "description": "A logged access or custody event as data: what was done, by whom, on what, with what outcome and for what purpose. The audit-only case of sdc5 issue 002; state-changing operations are workflow transitions.",
+        "items": [
+          {
+            "component_id": "lbz0n3t5ggbamot6ktib1vd0",
+            "label": "Audit Agent Reference",
+            "type": "XdString",
+            "description": "The acting agent (FHIR AuditEvent.agent.who). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "dl72d4nnlio02iw0arfyf8b8",
+            "label": "Audit Entity Reference",
+            "type": "XdString",
+            "description": "The entity the event concerns (FHIR AuditEvent.entity.what). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "wajedlimje6qywslsmgjf7yu",
+            "label": "Audit Event Identifier",
+            "type": "XdString",
+            "description": "The identifier of the audit event.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "qu30uaogycv7p18tb58alubk",
+            "label": "Data Subject Reference",
+            "type": "XdString",
+            "description": "The data subject or patient the event concerns (FHIR AuditEvent.patient; SDC DM.subject). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lgam25khvx0jgajxrp2nc5mv",
+            "label": "On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The party on whose behalf the agent acted (FHIR agent.onBehalfOf; prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "cdbzc0blnnj8q2bjxrk5zz5c",
+            "label": "System Identifier",
+            "type": "XdString",
+            "description": "The system that handled the item (FHIR AuditEvent.source.observer; SDC AuditType.system-id).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "eh0rrl3vu0lppj2gsx75bdz2",
+            "label": "System Location Name",
+            "type": "XdString",
+            "description": "The site or facility that handled the item (FHIR AuditEvent.agent.location; prov:atLocation).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "o77vwg7rktjazt7tdxhx7juk",
+            "label": "Audit Event Action",
+            "type": "XdToken",
+            "description": "The operation performed in a logged access event (FHIR AuditEvent.action). Read and Execute change no state and are audit facts, not workflow moves.",
+            "value": "R",
+            "constraints": {
+              "enumerations": [
+                "C",
+                "R",
+                "U",
+                "D",
+                "E"
+              ]
+            }
+          },
+          {
+            "component_id": "orfh3fk40nv9ofmsosafgp1v",
+            "label": "Audit Event Outcome",
+            "type": "XdToken",
+            "description": "The result of an audited event (FHIR AuditEvent.outcome).",
+            "value": "0",
+            "constraints": {
+              "enumerations": [
+                "0",
+                "4",
+                "8",
+                "12"
+              ]
+            }
+          },
+          {
+            "component_id": "x5axon2x8uymw61i9npwjry9",
+            "label": "Confidentiality",
+            "type": "XdToken",
+            "description": "The level of protection the information requires (HL7 v3 Confidentiality). At assembly the value populates a component's act tag.",
+            "value": "N",
+            "constraints": {
+              "enumerations": [
+                "U",
+                "L",
+                "M",
+                "N",
+                "R",
+                "V"
+              ]
+            }
+          },
+          {
+            "component_id": "z8khthbfgqvxxc6jkp6r9mdl",
+            "label": "Provenance Agent Type",
+            "type": "XdToken",
+            "description": "The functional role of an agent in an activity (FHIR Provenance.agent.type).",
+            "value": "enterer",
+            "constraints": {
+              "enumerations": [
+                "enterer",
+                "performer",
+                "author",
+                "editor",
+                "verifier",
+                "legal",
+                "attester",
+                "informant",
+                "custodian",
+                "transmitter",
+                "assembler",
+                "transformer",
+                "composer"
+              ]
+            }
+          },
+          {
+            "component_id": "q1dmrnj9tdcoxcvjd0348mpr",
+            "label": "Purpose of Use",
+            "type": "XdToken",
+            "description": "Why the information was used (HL7 v3 ActReason purpose of use). Activity context, not an access-control tag.",
+            "value": "HPAYMT",
+            "constraints": {
+              "enumerations": [
+                "TREAT",
+                "ETREAT",
+                "COC",
+                "HPAYMT",
+                "HOPERAT",
+                "HRESCH",
+                "CLINTRCH",
+                "PUBHLTH",
+                "PATRQT",
+                "HLEGAL",
+                "HMARKT"
+              ]
+            }
+          },
+          {
+            "component_id": "xhwniq5a43lg0f3e8yu7bydv",
+            "label": "Audit Recorded At",
+            "type": "XdTemporal",
+            "description": "When the audit event was recorded (FHIR AuditEvent.recorded).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "e1yrx9rjsg82vjbh7obd1nw1",
+        "label": "Patient Record",
+        "type": "Cluster",
+        "description": "A patient's record: the national ID, the FHIR Patient (Default person demographics, medical record number, marital status, address, contact point by identifier), allergies and intolerances, conditions (SNOMED CT and ICD-10-CM coded values), medication orders (RxNorm), immunizations (CVX), encounters and the vital signs panel, all from the FHIR library by identifier. Members: National ID (CID); patient (FHIR); allergy-intolerance (FHIR); condition (FHIR); medication-order (FHIR); immunization (FHIR); encounter (FHIR); vital-signs-panel (FHIR).",
+        "items": [
+          {
+            "component_id": "fqp0tz4huaky1x4ube9aqoij",
+            "label": "National ID (CID)",
+            "type": "XdString",
+            "description": "Cordova National Identity Number. Format: COR-PPCC-NNNNNN where PP is the two-letter province code (AL=Aldara, BR=Brevina, CE=Celara), CC is the two-digit city code (01-03), and NNNNNN is a six-digit sequence number. Issued at birth or naturalization. Required for all government transactions.",
+            "value": "DefaultString"
+          },
+          {
+            "component_id": "cx2i4ipe0nvv7lwk5px75keh",
+            "label": "Allergy Intolerance",
+            "type": "Cluster",
+            "description": "An allergy or intolerance: the allergen coded in SNOMED CT, category, type, clinical and verification status, criticality, dates, note and reactions.",
+            "items": [
+              {
+                "component_id": "ufsywrwex0lgxfuyxntv41t7",
+                "label": "Allergy Note",
+                "type": "XdString",
+                "description": "A note about the allergy. FHIR AllergyIntolerance.note.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 4000
+                }
+              },
+              {
+                "component_id": "ge5yea4ligzaubfs8r7tscme",
+                "label": "Allergy Category",
+                "type": "XdToken",
+                "description": "The category of the substance. FHIR AllergyIntolerance.category; AllergyIntoleranceCategory, version 4.0.1.",
+                "value": "food",
+                "constraints": {
+                  "enumerations": [
+                    "food",
+                    "medication",
+                    "environment",
+                    "biologic"
+                  ]
+                }
+              },
+              {
+                "component_id": "nple6durn40n3ynkypstt7j5",
+                "label": "Allergy Clinical Status",
+                "type": "XdToken",
+                "description": "The clinical status. FHIR AllergyIntolerance.clinicalStatus; AllergyIntolerance Clinical Status Codes, version 4.0.1.",
+                "value": "resolved",
+                "constraints": {
+                  "enumerations": [
+                    "active",
+                    "inactive",
+                    "resolved"
+                  ]
+                }
+              },
+              {
+                "component_id": "fcwwf1fo5o0janzubt60g8tw",
+                "label": "Allergy Criticality",
+                "type": "XdToken",
+                "description": "The potential clinical harm of a future reaction. FHIR AllergyIntolerance.criticality; AllergyIntoleranceCriticality, version 4.0.1.",
+                "value": "low",
+                "constraints": {
+                  "enumerations": [
+                    "low",
+                    "high",
+                    "unable-to-assess"
+                  ]
+                }
+              },
+              {
+                "component_id": "b7d8pci6ewww0ebwns6quv1a",
+                "label": "Allergy Type",
+                "type": "XdToken",
+                "description": "Allergy or intolerance. FHIR AllergyIntolerance.type; AllergyIntoleranceType, version 4.0.1.",
+                "value": "allergy",
+                "constraints": {
+                  "enumerations": [
+                    "allergy",
+                    "intolerance"
+                  ]
+                }
+              },
+              {
+                "component_id": "s3orlxge7lmnn172k6vde9hf",
+                "label": "Allergy Verification Status",
+                "type": "XdToken",
+                "description": "The certainty of the allergy. FHIR AllergyIntolerance.verificationStatus; AllergyIntolerance Verification Status Codes, version 4.0.1.",
+                "value": "unconfirmed",
+                "constraints": {
+                  "enumerations": [
+                    "unconfirmed",
+                    "confirmed",
+                    "refuted",
+                    "entered-in-error"
+                  ]
+                }
+              },
+              {
+                "component_id": "mx0xh7bgmyk0kj9hfldl7ia0",
+                "label": "Allergy Onset Date",
+                "type": "XdTemporal",
+                "description": "When the allergy was identified. FHIR AllergyIntolerance.onsetDateTime.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "xcgs6ulxsyq2s5uno53956i1",
+                "label": "Allergy Recorded Date",
+                "type": "XdTemporal",
+                "description": "When the allergy was first recorded. FHIR AllergyIntolerance.recordedDate.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "up006w5nrs6ubt129tb4ub4f",
+                "label": "Last Reaction Date",
+                "type": "XdTemporal",
+                "description": "When the last reaction occurred. FHIR AllergyIntolerance.lastOccurrence.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "wp5s6jsctkf4uk11icx68xlj",
+                "label": "Allergen (SNOMED CT)",
+                "type": "Cluster",
+                "description": "The substance or product responsible. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR AllergyIntolerance.code.",
+                "items": [
+                  {
+                    "component_id": "q75pzzv36or6dxgjrrbvmun5",
+                    "label": "Code System: SNOMED CT",
+                    "type": "XdLink",
+                    "description": "The code system of a coded value, fixed: SNOMED CT (http://snomed.info/sct). FHIR Coding.system.",
+                    "value": "http://example.org/resource"
+                  },
+                  {
+                    "component_id": "xen5nezi4qnwyghz7mu1hkl6",
+                    "label": "Allergen Code (SNOMED CT)",
+                    "type": "XdString",
+                    "description": "The SNOMED CT code for the substance or product responsible. FHIR AllergyIntolerance.code, coded in http://snomed.info/sct.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 40
+                    }
+                  },
+                  {
+                    "component_id": "sd8mz3gkz5fz0udjdzy3fz11",
+                    "label": "Code Display Text",
+                    "type": "XdString",
+                    "description": "The human-readable display of a coded value, as recorded with the code (FHIR Coding.display).",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 500
+                    }
+                  }
+                ]
+              },
+              {
+                "component_id": "vtk9xzu0pb28h36waofnk09e",
+                "label": "Allergy Reaction",
+                "type": "Cluster",
+                "description": "A reaction event: manifestation, substance and exposure route coded in SNOMED CT, description, severity and onset.",
+                "items": [
+                  {
+                    "component_id": "yxg6uirw1gsh3b0zg6z6117u",
+                    "label": "Reaction Description",
+                    "type": "XdString",
+                    "description": "A description of the reaction. FHIR AllergyIntolerance.reaction.description.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 4000
+                    }
+                  },
+                  {
+                    "component_id": "bm7c3albishyxtaw226n8q39",
+                    "label": "Reaction Severity",
+                    "type": "XdToken",
+                    "description": "The severity of the reaction. FHIR AllergyIntolerance.reaction.severity; AllergyIntoleranceSeverity, version 4.0.1.",
+                    "value": "moderate",
+                    "constraints": {
+                      "enumerations": [
+                        "mild",
+                        "moderate",
+                        "severe"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "h3k5b75aru2grqjm6vdgjcq5",
+                    "label": "Reaction Onset",
+                    "type": "XdTemporal",
+                    "description": "When the reaction began. FHIR AllergyIntolerance.reaction.onset.",
+                    "value": "2024-01-01T00:00:00"
+                  },
+                  {
+                    "component_id": "xfiyq6h710yuniybbpahvqw8",
+                    "label": "Exposure Route (SNOMED CT)",
+                    "type": "Cluster",
+                    "description": "How the subject was exposed to the substance. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR AllergyIntolerance.reaction.exposureRoute.",
+                    "items": [
+                      {
+                        "component_id": "wd6czsnigiu86nyaktyjgu50",
+                        "label": "Exposure Route Code (SNOMED CT)",
+                        "type": "XdString",
+                        "description": "The SNOMED CT code for how the subject was exposed to the substance. FHIR AllergyIntolerance.reaction.exposureRoute, coded in http://snomed.info/sct.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "max_length": 40
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component_id": "pjq6mmamhn9eszqvkk837pso",
+                    "label": "Reaction Manifestation (SNOMED CT)",
+                    "type": "Cluster",
+                    "description": "The clinical symptoms or signs of the reaction. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR AllergyIntolerance.reaction.manifestation.",
+                    "items": [
+                      {
+                        "component_id": "x7cjzwqj5sz7xdjpodrde1ip",
+                        "label": "Reaction Manifestation Code (SNOMED CT)",
+                        "type": "XdString",
+                        "description": "The SNOMED CT code for the clinical symptoms or signs of the reaction. FHIR AllergyIntolerance.reaction.manifestation, coded in http://snomed.info/sct.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "max_length": 40
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "component_id": "j9goh13k5yw2kezlkaodr3yn",
+                    "label": "Reaction Substance (SNOMED CT)",
+                    "type": "Cluster",
+                    "description": "The substance that caused the reaction. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR AllergyIntolerance.reaction.substance.",
+                    "items": [
+                      {
+                        "component_id": "zvpn4l8s5qe39zlhoy00ix4n",
+                        "label": "Reaction Substance Code (SNOMED CT)",
+                        "type": "XdString",
+                        "description": "The SNOMED CT code for the substance that caused the reaction. FHIR AllergyIntolerance.reaction.substance, coded in http://snomed.info/sct.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "max_length": 40
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "component_id": "qngq36rvc4h3z0vuy1vxqny1",
+            "label": "Condition",
+            "type": "Cluster",
+            "description": "A clinical condition, problem or diagnosis: the diagnosis coded in SNOMED CT and ICD-10-CM, category, clinical and verification status, severity, onset and abatement.",
+            "items": [
+              {
+                "component_id": "zut16mn94ctwr122usutvosj",
+                "label": "Condition Category",
+                "type": "XdToken",
+                "description": "Whether the condition is a problem-list item or an encounter diagnosis. FHIR Condition.category; Condition Category Codes, version 4.0.1.",
+                "value": "encounter-diagnosis",
+                "constraints": {
+                  "enumerations": [
+                    "problem-list-item",
+                    "encounter-diagnosis"
+                  ]
+                }
+              },
+              {
+                "component_id": "ull5akrzpemkjj8aien1ae8u",
+                "label": "Condition Clinical Status",
+                "type": "XdToken",
+                "description": "The clinical status of the condition. FHIR Condition.clinicalStatus; Condition Clinical Status Codes, version 4.0.1.",
+                "value": "relapse",
+                "constraints": {
+                  "enumerations": [
+                    "active",
+                    "recurrence",
+                    "relapse",
+                    "inactive",
+                    "remission",
+                    "resolved"
+                  ]
+                }
+              },
+              {
+                "component_id": "ujugytb92i1hyqrh5y8w9o31",
+                "label": "Condition Verification Status",
+                "type": "XdToken",
+                "description": "The verification status of the condition. FHIR Condition.verificationStatus; ConditionVerificationStatus, version 4.0.1.",
+                "value": "entered-in-error",
+                "constraints": {
+                  "enumerations": [
+                    "unconfirmed",
+                    "provisional",
+                    "differential",
+                    "confirmed",
+                    "refuted",
+                    "entered-in-error"
+                  ]
+                }
+              },
+              {
+                "component_id": "r2iuauupxkuu7xauatvtimcy",
+                "label": "Abatement Date",
+                "type": "XdTemporal",
+                "description": "When the condition resolved or went into remission. FHIR Condition.abatementDateTime.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "d22t25talxxykwbr8q7dk6un",
+                "label": "Onset Date",
+                "type": "XdTemporal",
+                "description": "When the condition began. FHIR Condition.onsetDateTime.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "pddfkvxknm5j6fjd2u7nnwty",
+                "label": "Condition Severity (SNOMED CT)",
+                "type": "Cluster",
+                "description": "The subjective severity of the condition. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR Condition.severity.",
+                "items": [
+                  {
+                    "component_id": "dnaauk7uusuind8ecvssqu2n",
+                    "label": "Condition Severity Code (SNOMED CT)",
+                    "type": "XdString",
+                    "description": "The SNOMED CT code for the subjective severity of the condition. FHIR Condition.severity, coded in http://snomed.info/sct.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 40
+                    }
+                  }
+                ]
+              },
+              {
+                "component_id": "az1vkjpfc8eb8i1bmf35l0gk",
+                "label": "Diagnosis (ICD-10-CM)",
+                "type": "Cluster",
+                "description": "The condition, problem or diagnosis. A coded value: the ICD-10-CM code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR Condition.code.",
+                "items": [
+                  {
+                    "component_id": "jwgx8nvbtsim7ck4uqmpqyl2",
+                    "label": "Code System: ICD-10-CM",
+                    "type": "XdLink",
+                    "description": "The code system of a coded value, fixed: ICD-10-CM (http://hl7.org/fhir/sid/icd-10-cm). FHIR Coding.system.",
+                    "value": "http://example.org/resource"
+                  },
+                  {
+                    "component_id": "km7yfw4egxchlb92ya8cqurd",
+                    "label": "Diagnosis Code (ICD-10-CM)",
+                    "type": "XdString",
+                    "description": "The ICD-10-CM code for the condition, problem or diagnosis. FHIR Condition.code, coded in http://hl7.org/fhir/sid/icd-10-cm.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 40
+                    }
+                  }
+                ]
+              },
+              {
+                "component_id": "h0lheb0ueb5v9daoucsp9xpc",
+                "label": "Diagnosis (SNOMED CT)",
+                "type": "Cluster",
+                "description": "The condition, problem or diagnosis. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR Condition.code.",
+                "items": [
+                  {
+                    "component_id": "wfp8mrej7rqv5n0gakuacocm",
+                    "label": "Diagnosis Code (SNOMED CT)",
+                    "type": "XdString",
+                    "description": "The SNOMED CT code for the condition, problem or diagnosis. FHIR Condition.code, coded in http://snomed.info/sct.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 40
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "component_id": "t9ovbrxmg532wv7hi3epd6b7",
+            "label": "Encounter",
+            "type": "Cluster",
+            "description": "An interaction between a patient and healthcare providers: status, class, priority, reason, period, length and hospitalization.",
+            "items": [
+              {
+                "component_id": "ztoixcgq6p7iqcm4ueviwmv4",
+                "label": "Encounter Class",
+                "type": "XdToken",
+                "description": "The setting of the encounter (HL7 v3 ActEncounterCode). FHIR Encounter.class; ActCode, version 11.0.0.",
+                "value": "AMB",
+                "constraints": {
+                  "enumerations": [
+                    "AMB",
+                    "EMER",
+                    "FLD",
+                    "HH",
+                    "IMP",
+                    "ACUTE",
+                    "NONAC",
+                    "OBSENC",
+                    "PRENC",
+                    "SS",
+                    "VR"
+                  ]
+                }
+              },
+              {
+                "component_id": "r7876qa31zpfpzk7a966fuat",
+                "label": "Encounter Priority",
+                "type": "XdToken",
+                "description": "The urgency of the encounter (HL7 v3 ActPriority). FHIR Encounter.priority; ActPriority, version 5.0.0.",
+                "value": "CSP",
+                "constraints": {
+                  "enumerations": [
+                    "A",
+                    "CR",
+                    "CS",
+                    "CSP",
+                    "CSR",
+                    "EL",
+                    "EM",
+                    "P",
+                    "PRN",
+                    "R",
+                    "RR",
+                    "S",
+                    "T",
+                    "UD",
+                    "UR"
+                  ]
+                }
+              },
+              {
+                "component_id": "urtvnis12g5m8a2avy55grgt",
+                "label": "Encounter Status",
+                "type": "XdToken",
+                "description": "The lifecycle state of the encounter. FHIR Encounter.status; EncounterStatus, version 4.0.1.",
+                "value": "triaged",
+                "constraints": {
+                  "enumerations": [
+                    "planned",
+                    "arrived",
+                    "triaged",
+                    "in-progress",
+                    "onleave",
+                    "finished",
+                    "cancelled",
+                    "entered-in-error",
+                    "unknown"
+                  ]
+                }
+              },
+              {
+                "component_id": "gqb2y243tcs5hm5pcmtsc1gi",
+                "label": "Encounter Length",
+                "type": "XdQuantity",
+                "description": "How long the encounter lasted, in the Default time units. FHIR Encounter.length.",
+                "value": 37.1,
+                "magnitude": {
+                  "value": 37.1,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Time Units",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "y6x0lwgp7urogxie0izra2fp",
+                "label": "Encounter End",
+                "type": "XdTemporal",
+                "description": "When the encounter ended. FHIR Encounter.period.end.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "qoirmxcrfy6ewlpkjkx4skqq",
+                "label": "Encounter Start",
+                "type": "XdTemporal",
+                "description": "When the encounter started. FHIR Encounter.period.start.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "hlhkuvbssdhpbxmm717zhwln",
+                "label": "Encounter Reason (SNOMED CT)",
+                "type": "Cluster",
+                "description": "The reason the encounter takes place. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR Encounter.reasonCode.",
+                "items": [
+                  {
+                    "component_id": "uzmirzme40key7jn7uhdc96i",
+                    "label": "Encounter Reason Code (SNOMED CT)",
+                    "type": "XdString",
+                    "description": "The SNOMED CT code for the reason the encounter takes place. FHIR Encounter.reasonCode, coded in http://snomed.info/sct.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 40
+                    }
+                  }
+                ]
+              },
+              {
+                "component_id": "f48p5zc8jvq1jbi7dgw6hxb7",
+                "label": "Hospitalization",
+                "type": "Cluster",
+                "description": "The admission and discharge facts of an inpatient encounter.",
+                "items": [
+                  {
+                    "component_id": "sa3198of9to2b5dtp9xerw3l",
+                    "label": "Admit Source",
+                    "type": "XdToken",
+                    "description": "Where the patient was admitted from. FHIR Encounter.hospitalization.admitSource; Admit source, version 4.0.1.",
+                    "value": "mp",
+                    "constraints": {
+                      "enumerations": [
+                        "hosp-trans",
+                        "emd",
+                        "outp",
+                        "born",
+                        "gp",
+                        "mp",
+                        "nursing",
+                        "psych",
+                        "rehab",
+                        "other"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "nm8yg8qx4qq13sqw8ai1hf78",
+                    "label": "Discharge Disposition",
+                    "type": "XdToken",
+                    "description": "Where the patient went on discharge. FHIR Encounter.hospitalization.dischargeDisposition; Discharge disposition, version 4.0.1.",
+                    "value": "snf",
+                    "constraints": {
+                      "enumerations": [
+                        "home",
+                        "alt-home",
+                        "other-hcf",
+                        "hosp",
+                        "long",
+                        "aadvice",
+                        "exp",
+                        "psy",
+                        "rehab",
+                        "snf",
+                        "oth"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "component_id": "po9xj1tmstwwixdja89fuynn",
+            "label": "Immunization",
+            "type": "Cluster",
+            "description": "A vaccine administration: the vaccine coded in CVX, lot and expiry, status, route, site, dose, date, source, subpotency, note, reaction and protocol.",
+            "items": [
+              {
+                "component_id": "lt7xu3wvixu66e818ii8d3qf",
+                "label": "Is Subpotent",
+                "type": "XdBoolean",
+                "description": "Whether the dose is known to be subpotent. FHIR Immunization.isSubpotent.",
+                "value": true,
+                "constraints": {
+                  "true_values": [
+                    "true"
+                  ],
+                  "false_values": [
+                    "false"
+                  ]
+                }
+              },
+              {
+                "component_id": "w3ym3y9yu0hzm4nzcpkalgug",
+                "label": "Primary Source Indicator",
+                "type": "XdBoolean",
+                "description": "Whether the record comes from the person who administered the vaccine. FHIR Immunization.primarySource.",
+                "value": true,
+                "constraints": {
+                  "true_values": [
+                    "true"
+                  ],
+                  "false_values": [
+                    "false"
+                  ]
+                }
+              },
+              {
+                "component_id": "sz8q7gmt0mqr2yns6xbuyyhs",
+                "label": "Immunization Note",
+                "type": "XdString",
+                "description": "A note about the immunization. FHIR Immunization.note.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 4000
+                }
+              },
+              {
+                "component_id": "l2007amiwjj1ayfnnawh0ox5",
+                "label": "Vaccine Lot Number",
+                "type": "XdString",
+                "description": "The lot number of the vaccine. FHIR Immunization.lotNumber.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 64
+                }
+              },
+              {
+                "component_id": "vfyfpiepj4jwcrn8n3t153rv",
+                "label": "Immunization Status",
+                "type": "XdToken",
+                "description": "Whether the immunization was completed, not done or entered in error. FHIR Immunization.status; EventStatus, version 4.0.1.",
+                "value": "entered-in-error",
+                "constraints": {
+                  "enumerations": [
+                    "completed",
+                    "entered-in-error",
+                    "not-done"
+                  ]
+                }
+              },
+              {
+                "component_id": "qpygmdius41gaz5cgjouxanc",
+                "label": "Injection Site",
+                "type": "XdToken",
+                "description": "The body site of the injection (HL7 v3 ActSite). FHIR Immunization.site; ActSite, version 5.0.0.",
+                "value": "RUA",
+                "constraints": {
+                  "enumerations": [
+                    "_HumanActSite",
+                    "_HumanSubstanceAdministrationSite",
+                    "BE",
+                    "BN",
+                    "BU",
+                    "LA",
+                    "LAC",
+                    "LACF",
+                    "LD",
+                    "LE",
+                    "LEJ",
+                    "LF",
+                    "LG",
+                    "LH",
+                    "LIJ",
+                    "LLAQ",
+                    "LLFA",
+                    "LMFA",
+                    "LN",
+                    "LPC",
+                    "LSC",
+                    "LT",
+                    "LUA",
+                    "LUAQ",
+                    "LUFA",
+                    "LVG",
+                    "LVL",
+                    "OD",
+                    "OS",
+                    "OU",
+                    "PA",
+                    "PERIN",
+                    "RA",
+                    "RAC",
+                    "RACF",
+                    "RD",
+                    "RE",
+                    "REJ",
+                    "RF",
+                    "RG",
+                    "RH",
+                    "RIJ",
+                    "RLAQ",
+                    "RLFA",
+                    "RMFA",
+                    "RN",
+                    "RPC",
+                    "RSC",
+                    "RT",
+                    "RUA",
+                    "RUAQ",
+                    "RUFA",
+                    "RVG",
+                    "RVL",
+                    "_InjuryActSite",
+                    "_AnimalActSite"
+                  ]
+                }
+              },
+              {
+                "component_id": "iycxeedhzazkfr7pdrw7yuex",
+                "label": "Dose Quantity Administered",
+                "type": "XdQuantity",
+                "description": "The amount of vaccine administered. FHIR Immunization.doseQuantity.",
+                "value": 9.2,
+                "magnitude": {
+                  "value": 9.2,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Dose Units",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "ndp1jh4a2zean7ypfs2qiezw",
+                "label": "Vaccination Date",
+                "type": "XdTemporal",
+                "description": "When the vaccine was administered. FHIR Immunization.occurrenceDateTime.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "tfq93ywjbx45u3esnza5cmjn",
+                "label": "Vaccine Expiration Date",
+                "type": "XdTemporal",
+                "description": "When the vaccine lot expires. FHIR Immunization.expirationDate.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "twqbxf0eq5chka5ufqnywehq",
+                "label": "Administration Route (SNOMED CT)",
+                "type": "Cluster",
+                "description": "The route the vaccine was administered by. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR Immunization.route.",
+                "items": [
+                  {
+                    "component_id": "zxsl4u7nhj6xzzszk6orsbye",
+                    "label": "Administration Route Code (SNOMED CT)",
+                    "type": "XdString",
+                    "description": "The SNOMED CT code for the route the vaccine was administered by. FHIR Immunization.route, coded in http://snomed.info/sct.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 40
+                    }
+                  }
+                ]
+              },
+              {
+                "component_id": "pcuw8n178kd911scv9rrlsss",
+                "label": "Immunization Reaction",
+                "type": "Cluster",
+                "description": "A reaction following an immunization: when, and whether it was self-reported.",
+                "items": [
+                  {
+                    "component_id": "myydvf1ehbqoor9vaddpdvt1",
+                    "label": "Immunization Reaction Reported",
+                    "type": "XdBoolean",
+                    "description": "Whether the reaction was self-reported. FHIR Immunization.reaction.reported.",
+                    "value": true,
+                    "constraints": {
+                      "true_values": [
+                        "true"
+                      ],
+                      "false_values": [
+                        "false"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "obc2d29rj8xg42i3gbh0fp4h",
+                    "label": "Immunization Reaction Date",
+                    "type": "XdTemporal",
+                    "description": "When the reaction occurred. FHIR Immunization.reaction.date.",
+                    "value": "2024-01-01T00:00:00"
+                  }
+                ]
+              },
+              {
+                "component_id": "glg4qwv8x7gktex032v06sl9",
+                "label": "Vaccine (CVX)",
+                "type": "Cluster",
+                "description": "The vaccine product administered. A coded value: the CVX code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR Immunization.vaccineCode.",
+                "items": [
+                  {
+                    "component_id": "z32af7v9iahzr79olizcfu5s",
+                    "label": "Code System: CVX",
+                    "type": "XdLink",
+                    "description": "The code system of a coded value, fixed: CVX (http://hl7.org/fhir/sid/cvx). FHIR Coding.system.",
+                    "value": "http://example.org/resource"
+                  },
+                  {
+                    "component_id": "iqn721idbxjxz7wzfvm9jb0j",
+                    "label": "Vaccine Code (CVX)",
+                    "type": "XdString",
+                    "description": "The CVX code for the vaccine product administered. FHIR Immunization.vaccineCode, coded in http://hl7.org/fhir/sid/cvx.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 40
+                    }
+                  }
+                ]
+              },
+              {
+                "component_id": "m74mqdnu2cvxiosxdh9sbwpm",
+                "label": "Vaccine Protocol",
+                "type": "Cluster",
+                "description": "The protocol the immunization was given under: series, target disease and dose position.",
+                "items": [
+                  {
+                    "component_id": "l34u7mclb60u6qxgzkaz93qr",
+                    "label": "Protocol Series Name",
+                    "type": "XdString",
+                    "description": "The name of the vaccine series. FHIR Immunization.protocolApplied.series.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 255
+                    }
+                  },
+                  {
+                    "component_id": "t9qq2gww71i4eg6pyjnafet8",
+                    "label": "Dose Number in Series",
+                    "type": "XdCount",
+                    "description": "The position of this dose in the series. FHIR Immunization.protocolApplied.doseNumberPositiveInt.",
+                    "value": 19,
+                    "units": {
+                      "label": "Items",
+                      "value": "Default : Items"
+                    }
+                  },
+                  {
+                    "component_id": "xywzc60yf3od21b88q30a364",
+                    "label": "Doses in Series",
+                    "type": "XdCount",
+                    "description": "The recommended number of doses in the series. FHIR Immunization.protocolApplied.seriesDosesPositiveInt.",
+                    "value": 22,
+                    "units": {
+                      "label": "Items",
+                      "value": "Default : Items"
+                    }
+                  },
+                  {
+                    "component_id": "nzcat1radp00pznd5hbg0a6l",
+                    "label": "Target Disease (SNOMED CT)",
+                    "type": "Cluster",
+                    "description": "The disease the vaccine protects against. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR Immunization.protocolApplied.targetDisease.",
+                    "items": [
+                      {
+                        "component_id": "gwjogpkhxfcdbc3cf9ykubmb",
+                        "label": "Target Disease Code (SNOMED CT)",
+                        "type": "XdString",
+                        "description": "The SNOMED CT code for the disease the vaccine protects against. FHIR Immunization.protocolApplied.targetDisease, coded in http://snomed.info/sct.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "max_length": 40
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "component_id": "v712so5ntfrvw9xjiqk9e7o6",
+            "label": "Medication Order",
+            "type": "Cluster",
+            "description": "An order for a medication: the drug coded in RxNorm, status, intent, dose, frequency, route, date, prescriber and dispense request.",
+            "items": [
+              {
+                "component_id": "eysrvhzuv3t3ifsb327eyzez",
+                "label": "Prescriber Reference",
+                "type": "XdString",
+                "description": "Who ordered the medication. Holds the IRI of the referenced resource. FHIR MedicationRequest.requester.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 2000
+                }
+              },
+              {
+                "component_id": "rshytbs5p0aj4ucycak5f10h",
+                "label": "Dose Frequency",
+                "type": "XdToken",
+                "description": "How often the dose is taken (HL7 v3 timing abbreviations). FHIR MedicationRequest.dosageInstruction.timing; GTSAbbreviation, version 5.0.0.",
+                "value": "Q6H",
+                "constraints": {
+                  "enumerations": [
+                    "AM",
+                    "BID",
+                    "JB",
+                    "JE",
+                    "JH",
+                    "PM",
+                    "Q4H",
+                    "Q6H",
+                    "QD",
+                    "QID",
+                    "QOD",
+                    "TID"
+                  ]
+                }
+              },
+              {
+                "component_id": "hqaz6imn609g1o0g8rutbt6z",
+                "label": "Medication Request Intent",
+                "type": "XdToken",
+                "description": "Whether the request is a proposal, plan or order. FHIR MedicationRequest.intent; Medication request intent, version 4.0.1.",
+                "value": "option",
+                "constraints": {
+                  "enumerations": [
+                    "proposal",
+                    "plan",
+                    "order",
+                    "original-order",
+                    "reflex-order",
+                    "filler-order",
+                    "instance-order",
+                    "option"
+                  ]
+                }
+              },
+              {
+                "component_id": "gl8oy06xaxqycvp70gys7x6i",
+                "label": "Medication Request Status",
+                "type": "XdToken",
+                "description": "The state of the order. FHIR MedicationRequest.status; Medicationrequest status, version 4.0.1.",
+                "value": "draft",
+                "constraints": {
+                  "enumerations": [
+                    "active",
+                    "on-hold",
+                    "cancelled",
+                    "completed",
+                    "entered-in-error",
+                    "stopped",
+                    "draft",
+                    "unknown"
+                  ]
+                }
+              },
+              {
+                "component_id": "ryu26lkb8kv3syunm2m7oo6k",
+                "label": "Dose Quantity",
+                "type": "XdQuantity",
+                "description": "The amount of medication per dose. FHIR MedicationRequest.dosageInstruction.doseAndRate.doseQuantity.",
+                "value": 41.9,
+                "magnitude": {
+                  "value": 41.9,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Dose Units",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "qhwd8m798i3opthqs6zq7xo0",
+                "label": "Prescription Date",
+                "type": "XdTemporal",
+                "description": "When the order was written. FHIR MedicationRequest.authoredOn.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "a57vv457r7teiab8qk2jq6h9",
+                "label": "Dispense Request",
+                "type": "Cluster",
+                "description": "What may be dispensed: substitution, refills and quantity.",
+                "items": [
+                  {
+                    "component_id": "v6bwjabmhxzl4m62cdmylkbi",
+                    "label": "Substitution Allowed",
+                    "type": "XdBoolean",
+                    "description": "Whether substitution is allowed. FHIR MedicationRequest.substitution.allowedBoolean.",
+                    "value": true,
+                    "constraints": {
+                      "true_values": [
+                        "true"
+                      ],
+                      "false_values": [
+                        "false"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "tcbywpu09lkgh2c0g937spuo",
+                    "label": "Dispense Quantity",
+                    "type": "XdCount",
+                    "description": "The number of units to dispense. FHIR MedicationRequest.dispenseRequest.quantity.",
+                    "value": 63,
+                    "units": {
+                      "label": "Items",
+                      "value": "Default : Items"
+                    }
+                  },
+                  {
+                    "component_id": "e1l4k4brvpi7vtrqwuhbmlfw",
+                    "label": "Number of Refills",
+                    "type": "XdCount",
+                    "description": "The number of refills allowed. FHIR MedicationRequest.dispenseRequest.numberOfRepeatsAllowed.",
+                    "value": 11,
+                    "units": {
+                      "label": "Items",
+                      "value": "Default : Items"
+                    }
+                  }
+                ]
+              },
+              {
+                "component_id": "gftgq3bzk3y3gdoh21wnq4fq",
+                "label": "Medication Route (SNOMED CT)",
+                "type": "Cluster",
+                "description": "The route of administration. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR MedicationRequest.dosageInstruction.route.",
+                "items": [
+                  {
+                    "component_id": "njbteon5t7p0tv5u473oizcy",
+                    "label": "Medication Route Code (SNOMED CT)",
+                    "type": "XdString",
+                    "description": "The SNOMED CT code for the route of administration. FHIR MedicationRequest.dosageInstruction.route, coded in http://snomed.info/sct.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 40
+                    }
+                  }
+                ]
+              },
+              {
+                "component_id": "h5ymmumrqrx46r3ty0sg4su2",
+                "label": "Medication (RxNorm)",
+                "type": "Cluster",
+                "description": "The medication ordered. A coded value: the RxNorm code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR MedicationRequest.medicationCodeableConcept.",
+                "items": [
+                  {
+                    "component_id": "hipwsqy6c4of62xr7ul4ksog",
+                    "label": "Code System: RxNorm",
+                    "type": "XdLink",
+                    "description": "The code system of a coded value, fixed: RxNorm (http://www.nlm.nih.gov/research/umls/rxnorm). FHIR Coding.system.",
+                    "value": "http://example.org/resource"
+                  },
+                  {
+                    "component_id": "wik276vdv6bm2rqxfni1ytlz",
+                    "label": "Medication Code (RxNorm)",
+                    "type": "XdString",
+                    "description": "The RxNorm code for the medication ordered. FHIR MedicationRequest.medicationCodeableConcept, coded in http://www.nlm.nih.gov/research/umls/rxnorm.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 40
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "component_id": "i8f8s4k88ffdzzhp58dsfasm",
+            "label": "Patient",
+            "type": "Cluster",
+            "description": "A patient: the Default person demographics by slot (name, birth date, administrative gender, language, country), the medical record number, marital status, death and multiple-birth facts, address, contact point, and references to the general practitioner and managing organization.",
+            "items": [
+              {
+                "component_id": "fnr5q1tfq42ez9jia9dqueho",
+                "label": "Deceased Indicator",
+                "type": "XdBoolean",
+                "description": "Whether the patient is deceased. FHIR Patient.deceasedBoolean.",
+                "value": true,
+                "constraints": {
+                  "true_values": [
+                    "true"
+                  ],
+                  "false_values": [
+                    "false"
+                  ]
+                }
+              },
+              {
+                "component_id": "atmov6klp3a57hmokoxlx77t",
+                "label": "Language Preferred",
+                "type": "XdBoolean",
+                "description": "Whether the language is the patient's preferred one. FHIR Patient.communication.preferred.",
+                "value": true,
+                "constraints": {
+                  "true_values": [
+                    "true"
+                  ],
+                  "false_values": [
+                    "false"
+                  ]
+                }
+              },
+              {
+                "component_id": "oe6dnqrrspu4fffjs8jcrdur",
+                "label": "Multiple Birth Indicator",
+                "type": "XdBoolean",
+                "description": "Whether the patient is part of a multiple birth. FHIR Patient.multipleBirthBoolean.",
+                "value": true,
+                "constraints": {
+                  "true_values": [
+                    "true"
+                  ],
+                  "false_values": [
+                    "false"
+                  ]
+                }
+              },
+              {
+                "component_id": "icv5vu19jx5h1raapucce3oo",
+                "label": "General Practitioner Reference",
+                "type": "XdString",
+                "description": "The patient's nominated primary care provider. Holds the IRI of the referenced resource. FHIR Patient.generalPractitioner.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 2000
+                }
+              },
+              {
+                "component_id": "va7zp27mv9boqtmscr12q9v8",
+                "label": "Managing Organization Reference",
+                "type": "XdString",
+                "description": "The organization that is the custodian of the patient record. Holds the IRI of the referenced resource. FHIR Patient.managingOrganization.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 2000
+                }
+              },
+              {
+                "component_id": "imfugxn9ri6cudoa8bg3pysa",
+                "label": "Medical Record Number",
+                "type": "XdString",
+                "description": "The medical record number identifying the patient in the system of record (HL7 v2 identifier type MR). FHIR Patient.identifier.",
+                "value": "DefaultString",
+                "constraints": {
+                  "max_length": 64
+                }
+              },
+              {
+                "component_id": "kno6n8p7tg46oozbqkm1u3zk",
+                "label": "Marital Status",
+                "type": "XdToken",
+                "description": "The marital or civil status of a person, using the HL7 v3 MaritalStatus code system.",
+                "value": "I",
+                "constraints": {
+                  "enumerations": [
+                    "A",
+                    "C",
+                    "D",
+                    "I",
+                    "L",
+                    "M",
+                    "P",
+                    "S",
+                    "T",
+                    "U",
+                    "W"
+                  ]
+                }
+              },
+              {
+                "component_id": "zpdoypl6cylyglagi46xqoqv",
+                "label": "Multiple Birth Order",
+                "type": "XdCount",
+                "description": "The patient's order in a multiple birth. FHIR Patient.multipleBirthInteger.",
+                "value": 47,
+                "units": {
+                  "label": "Items",
+                  "value": "Default : Items"
+                }
+              },
+              {
+                "component_id": "k2e7h4ow5fktt3qgok0temn1",
+                "label": "Deceased Date",
+                "type": "XdTemporal",
+                "description": "The date and time of death. FHIR Patient.deceasedDateTime.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "lsgw31cvaf6fahhpjjkp8jgf",
+                "label": "Contact Point",
+                "type": "Cluster",
+                "description": "Ways to reach a person or organization: phone, fax, email, website, and the method and use of the contact.",
+                "items": [
+                  {
+                    "component_id": "wriny2gz8aqcvffmfpwbompk",
+                    "label": "Website URL",
+                    "type": "XdLink",
+                    "description": "The URL of a web page or online resource, such as an organization's website or a person's profile page.",
+                    "value": "http://example.org/resource"
+                  },
+                  {
+                    "component_id": "m3kg45siwbvy5vo386zxlm1i",
+                    "label": "Email Address",
+                    "type": "XdString",
+                    "description": "An email address. The pattern requires a local part, an at sign and a domain with a dot; RFC 5321 limits the whole address to 254 characters.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 254
+                    }
+                  },
+                  {
+                    "component_id": "ol546gr9m1zb9gs7u1axsxy2",
+                    "label": "Fax Number",
+                    "type": "XdString",
+                    "description": "A facsimile telephone number, optionally starting with a plus sign and country code, with digits, spaces, hyphens and parentheses allowed.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 20
+                    }
+                  },
+                  {
+                    "component_id": "z7rbrf0sayajokcyts6hgn77",
+                    "label": "Phone Number",
+                    "type": "XdString",
+                    "description": "A telephone number, optionally starting with a plus sign and country code, with digits, spaces, hyphens and parentheses allowed.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 20
+                    }
+                  },
+                  {
+                    "component_id": "d7odwio85w8qjmmqv47hlwqf",
+                    "label": "Contact Method",
+                    "type": "XdToken",
+                    "description": "The communication channel of a contact point.",
+                    "value": "pager",
+                    "constraints": {
+                      "enumerations": [
+                        "phone",
+                        "fax",
+                        "email",
+                        "pager",
+                        "url",
+                        "sms",
+                        "other"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "agwchlzmo8jdqns215uq2can",
+                    "label": "Contact Use",
+                    "type": "XdToken",
+                    "description": "The purpose of a contact point.",
+                    "value": "old",
+                    "constraints": {
+                      "enumerations": [
+                        "home",
+                        "work",
+                        "temp",
+                        "old",
+                        "mobile"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "component_id": "zwnhz9fn0t12rm9wj5m8o8h8",
+                "label": "International Address",
+                "type": "Cluster",
+                "description": "A mailing address in any country: street lines, city, region, postal code, country and use.",
+                "items": [
+                  {
+                    "component_id": "uolciu8znbc6w3uztej9q5za",
+                    "label": "Address (Line 1)",
+                    "type": "XdString",
+                    "description": "The first line of a street address: street number and name, or a post office box.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 200
+                    }
+                  },
+                  {
+                    "component_id": "f9pfpmznybrhl1qpjpevzuw1",
+                    "label": "Address (Line 2)",
+                    "type": "XdString",
+                    "description": "The second line of a street address: apartment, suite, unit, building or floor, when the first line does not carry it.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 200
+                    }
+                  },
+                  {
+                    "component_id": "a69l16mqaotn0py958oxahhz",
+                    "label": "City Name",
+                    "type": "XdString",
+                    "description": "The name of the city, town or village in an address. ISO 19160-4 element 16.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 100
+                    }
+                  },
+                  {
+                    "component_id": "w6nfslk6scfpenoewq3eqnev",
+                    "label": "Postal Code",
+                    "type": "XdString",
+                    "description": "The postal code of an address in any country, with no format constraint. Use US ZIP Code or Canada Postal Code where the format is known. ISO 19160-4 element 13.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 15
+                    }
+                  },
+                  {
+                    "component_id": "y5f17e9h2e3wuji9lf3wzxry",
+                    "label": "Region Name",
+                    "type": "XdString",
+                    "description": "The name of the state, province or other administrative region in an address, written out rather than coded. ISO 19160-4 element 15.",
+                    "value": "DefaultString",
+                    "constraints": {
+                      "max_length": 100
+                    }
+                  },
+                  {
+                    "component_id": "saeri0i4jz0mf6mu2nxfdpev",
+                    "label": "Address Use",
+                    "type": "XdToken",
+                    "description": "The purpose of an address.",
+                    "value": "billing",
+                    "constraints": {
+                      "enumerations": [
+                        "home",
+                        "work",
+                        "temp",
+                        "old",
+                        "billing"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "ebi15sjp9r9dqy5we7x9ab5t",
+                    "label": "Country Code ISO 3166",
+                    "type": "XdToken",
+                    "description": "The ISO 3166-1 alpha-2 code of a country or territory: the complete list of 249 officially assigned codes. Each value is defined by its Wikidata entity.",
+                    "value": "SV",
+                    "constraints": {
+                      "enumerations": [
+                        "AD",
+                        "AE",
+                        "AF",
+                        "AG",
+                        "AI",
+                        "AL",
+                        "AM",
+                        "AO",
+                        "AQ",
+                        "AR",
+                        "AS",
+                        "AT",
+                        "AU",
+                        "AW",
+                        "AX",
+                        "AZ",
+                        "BA",
+                        "BB",
+                        "BD",
+                        "BE",
+                        "BF",
+                        "BG",
+                        "BH",
+                        "BI",
+                        "BJ",
+                        "BL",
+                        "BM",
+                        "BN",
+                        "BO",
+                        "BQ",
+                        "BR",
+                        "BS",
+                        "BT",
+                        "BV",
+                        "BW",
+                        "BY",
+                        "BZ",
+                        "CA",
+                        "CC",
+                        "CD",
+                        "CF",
+                        "CG",
+                        "CH",
+                        "CI",
+                        "CK",
+                        "CL",
+                        "CM",
+                        "CN",
+                        "CO",
+                        "CR",
+                        "CU",
+                        "CV",
+                        "CW",
+                        "CX",
+                        "CY",
+                        "CZ",
+                        "DE",
+                        "DJ",
+                        "DK",
+                        "DM",
+                        "DO",
+                        "DZ",
+                        "EC",
+                        "EE",
+                        "EG",
+                        "EH",
+                        "ER",
+                        "ES",
+                        "ET",
+                        "FI",
+                        "FJ",
+                        "FK",
+                        "FM",
+                        "FO",
+                        "FR",
+                        "GA",
+                        "GB",
+                        "GD",
+                        "GE",
+                        "GF",
+                        "GG",
+                        "GH",
+                        "GI",
+                        "GL",
+                        "GM",
+                        "GN",
+                        "GP",
+                        "GQ",
+                        "GR",
+                        "GS",
+                        "GT",
+                        "GU",
+                        "GW",
+                        "GY",
+                        "HK",
+                        "HM",
+                        "HN",
+                        "HR",
+                        "HT",
+                        "HU",
+                        "ID",
+                        "IE",
+                        "IL",
+                        "IM",
+                        "IN",
+                        "IO",
+                        "IQ",
+                        "IR",
+                        "IS",
+                        "IT",
+                        "JE",
+                        "JM",
+                        "JO",
+                        "JP",
+                        "KE",
+                        "KG",
+                        "KH",
+                        "KI",
+                        "KM",
+                        "KN",
+                        "KP",
+                        "KR",
+                        "KW",
+                        "KY",
+                        "KZ",
+                        "LA",
+                        "LB",
+                        "LC",
+                        "LI",
+                        "LK",
+                        "LR",
+                        "LS",
+                        "LT",
+                        "LU",
+                        "LV",
+                        "LY",
+                        "MA",
+                        "MC",
+                        "MD",
+                        "ME",
+                        "MF",
+                        "MG",
+                        "MH",
+                        "MK",
+                        "ML",
+                        "MM",
+                        "MN",
+                        "MO",
+                        "MP",
+                        "MQ",
+                        "MR",
+                        "MS",
+                        "MT",
+                        "MU",
+                        "MV",
+                        "MW",
+                        "MX",
+                        "MY",
+                        "MZ",
+                        "NA",
+                        "NC",
+                        "NE",
+                        "NF",
+                        "NG",
+                        "NI",
+                        "NL",
+                        "NO",
+                        "NP",
+                        "NR",
+                        "NU",
+                        "NZ",
+                        "OM",
+                        "PA",
+                        "PE",
+                        "PF",
+                        "PG",
+                        "PH",
+                        "PK",
+                        "PL",
+                        "PM",
+                        "PN",
+                        "PR",
+                        "PS",
+                        "PT",
+                        "PW",
+                        "PY",
+                        "QA",
+                        "RE",
+                        "RO",
+                        "RS",
+                        "RU",
+                        "RW",
+                        "SA",
+                        "SB",
+                        "SC",
+                        "SD",
+                        "SE",
+                        "SG",
+                        "SH",
+                        "SI",
+                        "SJ",
+                        "SK",
+                        "SL",
+                        "SM",
+                        "SN",
+                        "SO",
+                        "SR",
+                        "SS",
+                        "ST",
+                        "SV",
+                        "SX",
+                        "SY",
+                        "SZ",
+                        "TC",
+                        "TD",
+                        "TF",
+                        "TG",
+                        "TH",
+                        "TJ",
+                        "TK",
+                        "TL",
+                        "TM",
+                        "TN",
+                        "TO",
+                        "TR",
+                        "TT",
+                        "TV",
+                        "TW",
+                        "TZ",
+                        "UA",
+                        "UG",
+                        "UM",
+                        "US",
+                        "UY",
+                        "UZ",
+                        "VA",
+                        "VC",
+                        "VE",
+                        "VG",
+                        "VI",
+                        "VN",
+                        "VU",
+                        "WF",
+                        "WS",
+                        "YE",
+                        "YT",
+                        "ZA",
+                        "ZM",
+                        "ZW"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "component_id": "xi4dmklt25j27jfqlno580wk",
+                "label": "Person (Demographics)",
+                "type": "Cluster",
+                "description": "The demographic core of a person record: name, date of birth, administrative gender, language and country.",
+                "items": [
+                  {
+                    "component_id": "z9rwcfn0e4esjq6nx1m50rh1",
+                    "label": "Administrative Gender",
+                    "type": "XdToken",
+                    "description": "The gender a person is recorded as for administrative purposes. Not clinical or biological sex; see Sex (Recorded).",
+                    "value": "female",
+                    "constraints": {
+                      "enumerations": [
+                        "male",
+                        "female",
+                        "other",
+                        "unknown"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "fbe3w5tmobd1xjin07zmieko",
+                    "label": "Language Code",
+                    "type": "XdToken",
+                    "description": "The ISO 639-1 two-letter code of a language: the complete list of 184 codes, which are also the BCP 47 primary language subtags. Each value is defined by its Wikidata entity.",
+                    "value": "cs",
+                    "constraints": {
+                      "enumerations": [
+                        "aa",
+                        "ab",
+                        "ae",
+                        "af",
+                        "ak",
+                        "am",
+                        "an",
+                        "ar",
+                        "as",
+                        "av",
+                        "ay",
+                        "az",
+                        "ba",
+                        "be",
+                        "bg",
+                        "bi",
+                        "bm",
+                        "bn",
+                        "bo",
+                        "br",
+                        "bs",
+                        "ca",
+                        "ce",
+                        "ch",
+                        "co",
+                        "cr",
+                        "cs",
+                        "cu",
+                        "cv",
+                        "cy",
+                        "da",
+                        "de",
+                        "dv",
+                        "dz",
+                        "ee",
+                        "el",
+                        "en",
+                        "eo",
+                        "es",
+                        "et",
+                        "eu",
+                        "fa",
+                        "ff",
+                        "fi",
+                        "fj",
+                        "fo",
+                        "fr",
+                        "fy",
+                        "ga",
+                        "gd",
+                        "gl",
+                        "gn",
+                        "gu",
+                        "gv",
+                        "ha",
+                        "he",
+                        "hi",
+                        "ho",
+                        "hr",
+                        "ht",
+                        "hu",
+                        "hy",
+                        "hz",
+                        "ia",
+                        "id",
+                        "ie",
+                        "ig",
+                        "ii",
+                        "ik",
+                        "io",
+                        "is",
+                        "it",
+                        "iu",
+                        "ja",
+                        "jv",
+                        "ka",
+                        "kg",
+                        "ki",
+                        "kj",
+                        "kk",
+                        "kl",
+                        "km",
+                        "kn",
+                        "ko",
+                        "kr",
+                        "ks",
+                        "ku",
+                        "kv",
+                        "kw",
+                        "ky",
+                        "la",
+                        "lb",
+                        "lg",
+                        "li",
+                        "ln",
+                        "lo",
+                        "lt",
+                        "lu",
+                        "lv",
+                        "mg",
+                        "mh",
+                        "mi",
+                        "mk",
+                        "ml",
+                        "mn",
+                        "mr",
+                        "ms",
+                        "mt",
+                        "my",
+                        "na",
+                        "nb",
+                        "nd",
+                        "ne",
+                        "ng",
+                        "nl",
+                        "nn",
+                        "no",
+                        "nr",
+                        "nv",
+                        "ny",
+                        "oc",
+                        "oj",
+                        "om",
+                        "or",
+                        "os",
+                        "pa",
+                        "pi",
+                        "pl",
+                        "ps",
+                        "pt",
+                        "qu",
+                        "rm",
+                        "rn",
+                        "ro",
+                        "ru",
+                        "rw",
+                        "sa",
+                        "sc",
+                        "sd",
+                        "se",
+                        "sg",
+                        "sh",
+                        "si",
+                        "sk",
+                        "sl",
+                        "sm",
+                        "sn",
+                        "so",
+                        "sq",
+                        "sr",
+                        "ss",
+                        "st",
+                        "su",
+                        "sv",
+                        "sw",
+                        "ta",
+                        "te",
+                        "tg",
+                        "th",
+                        "ti",
+                        "tk",
+                        "tl",
+                        "tn",
+                        "to",
+                        "tr",
+                        "ts",
+                        "tt",
+                        "tw",
+                        "ty",
+                        "ug",
+                        "uk",
+                        "ur",
+                        "uz",
+                        "ve",
+                        "vi",
+                        "vo",
+                        "wa",
+                        "wo",
+                        "xh",
+                        "yi",
+                        "yo",
+                        "za",
+                        "zh",
+                        "zu"
+                      ]
+                    }
+                  },
+                  {
+                    "component_id": "r4mbb5xawenvjobtz3f7fh09",
+                    "label": "Date of Birth",
+                    "type": "XdTemporal",
+                    "description": "The date a person was born.",
+                    "value": "2024-01-01T00:00:00"
+                  },
+                  {
+                    "component_id": "zg5ivimazcfmkqq0ihwd8u08",
+                    "label": "Full Name (Person)",
+                    "type": "Cluster",
+                    "description": "The parts of a person's name and how the name is used.",
+                    "items": [
+                      {
+                        "component_id": "vp4kqty0pkvoq74zmms5off6",
+                        "label": "Given Name (Person)",
+                        "type": "XdString",
+                        "description": "The name given to a person at birth or naming, distinguishing them from others in the same family. Also called first name or forename.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "min_length": 1,
+                          "max_length": 100
+                        }
+                      },
+                      {
+                        "component_id": "ls6agzlezyz259d70j9yu4ht",
+                        "label": "Middle Name (Person)",
+                        "type": "XdString",
+                        "description": "An additional given name, placed between the first given name and the surname.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "min_length": 1,
+                          "max_length": 100
+                        }
+                      },
+                      {
+                        "component_id": "y6gmu1he2x39q1vcaqml0w55",
+                        "label": "Name Prefix",
+                        "type": "XdString",
+                        "description": "An honorific or title placed before a person's name, such as Mr., Ms., Dr. or Prof.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "max_length": 20
+                        }
+                      },
+                      {
+                        "component_id": "xqydb4thjw74jjn01wwh75nw",
+                        "label": "Name Suffix",
+                        "type": "XdString",
+                        "description": "A suffix placed after a person's name, such as Jr., Sr., III, PhD, MD or Esq.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "max_length": 20
+                        }
+                      },
+                      {
+                        "component_id": "snis7881x2bvdkfcjtjsqllf",
+                        "label": "Surname (Person)",
+                        "type": "XdString",
+                        "description": "The family name of a person, shared with other members of the family. Also called last name or family name.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "min_length": 1,
+                          "max_length": 100
+                        }
+                      },
+                      {
+                        "component_id": "m3ds67as49k3pnem1cvyfojg",
+                        "label": "Name Use",
+                        "type": "XdToken",
+                        "description": "The purpose or context of a person's name.",
+                        "value": "temp",
+                        "constraints": {
+                          "enumerations": [
+                            "usual",
+                            "official",
+                            "temp",
+                            "nickname",
+                            "anonymous",
+                            "old",
+                            "maiden"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "component_id": "oc5i1awnwjpe1bxzbxoiypm3",
+            "label": "Vital Signs Panel",
+            "type": "Cluster",
+            "description": "The vital signs of one measurement session: height, weight, temperature, heart and respiratory rate, oxygen saturation, BMI and blood pressure.",
+            "items": [
+              {
+                "component_id": "e7isr4fnssug5j1v6jvf3rcq",
+                "label": "Observation Status",
+                "type": "XdToken",
+                "description": "The status of the observation result. FHIR Observation.status; ObservationStatus, version 4.0.1.",
+                "value": "final",
+                "constraints": {
+                  "enumerations": [
+                    "registered",
+                    "preliminary",
+                    "final",
+                    "amended",
+                    "corrected",
+                    "cancelled",
+                    "entered-in-error",
+                    "unknown"
+                  ]
+                }
+              },
+              {
+                "component_id": "pol24qbgsapqpib5svvl2fuz",
+                "label": "Body Height",
+                "type": "XdQuantity",
+                "description": "Body Height (LOINC 8302-2), in the Default units by slot. FHIR Observation.valueQuantity.",
+                "value": 75.8,
+                "magnitude": {
+                  "value": 75.8,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Length/Distance (SI - Metric)",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "ruwailsi13udo7um9ps4kwff",
+                "label": "Body Mass Index",
+                "type": "XdQuantity",
+                "description": "Body mass index (LOINC 39156-5) in kg/m2. FHIR Observation.valueQuantity.",
+                "value": 42.3,
+                "magnitude": {
+                  "value": 42.3,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Body Mass Index Units",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "tuwuir0e9fypbgzzmgxoemfd",
+                "label": "Body Temperature",
+                "type": "XdQuantity",
+                "description": "Body Temperature (LOINC 8310-5), in the Default units by slot. FHIR Observation.valueQuantity.",
+                "value": 24.6,
+                "magnitude": {
+                  "value": 24.6
+                },
+                "units": {
+                  "label": "Temperature (SI - Metric)",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "zhnldi5n4inog3n1kkju8d40",
+                "label": "Body Weight",
+                "type": "XdQuantity",
+                "description": "Body Weight (LOINC 29463-7), in the Default units by slot. FHIR Observation.valueQuantity.",
+                "value": 95.7,
+                "magnitude": {
+                  "value": 95.7,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Mass/Weight (SI - Metric)",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "txjn2bktuo2rpq34sx9jf50c",
+                "label": "Heart Rate",
+                "type": "XdQuantity",
+                "description": "Heart Rate (LOINC 8867-4), in the Default units by slot. FHIR Observation.valueQuantity.",
+                "value": 4.7,
+                "magnitude": {
+                  "value": 4.7,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Rate",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "fn6kexahn19o7gsulj03s1z2",
+                "label": "Oxygen Saturation",
+                "type": "XdQuantity",
+                "description": "Oxygen Saturation (LOINC 2708-6), in the Default units by slot. FHIR Observation.valueQuantity.",
+                "value": 88.3,
+                "magnitude": {
+                  "value": 88.3,
+                  "min_inclusive": 0.0,
+                  "max_inclusive": 100.0
+                },
+                "units": {
+                  "label": "Percentage",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "zr0acx9jc4xi8v49tw0mzgr4",
+                "label": "Respiratory Rate",
+                "type": "XdQuantity",
+                "description": "Respiratory Rate (LOINC 9279-1), in the Default units by slot. FHIR Observation.valueQuantity.",
+                "value": 95.5,
+                "magnitude": {
+                  "value": 95.5,
+                  "min_inclusive": 0.0
+                },
+                "units": {
+                  "label": "Rate",
+                  "symbol": "%",
+                  "system": "ISO"
+                }
+              },
+              {
+                "component_id": "enf348vi1kuulzeh019i281j",
+                "label": "Observation Date Time",
+                "type": "XdTemporal",
+                "description": "The clinically relevant time of the observation. FHIR Observation.effectiveDateTime.",
+                "value": "2024-01-01T00:00:00"
+              },
+              {
+                "component_id": "idk5p9gaakhcttexwqeypa58",
+                "label": "Blood Pressure",
+                "type": "Cluster",
+                "description": "A blood pressure reading: systolic and diastolic, body site, status and time.",
+                "items": [
+                  {
+                    "component_id": "l6c8c63zfuuur6hoy3mbje5e",
+                    "label": "Diastolic Blood Pressure",
+                    "type": "XdQuantity",
+                    "description": "Diastolic Blood Pressure (LOINC 8462-4), in the Default units by slot. FHIR Observation.valueQuantity.",
+                    "value": 5.6,
+                    "magnitude": {
+                      "value": 5.6,
+                      "min_inclusive": 0.0
+                    },
+                    "units": {
+                      "label": "Pressure",
+                      "symbol": "%",
+                      "system": "ISO"
+                    }
+                  },
+                  {
+                    "component_id": "rh1qa9pnic6px4p68wy4n3g0",
+                    "label": "Systolic Blood Pressure",
+                    "type": "XdQuantity",
+                    "description": "Systolic Blood Pressure (LOINC 8480-6), in the Default units by slot. FHIR Observation.valueQuantity.",
+                    "value": 16.6,
+                    "magnitude": {
+                      "value": 16.6,
+                      "min_inclusive": 0.0
+                    },
+                    "units": {
+                      "label": "Pressure",
+                      "symbol": "%",
+                      "system": "ISO"
+                    }
+                  },
+                  {
+                    "component_id": "e5vq1ed74p46u3xffkg33t97",
+                    "label": "Body Site (SNOMED CT)",
+                    "type": "Cluster",
+                    "description": "The body site the observation was made on. A coded value: the SNOMED CT code, its display text and the fixed code system, resolved on the code system IRI (FHIR Coding). FHIR Observation.bodySite.",
+                    "items": [
+                      {
+                        "component_id": "bicm0jcigdjnwe2e9njbd0sy",
+                        "label": "Body Site Code (SNOMED CT)",
+                        "type": "XdString",
+                        "description": "The SNOMED CT code for the body site the observation was made on. FHIR Observation.bodySite, coded in http://snomed.info/sct.",
+                        "value": "DefaultString",
+                        "constraints": {
+                          "max_length": 40
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "component_id": "u6vp5b222b9jcd63wovly6rj",
+        "label": "PROV Activity",
+        "type": "Cluster",
+        "description": "A PROV activity: what it was, when it ran, its status, and the entities, activities, agent and plan it relates to.",
+        "items": [
+          {
+            "component_id": "urbto5aks1vceh8evrhzziep",
+            "label": "Activity Description",
+            "type": "XdString",
+            "description": "A description of what the activity does and why.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "yfhcn4ujfgqko6zd1j0iodjz",
+            "label": "Activity Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV activity: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "xtl5i6u2xoz0f2eelyv5rmg0",
+            "label": "Activity Label",
+            "type": "XdString",
+            "description": "A human-readable label for a PROV activity.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ap28gmkpaudhgotuoug0ufzv",
+            "label": "Activity Location",
+            "type": "XdString",
+            "description": "Where the activity took place (prov:atLocation), as text.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "rroiv41j2gljpn25ivl25i02",
+            "label": "Activity Type",
+            "type": "XdString",
+            "description": "The kind of activity, in the vocabulary of the domain (prov:type).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "ithawno454b9s0icatoz70kg",
+            "label": "Error Message",
+            "type": "XdString",
+            "description": "The error the activity reported, if it failed.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "y6gmgdstub2r1k1rm565awtk",
+            "label": "Had Plan Reference",
+            "type": "XdString",
+            "description": "The plan the activity followed (prov:hadPlan). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vutnulo7rwl7cjvmbj1adprz",
+            "label": "Used Entity Reference",
+            "type": "XdString",
+            "description": "An entity the activity used (prov:used). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "e81q10qaepnka2jia3apted1",
+            "label": "Was Associated With Reference",
+            "type": "XdString",
+            "description": "The agent associated with the activity (prov:wasAssociatedWith). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "vebq05x1azwstngz1fiuipxe",
+            "label": "Was Ended By Reference",
+            "type": "XdString",
+            "description": "The entity that ended the activity (prov:wasEndedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "xuup8sfy7ed8noq4ilzsdzql",
+            "label": "Was Informed By Reference",
+            "type": "XdString",
+            "description": "An activity that informed this one (prov:wasInformedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "z6b6bm8vwva4qxaylwunz5im",
+            "label": "Was Started By Reference",
+            "type": "XdString",
+            "description": "The entity that started the activity (prov:wasStartedBy). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lt8gq0d1x5bdff7zrs7zz4ew",
+            "label": "Activity Status",
+            "type": "XdToken",
+            "description": "The state of an activity, from the Data Privacy Vocabulary activity status concepts.",
+            "value": "ActivityPlanned",
+            "constraints": {
+              "enumerations": [
+                "ActivityProposed",
+                "ActivityPlanned",
+                "ActivityOngoing",
+                "ActivityHalted",
+                "ActivityCompleted",
+                "ActivityNotCompleted"
+              ]
+            }
+          },
+          {
+            "component_id": "fwffccxv8esthcgff02lf1z3",
+            "label": "Ended At",
+            "type": "XdTemporal",
+            "description": "When the activity ended (prov:endedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          },
+          {
+            "component_id": "jzo85vycye8l4vdshgrgpbm1",
+            "label": "Started At",
+            "type": "XdTemporal",
+            "description": "When the activity started (prov:startedAtTime).",
+            "value": "2024-01-01T00:00:00"
+          }
+        ]
+      },
+      {
+        "component_id": "s7h1g0a5mndprwfk38ypflwu",
+        "label": "PROV Agent",
+        "type": "Cluster",
+        "description": "A PROV agent: a person, organization or software agent, with its identity, contact and delegation.",
+        "items": [
+          {
+            "component_id": "g59d6kmh6yzt1o2ljjbwd1m1",
+            "label": "Acted On Behalf Of Reference",
+            "type": "XdString",
+            "description": "The agent on whose behalf this agent acted (prov:actedOnBehalfOf). Holds the IRI of the referenced thing.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 2000
+            }
+          },
+          {
+            "component_id": "lhttl1j5dijqwitqrsiwf3n2",
+            "label": "Agent Description",
+            "type": "XdString",
+            "description": "A description of the agent and its responsibilities.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 4000
+            }
+          },
+          {
+            "component_id": "bvxa7u1gx89nrlyjl4l0x4rb",
+            "label": "Agent Email",
+            "type": "XdString",
+            "description": "The agent's email address (foaf:mbox).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "e2oitaxu8qmc3tmv354ytkz7",
+            "label": "Agent Identifier",
+            "type": "XdString",
+            "description": "The identifier of a PROV agent: a URI or another globally unique identifier.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "zgnshka17odaq1oroprf59uq",
+            "label": "Agent Name",
+            "type": "XdString",
+            "description": "The name of the agent (foaf:name).",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "diazzuoyvp2ahyt34za2oct8",
+            "label": "Agent Organization Name",
+            "type": "XdString",
+            "description": "The organization the agent belongs to or is.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "z11a8fxljsa85hl9vya7oxds",
+            "label": "Software Name",
+            "type": "XdString",
+            "description": "The name of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 255
+            }
+          },
+          {
+            "component_id": "tyqb17v2attbuu35cvpd07vy",
+            "label": "Software Version",
+            "type": "XdString",
+            "description": "The version of a software agent.",
+            "value": "DefaultString",
+            "constraints": {
+              "max_length": 60
+            }
+          },
+          {
+            "component_id": "qnu4571wlhiqe1w451vjqix2",
+            "label": "PROV Agent Type",
+            "type": "XdToken",
+            "description": "The kind of PROV agent: person, organization or software agent.",
+            "value": "Person",
+            "constraints": {
+              "enumerations": [
+                "Person",
+                "Organization",
+                "SoftwareAgent"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
