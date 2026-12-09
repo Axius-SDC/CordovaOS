@@ -8,7 +8,7 @@ republished (4.3.0 lost a day to that), so the generators resolve them from
 
     s = Schema.for_dm("ftluo2nybgxmn7mawttoos20")
     s.cluster("Patient Record")                       -> "ms-ygtbvvmzcw3ukfsg3axqry97"
-    s.leaf("Patient Record/National ID (CID)")        -> ("ms-nj7s1gk45tfgyooxpz0qaha3", "ms-znhjge005ihiusslkmbcc4h4")
+    s.leaf("Patient Record/National ID (CID)")        -> ("ms-fqp0tz4huaky1x4ube9aqoij", "ms-znhjge005ihiusslkmbcc4h4")
     s.enums("Visit Record/Outcome")                   -> ["Treated and Released", ...]
     s.units("Visit Record/Body Temperature")          -> "Temperature (SI - Metric)"
 

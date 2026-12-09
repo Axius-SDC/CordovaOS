@@ -1,0 +1,1731 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sdc4: <https://semanticdatacharter.com/ns/sdc4/> .
+@prefix sdc4-meta: <https://semanticdatacharter.com/ontology/sdc4-meta/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sdc4:mc-ap28gmkpaudhgotuoug0ufzv-shape a sh:NodeShape ;
+    rdfs:label "Activity Location" ;
+    rdfs:comment "Where the activity took place (prov:atLocation), as text." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-ap28gmkpaudhgotuoug0ufzv ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-b4vjcn948n4iemxp2w7pz7hn-shape a sh:NodeShape ;
+    rdfs:label "Credential Type" ;
+    rdfs:comment "Type of academic credential awarded" ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "Primary Certificate"^^xsd:token "Secondary Diploma"^^xsd:token "Associate Degree"^^xsd:token "Bachelor's Degree"^^xsd:token "Master's Degree"^^xsd:token "Doctoral Degree"^^xsd:token "Professional Certificate"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-b4vjcn948n4iemxp2w7pz7hn ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-bvxa7u1gx89nrlyjl4l0x4rb-shape a sh:NodeShape ;
+    rdfs:label "Agent Email" ;
+    rdfs:comment "The agent's email address (foaf:mbox)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-bvxa7u1gx89nrlyjl4l0x4rb ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-cdbzc0blnnj8q2bjxrk5zz5c-shape a sh:NodeShape ;
+    rdfs:label "System Identifier" ;
+    rdfs:comment "The system that handled the item (FHIR AuditEvent.source.observer; SDC AuditType.system-id)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-cdbzc0blnnj8q2bjxrk5zz5c ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-cosoi95n27cwpxl0uphg2xq7-shape a sh:NodeShape ;
+    rdfs:label "Education Records Protocol" ;
+    rdfs:comment "Protocol reference for the Education Record data model. Informed by the UNESCO International Standard Classification of Education (ISCED 2011), the Bologna Process framework for higher education records, and national student records management standards." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 500 ;
+                        sh:minCount 1 ;
+                        sh:minLength 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-cosoi95n27cwpxl0uphg2xq7 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-cxsgrem7g8vg9er77sd303bv-shape a sh:NodeShape ;
+    rdfs:label "Education Status" ;
+    rdfs:comment "A status of a person's education. NIEM 6.0 nc:EducationStatus. The status as text (nc:StatusText)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-cxsgrem7g8vg9er77sd303bv ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-diazzuoyvp2ahyt34za2oct8-shape a sh:NodeShape ;
+    rdfs:label "Agent Organization Name" ;
+    rdfs:comment "The organization the agent belongs to or is." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-diazzuoyvp2ahyt34za2oct8 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-dl72d4nnlio02iw0arfyf8b8-shape a sh:NodeShape ;
+    rdfs:label "Audit Entity Reference" ;
+    rdfs:comment "The entity the event concerns (FHIR AuditEvent.entity.what). Holds the IRI of the referenced thing." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-dl72d4nnlio02iw0arfyf8b8 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-e2oitaxu8qmc3tmv354ytkz7-shape a sh:NodeShape ;
+    rdfs:label "Agent Identifier" ;
+    rdfs:comment "The identifier of a PROV agent: a URI or another globally unique identifier." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-e2oitaxu8qmc3tmv354ytkz7 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-e81q10qaepnka2jia3apted1-shape a sh:NodeShape ;
+    rdfs:label "Was Associated With Reference" ;
+    rdfs:comment "The agent associated with the activity (prov:wasAssociatedWith). Holds the IRI of the referenced thing." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-e81q10qaepnka2jia3apted1 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-eh0rrl3vu0lppj2gsx75bdz2-shape a sh:NodeShape ;
+    rdfs:label "System Location Name" ;
+    rdfs:comment "The site or facility that handled the item (FHIR AuditEvent.agent.location; prov:atLocation)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-eh0rrl3vu0lppj2gsx75bdz2 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-fqp0tz4huaky1x4ube9aqoij-shape a sh:NodeShape ;
+    rdfs:label "National ID (CID)" ;
+    rdfs:comment "Cordova National Identity Number. Format: COR-PPCC-NNNNNN where PP is the two-letter province code (AL=Aldara, BR=Brevina, CE=Celara), CC is the two-digit city code (01-03), and NNNNNN is a six-digit sequence number. Issued at birth or naturalization. Required for all government transactions." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:COR-(AL|BR|CE)0[1-3]-[0-9]{6})$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-fqp0tz4huaky1x4ube9aqoij ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-fvczxmrnip5iyjxeyreakxmc-shape a sh:NodeShape ;
+    rdfs:label "Enrollment Status" ;
+    rdfs:comment "Current enrollment status" ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "Active"^^xsd:token "Graduated"^^xsd:token "Withdrawn"^^xsd:token "Suspended"^^xsd:token "On Leave"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-fvczxmrnip5iyjxeyreakxmc ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-fwffccxv8esthcgff02lf1z3-shape a sh:NodeShape ;
+    rdfs:label "Ended At" ;
+    rdfs:comment "When the activity ended (prov:endedAtTime)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:dateTime ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtemporal-datetime ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-fwffccxv8esthcgff02lf1z3 ;
+    sdc4-meta:sdcType "XdTemporalType" .
+
+sdc4:mc-g59d6kmh6yzt1o2ljjbwd1m1-shape a sh:NodeShape ;
+    rdfs:label "Acted On Behalf Of Reference" ;
+    rdfs:comment "The agent on whose behalf this agent acted (prov:actedOnBehalfOf). Holds the IRI of the referenced thing." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-g59d6kmh6yzt1o2ljjbwd1m1 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-g7gz7adgd2fh6egkt84jnx7m-shape a sh:NodeShape ;
+    rdfs:label "Length/Distance (SI - Metric)" ;
+    rdfs:comment "SI units of length: millimetre, centimetre, metre, kilometre." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:in ( "mm" "cm" "m" "km" ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-g7gz7adgd2fh6egkt84jnx7m ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-gug5dhtqfv7exbgmm2raxpkq-shape a sh:NodeShape ;
+    rdfs:label "Digital Signature Proof" ;
+    rdfs:comment "Cryptographic proof of attestation (digital signature)" ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-gug5dhtqfv7exbgmm2raxpkq ;
+    sdc4-meta:sdcType "XdFileType" .
+
+sdc4:mc-hp420l0x5p6z0tk7nbcpsg0k-shape a sh:NodeShape ;
+    rdfs:label "Activity: Main path states" ;
+    rdfs:comment "States of the Main path path of the Activity workflow, in order: ActivityProposed, ActivityPlanned, ActivityOngoing, ActivityCompleted. A transition is legal between adjacent states. An activity's lifecycle in the Data Privacy Vocabulary: proposed, planned, ongoing, halted, completed, not completed." ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:in ( 0.0 1.0 2.0 3.0 ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path sdc4:ordinal ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-hp420l0x5p6z0tk7nbcpsg0k ;
+    sdc4-meta:sdcType "XdOrdinalType" .
+
+sdc4:mc-hpfhjz4i0rf86nvoe9y602ru-shape a sh:NodeShape ;
+    rdfs:label "Education Record Attestation Reason" ;
+    rdfs:comment "Reason for attesting this education record" ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 500 ;
+                        sh:minCount 1 ;
+                        sh:minLength 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-hpfhjz4i0rf86nvoe9y602ru ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-hwhzdmk0gg8aytjiisot0aml-shape a sh:NodeShape ;
+    rdfs:label "City" ;
+    rdfs:comment "One of the nine cities in the Republic of Cordova." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "Porto Sereno"^^xsd:token "Vistamar"^^xsd:token "Rioseco"^^xsd:token "Campoluz"^^xsd:token "Tierraverde"^^xsd:token "Montecara"^^xsd:token "Novaciudad"^^xsd:token "Piedrasol"^^xsd:token "Lagunavista"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-hwhzdmk0gg8aytjiisot0aml ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-icmtsb3f7ha2g01y47sdr552-shape a sh:NodeShape ;
+    rdfs:label "Geodetic Datum" ;
+    rdfs:comment "The coordinate reference system of a latitude and longitude pair, by EPSG code. WGS 84 (EPSG:4326) is what GPS and most web maps use." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "EPSG:4326"^^xsd:token "EPSG:4269"^^xsd:token "EPSG:4258"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-icmtsb3f7ha2g01y47sdr552 ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-ik5nejg631c0eqetamv9ebew-shape a sh:NodeShape ;
+    rdfs:label "Education Description" ;
+    rdfs:comment "A description of a person's educational background. NIEM 6.0 nc:EducationDescriptionText." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 4000 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-ik5nejg631c0eqetamv9ebew ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-irdkwalv7nxm8wkngzgfl2di-shape a sh:NodeShape ;
+    rdfs:label "Student ID" ;
+    rdfs:comment "Institution-assigned student identifier" ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 50 ;
+                        sh:minCount 1 ;
+                        sh:minLength 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-irdkwalv7nxm8wkngzgfl2di ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-ithawno454b9s0icatoz70kg-shape a sh:NodeShape ;
+    rdfs:label "Error Message" ;
+    rdfs:comment "The error the activity reported, if it failed." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 4000 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-ithawno454b9s0icatoz70kg ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-j0guci7y3gerygjc4hkgbgcr-shape a sh:NodeShape ;
+    rdfs:label "Activity: activityhalted activitynotcompleted states" ;
+    rdfs:comment "States of the activityhalted activitynotcompleted path of the Activity workflow, in order: ActivityHalted, ActivityNotCompleted. A transition is legal between adjacent states. An activity's lifecycle in the Data Privacy Vocabulary: proposed, planned, ongoing, halted, completed, not completed." ;
+    sh:property [ sh:datatype xsd:decimal ;
+            sh:in ( 0.0 1.0 ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path sdc4:ordinal ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-j0guci7y3gerygjc4hkgbgcr ;
+    sdc4-meta:sdcType "XdOrdinalType" .
+
+sdc4:mc-jbk6gxzta9vwbd76l0w55x80-shape a sh:NodeShape ;
+    rdfs:label "Education Level" ;
+    rdfs:comment "The highest level of education a person has completed. Each value is defined by an NCI Thesaurus concept under Education Level." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "no-formal-schooling"^^xsd:token "less-than-high-school"^^xsd:token "high-school"^^xsd:token "ged"^^xsd:token "some-college"^^xsd:token "associate"^^xsd:token "bachelor"^^xsd:token "master"^^xsd:token "professional-doctorate"^^xsd:token "academic-doctorate"^^xsd:token "unknown"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-jbk6gxzta9vwbd76l0w55x80 ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-jzo85vycye8l4vdshgrgpbm1-shape a sh:NodeShape ;
+    rdfs:label "Started At" ;
+    rdfs:comment "When the activity started (prov:startedAtTime)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:dateTime ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtemporal-datetime ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-jzo85vycye8l4vdshgrgpbm1 ;
+    sdc4-meta:sdcType "XdTemporalType" .
+
+sdc4:mc-kxlynn822smks2d7auqmo5dz-shape a sh:NodeShape ;
+    rdfs:label "Education Qualification Expiration Date" ;
+    rdfs:comment "A date on which an educational qualification becomes no longer valid. NIEM 6.0 nc:EducationQualificationExpirationDate." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:date ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtemporal-date ] ] [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:dateTime ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtemporal-datetime ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-kxlynn822smks2d7auqmo5dz ;
+    sdc4-meta:sdcType "XdTemporalType" .
+
+sdc4:mc-lbmsxiivdkc1efhupgx94dtx-shape a sh:NodeShape ;
+    rdfs:label "PROV Agent Type" ;
+    rdfs:comment "Classification of agents responsible for activities and entities in W3C PROV-DM. Agents bear responsibility for activities and entity generation." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "Person"^^xsd:token "Organization"^^xsd:token "SoftwareAgent"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-lbmsxiivdkc1efhupgx94dtx ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-lbz0n3t5ggbamot6ktib1vd0-shape a sh:NodeShape ;
+    rdfs:label "Audit Agent Reference" ;
+    rdfs:comment "The acting agent (FHIR AuditEvent.agent.who). Holds the IRI of the referenced thing." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-lbz0n3t5ggbamot6ktib1vd0 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-lgam25khvx0jgajxrp2nc5mv-shape a sh:NodeShape ;
+    rdfs:label "On Behalf Of Reference" ;
+    rdfs:comment "The party on whose behalf the agent acted (FHIR agent.onBehalfOf; prov:actedOnBehalfOf). Holds the IRI of the referenced thing." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-lgam25khvx0jgajxrp2nc5mv ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-lhttl1j5dijqwitqrsiwf3n2-shape a sh:NodeShape ;
+    rdfs:label "Agent Description" ;
+    rdfs:comment "A description of the agent and its responsibilities." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 4000 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-lhttl1j5dijqwitqrsiwf3n2 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-lt8gq0d1x5bdff7zrs7zz4ew-shape a sh:NodeShape ;
+    rdfs:label "Activity Status" ;
+    rdfs:comment "The state of an activity, from the Data Privacy Vocabulary activity status concepts." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "ActivityProposed"^^xsd:token "ActivityPlanned"^^xsd:token "ActivityOngoing"^^xsd:token "ActivityHalted"^^xsd:token "ActivityCompleted"^^xsd:token "ActivityNotCompleted"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-lt8gq0d1x5bdff7zrs7zz4ew ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-md575zk053zkpvfugpzvd2ls-shape a sh:NodeShape ;
+    rdfs:label "Date Awarded" ;
+    rdfs:comment "Date the credential was officially awarded" ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:date ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtemporal-date ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-md575zk053zkpvfugpzvd2ls ;
+    sdc4-meta:sdcType "XdTemporalType" .
+
+sdc4:mc-n61wn61vxho2qmbl5rdgnipm-shape a sh:NodeShape ;
+    rdfs:label "Expected Completion Date" ;
+    rdfs:comment """Expected date of program completion
+
+---""" ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:date ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtemporal-date ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-n61wn61vxho2qmbl5rdgnipm ;
+    sdc4-meta:sdcType "XdTemporalType" .
+
+sdc4:mc-o439m3swa0dj8mil1xmhtz55-shape a sh:NodeShape ;
+    rdfs:label "Education In Progress Indicator" ;
+    rdfs:comment "True if a person's formal education is still in progress; false otherwise. NIEM 6.0 nc:EducationInProgressIndicator." ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:in ( "true" ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:true-value ] ] [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:in ( "false" ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:false-value ] ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-o439m3swa0dj8mil1xmhtz55 ;
+    sdc4-meta:sdcType "XdBooleanType" .
+
+sdc4:mc-o5xsda5hpb28ryilkhdji1gi-shape a sh:NodeShape ;
+    rdfs:label "Education Qualification Text" ;
+    rdfs:comment "A degree, certificate, credit, or other educational qualification obtained by a person. NIEM 6.0 nc:EducationQualificationText." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 4000 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-o5xsda5hpb28ryilkhdji1gi ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-o77vwg7rktjazt7tdxhx7juk-shape a sh:NodeShape ;
+    rdfs:label "Audit Event Action" ;
+    rdfs:comment "The operation performed in a logged access event (FHIR AuditEvent.action). Read and Execute change no state and are audit facts, not workflow moves." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "C"^^xsd:token "R"^^xsd:token "U"^^xsd:token "D"^^xsd:token "E"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-o77vwg7rktjazt7tdxhx7juk ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-o87tv977uxnegwckzso3xf4z-shape a sh:NodeShape ;
+    rdfs:label "Education Record Attested View" ;
+    rdfs:comment "Attested view of an education record document" ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-o87tv977uxnegwckzso3xf4z ;
+    sdc4-meta:sdcType "XdFileType" .
+
+sdc4:mc-of8ciqg8afcfh43eshxctfwj-shape a sh:NodeShape ;
+    rdfs:label "Education Record 4.5.0" ;
+    sh:property [ sh:in ( "valid" "valid_with_ev" "invalid" ) ;
+            sh:maxCount 1 ;
+            sh:message "A record must state its validation status" ;
+            sh:minCount 1 ;
+            sh:path sdc4:validationStatus ] ;
+    sh:targetClass sdc4:dm-of8ciqg8afcfh43eshxctfwj ;
+    sdc4-meta:generatedAt "2026-12-08T18:20:51.075607+00:00"^^xsd:dateTime .
+
+sdc4:mc-onj0p50oeldicgsyn89zdur8-shape a sh:NodeShape ;
+    rdfs:label "Activity: activityhalted activityongoing states" ;
+    rdfs:comment "States of the activityhalted activityongoing path of the Activity workflow, in order: ActivityHalted, ActivityOngoing. A transition is legal between adjacent states. An activity's lifecycle in the Data Privacy Vocabulary: proposed, planned, ongoing, halted, completed, not completed." ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:datatype xsd:decimal ;
+            sh:in ( 0.0 1.0 ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path sdc4:ordinal ] ;
+    sh:targetClass sdc4:mc-onj0p50oeldicgsyn89zdur8 ;
+    sdc4-meta:sdcType "XdOrdinalType" .
+
+sdc4:mc-onso175913joaim6s02k2l82-shape a sh:NodeShape ;
+    rdfs:label "organization_name" ;
+    rdfs:comment "Legal or official name of the organization." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 200 ;
+                        sh:minCount 1 ;
+                        sh:minLength 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-onso175913joaim6s02k2l82 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-orfh3fk40nv9ofmsosafgp1v-shape a sh:NodeShape ;
+    rdfs:label "Audit Event Outcome" ;
+    rdfs:comment "The result of an audited event (FHIR AuditEvent.outcome)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "0"^^xsd:token "4"^^xsd:token "8"^^xsd:token "12"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-orfh3fk40nv9ofmsosafgp1v ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-p5i878h8ijs79875fznjgmrb-shape a sh:NodeShape ;
+    rdfs:label "Institution Type" ;
+    rdfs:comment "Classification of the educational institution" ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "Primary School"^^xsd:token "Secondary School"^^xsd:token "University"^^xsd:token "Technical Institute"^^xsd:token "Graduate School"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-p5i878h8ijs79875fznjgmrb ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-p5n1prvlec56ymu3r79wpay7-shape a sh:NodeShape ;
+    rdfs:label "Latitude" ;
+    rdfs:comment "Geographic latitude in decimal degrees, -90 to +90." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:decimal ;
+                        sh:maxCount 1 ;
+                        sh:maxInclusive 90.00000 ;
+                        sh:minCount 1 ;
+                        sh:minInclusive -90.00000 ;
+                        sh:path sdc4:xdquantity-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:in ( "°" ) ;
+            sh:maxCount 1 ;
+            sh:message "Units must be one the model allows" ;
+            sh:minCount 1 ;
+            sh:path sdc4:units ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-p5n1prvlec56ymu3r79wpay7 ;
+    sdc4-meta:sdcType "XdQuantityType" .
+
+sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr-shape a sh:NodeShape ;
+    rdfs:label "Purpose of Use" ;
+    rdfs:comment "Why the information was used (HL7 v3 ActReason purpose of use). Activity context, not an access-control tag." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "TREAT"^^xsd:token "ETREAT"^^xsd:token "COC"^^xsd:token "HPAYMT"^^xsd:token "HOPERAT"^^xsd:token "HRESCH"^^xsd:token "CLINTRCH"^^xsd:token "PUBHLTH"^^xsd:token "PATRQT"^^xsd:token "HLEGAL"^^xsd:token "HMARKT"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-q1dmrnj9tdcoxcvjd0348mpr ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-qk5h5kqf81he6oosml7lsq9d-shape a sh:NodeShape ;
+    rdfs:label "Honors" ;
+    rdfs:comment "Academic honors received, if any" ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "None"^^xsd:token "Cum Laude"^^xsd:token "Magna Cum Laude"^^xsd:token "Summa Cum Laude"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-qk5h5kqf81he6oosml7lsq9d ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-qnu4571wlhiqe1w451vjqix2-shape a sh:NodeShape ;
+    rdfs:label "PROV Agent Type" ;
+    rdfs:comment "The kind of PROV agent: person, organization or software agent." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "Person"^^xsd:token "Organization"^^xsd:token "SoftwareAgent"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-qnu4571wlhiqe1w451vjqix2 ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-qu30uaogycv7p18tb58alubk-shape a sh:NodeShape ;
+    rdfs:label "Data Subject Reference" ;
+    rdfs:comment "The data subject or patient the event concerns (FHIR AuditEvent.patient; SDC DM.subject). Holds the IRI of the referenced thing." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-qu30uaogycv7p18tb58alubk ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-rh3cwigrfl2z7cz2djd20rc3-shape a sh:NodeShape ;
+    rdfs:label "Cordova System Identifier" ;
+    rdfs:comment "The identifier of the Cordova government system that created, committed or handled the record (PROV agent identifier; the audit's system id)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 120 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-rh3cwigrfl2z7cz2djd20rc3 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-rpftc7ad7egxa8h70vfhh96v-shape a sh:NodeShape ;
+    rdfs:label "Enrollment Date" ;
+    rdfs:comment "Date the student enrolled in the program" ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:date ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtemporal-date ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-rpftc7ad7egxa8h70vfhh96v ;
+    sdc4-meta:sdcType "XdTemporalType" .
+
+sdc4:mc-rroiv41j2gljpn25ivl25i02-shape a sh:NodeShape ;
+    rdfs:label "Activity Type" ;
+    rdfs:comment "The kind of activity, in the vocabulary of the domain (prov:type)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-rroiv41j2gljpn25ivl25i02 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-rw24p8yjm8dmdnvw7egxi2uv-shape a sh:NodeShape ;
+    rdfs:label "Education Record Access Control" ;
+    rdfs:comment "Access control policy for education records using W3C Data Privacy Vocabulary. Enforces role-based access for school administrators, students, parents, and credentialing bodies. Governs dpv:AcademicData including transcripts, enrollment status, and certifications." ;
+    sh:property [ sh:datatype xsd:anyURI ;
+            sh:hasValue "https://w3id.org/dpv/2.2"^^xsd:anyURI ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path sdc4:link ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-rw24p8yjm8dmdnvw7egxi2uv ;
+    sdc4-meta:sdcType "XdLinkType" .
+
+sdc4:mc-s6prj82cusa8y0r4jow2ipez-shape a sh:NodeShape ;
+    rdfs:label "Activity: activityongoing activityhalted states" ;
+    rdfs:comment "States of the activityongoing activityhalted path of the Activity workflow, in order: ActivityOngoing, ActivityHalted. A transition is legal between adjacent states. An activity's lifecycle in the Data Privacy Vocabulary: proposed, planned, ongoing, halted, completed, not completed." ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:datatype xsd:decimal ;
+            sh:in ( 0.0 1.0 ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path sdc4:ordinal ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-s6prj82cusa8y0r4jow2ipez ;
+    sdc4-meta:sdcType "XdOrdinalType" .
+
+sdc4:mc-sbzsfieanbn02aaxscl38nx1-shape a sh:NodeShape ;
+    rdfs:label "Longitude" ;
+    rdfs:comment "Geographic longitude in decimal degrees, -180 to +180." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:decimal ;
+                        sh:maxCount 1 ;
+                        sh:maxInclusive 180.00000 ;
+                        sh:minCount 1 ;
+                        sh:minInclusive -180.00000 ;
+                        sh:path sdc4:xdquantity-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:datatype xsd:string ;
+            sh:in ( "°" ) ;
+            sh:maxCount 1 ;
+            sh:message "Units must be one the model allows" ;
+            sh:minCount 1 ;
+            sh:path sdc4:units ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-sbzsfieanbn02aaxscl38nx1 ;
+    sdc4-meta:sdcType "XdQuantityType" .
+
+sdc4:mc-su36p04drmw1szee9cw51mgw-shape a sh:NodeShape ;
+    rdfs:label "Degrees (Angle)" ;
+    rdfs:comment "Plane angle in decimal degrees, as used for latitude and longitude." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:in ( "°" ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-su36p04drmw1szee9cw51mgw ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-tyqb17v2attbuu35cvpd07vy-shape a sh:NodeShape ;
+    rdfs:label "Software Version" ;
+    rdfs:comment "The version of a software agent." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 60 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-tyqb17v2attbuu35cvpd07vy ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-tzlddggynqroawj94gss43a1-shape a sh:NodeShape ;
+    rdfs:label "Education Qualification Issued Date" ;
+    rdfs:comment "A date on which an educational qualification was issued. NIEM 6.0 nc:EducationQualificationIssuedDate." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:date ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtemporal-date ] ] [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:dateTime ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtemporal-datetime ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-tzlddggynqroawj94gss43a1 ;
+    sdc4-meta:sdcType "XdTemporalType" .
+
+sdc4:mc-urbto5aks1vceh8evrhzziep-shape a sh:NodeShape ;
+    rdfs:label "Activity Description" ;
+    rdfs:comment "A description of what the activity does and why." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 4000 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-urbto5aks1vceh8evrhzziep ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-vebq05x1azwstngz1fiuipxe-shape a sh:NodeShape ;
+    rdfs:label "Was Ended By Reference" ;
+    rdfs:comment "The entity that ended the activity (prov:wasEndedBy). Holds the IRI of the referenced thing." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-vebq05x1azwstngz1fiuipxe ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-vs0co9ofhfilcfepolymfkgh-shape a sh:NodeShape ;
+    rdfs:label "Education Level Text" ;
+    rdfs:comment "A level of education reached by a person. NIEM 6.0 nc:EducationLevelText." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 4000 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-vs0co9ofhfilcfepolymfkgh ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-vutnulo7rwl7cjvmbj1adprz-shape a sh:NodeShape ;
+    rdfs:label "Used Entity Reference" ;
+    rdfs:comment "An entity the activity used (prov:used). Holds the IRI of the referenced thing." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-vutnulo7rwl7cjvmbj1adprz ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-wajedlimje6qywslsmgjf7yu-shape a sh:NodeShape ;
+    rdfs:label "Audit Event Identifier" ;
+    rdfs:comment "The identifier of the audit event." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-wajedlimje6qywslsmgjf7yu ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-wiako8e59mi30rsj5mg0v2hi-shape a sh:NodeShape ;
+    rdfs:label "Education Qualification Description" ;
+    rdfs:comment "A description of an educational qualification. NIEM 6.0 nc:EducationQualificationDescriptionText." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 4000 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-wiako8e59mi30rsj5mg0v2hi ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-x5axon2x8uymw61i9npwjry9-shape a sh:NodeShape ;
+    rdfs:label "Confidentiality" ;
+    rdfs:comment "The level of protection the information requires (HL7 v3 Confidentiality). At assembly the value populates a component's act tag." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "U"^^xsd:token "L"^^xsd:token "M"^^xsd:token "N"^^xsd:token "R"^^xsd:token "V"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-x5axon2x8uymw61i9npwjry9 ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-xfhkdup2hdkyvs5jy1jxo0b5-shape a sh:NodeShape ;
+    rdfs:label "Education Qualification Institution Reference" ;
+    rdfs:comment "An organization such as a college, school, or certification body which issues a qualification to a person. NIEM 6.0 nc:EducationQualificationInstitution. Holds the IRI of the referenced Organization record." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-xfhkdup2hdkyvs5jy1jxo0b5 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-xhwniq5a43lg0f3e8yu7bydv-shape a sh:NodeShape ;
+    rdfs:label "Audit Recorded At" ;
+    rdfs:comment "When the audit event was recorded (FHIR AuditEvent.recorded)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:dateTime ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtemporal-datetime ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-xhwniq5a43lg0f3e8yu7bydv ;
+    sdc4-meta:sdcType "XdTemporalType" .
+
+sdc4:mc-xtl5i6u2xoz0f2eelyv5rmg0-shape a sh:NodeShape ;
+    rdfs:label "Activity Label" ;
+    rdfs:comment "A human-readable label for a PROV activity." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-xtl5i6u2xoz0f2eelyv5rmg0 ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-xuup8sfy7ed8noq4ilzsdzql-shape a sh:NodeShape ;
+    rdfs:label "Was Informed By Reference" ;
+    rdfs:comment "An activity that informed this one (prov:wasInformedBy). Holds the IRI of the referenced thing." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-xuup8sfy7ed8noq4ilzsdzql ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-y6gmgdstub2r1k1rm565awtk-shape a sh:NodeShape ;
+    rdfs:label "Had Plan Reference" ;
+    rdfs:comment "The plan the activity followed (prov:hadPlan). Holds the IRI of the referenced thing." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-y6gmgdstub2r1k1rm565awtk ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-yfhcn4ujfgqko6zd1j0iodjz-shape a sh:NodeShape ;
+    rdfs:label "Activity Identifier" ;
+    rdfs:comment "The identifier of a PROV activity: a URI or another globally unique identifier." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-yfhcn4ujfgqko6zd1j0iodjz ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-yuroww97snwzgv776ubgga1b-shape a sh:NodeShape ;
+    rdfs:label "Altitude" ;
+    rdfs:comment "Height above the reference ellipsoid or sea level, in SI length units." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:decimal ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdquantity-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:in ( "mm" "cm" "m" "km" ) ;
+            sh:maxCount 1 ;
+            sh:message "Units must be one the model allows" ;
+            sh:minCount 1 ;
+            sh:path sdc4:units ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-yuroww97snwzgv776ubgga1b ;
+    sdc4-meta:sdcType "XdQuantityType" .
+
+sdc4:mc-z11a8fxljsa85hl9vya7oxds-shape a sh:NodeShape ;
+    rdfs:label "Software Name" ;
+    rdfs:comment "The name of a software agent." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-z11a8fxljsa85hl9vya7oxds ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-z6b6bm8vwva4qxaylwunz5im-shape a sh:NodeShape ;
+    rdfs:label "Was Started By Reference" ;
+    rdfs:comment "The entity that started the activity (prov:wasStartedBy). Holds the IRI of the referenced thing." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ;
+                        sh:pattern "^(?:\\S+)$" ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-z6b6bm8vwva4qxaylwunz5im ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl-shape a sh:NodeShape ;
+    rdfs:label "Provenance Agent Type" ;
+    rdfs:comment "The functional role of an agent in an activity (FHIR Provenance.agent.type)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "enterer"^^xsd:token "performer"^^xsd:token "author"^^xsd:token "editor"^^xsd:token "verifier"^^xsd:token "legal"^^xsd:token "attester"^^xsd:token "informant"^^xsd:token "custodian"^^xsd:token "transmitter"^^xsd:token "assembler"^^xsd:token "transformer"^^xsd:token "composer"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-z8khthbfgqvxxc6jkp6r9mdl ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-zbtauckr6lu51mrs65dw0t0u-shape a sh:NodeShape ;
+    rdfs:label "Province" ;
+    rdfs:comment "One of the three provinces of the Republic of Cordova. Used across civil registry, property, tax, and all geographic records." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "Aldara"^^xsd:token "Brevina"^^xsd:token "Celara"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-zbtauckr6lu51mrs65dw0t0u ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-zgnshka17odaq1oroprf59uq-shape a sh:NodeShape ;
+    rdfs:label "Agent Name" ;
+    rdfs:comment "The name of the agent (foaf:name)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ],
+        [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ] ;
+    sh:targetClass sdc4:mc-zgnshka17odaq1oroprf59uq ;
+    sdc4-meta:sdcType "XdStringType" .
+
+sdc4:mc-zwq4ztjf74u07dm1rii97tro-shape a sh:NodeShape ;
+    rdfs:label "organization_type" ;
+    rdfs:comment "Type of organization." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:token ;
+                        sh:in ( "corporation"^^xsd:token "government"^^xsd:token "nonprofit"^^xsd:token "academic"^^xsd:token "department"^^xsd:token "vendor"^^xsd:token ) ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path sdc4:xdtoken-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-zwq4ztjf74u07dm1rii97tro ;
+    sdc4-meta:sdcType "XdTokenType" .
+
+sdc4:mc-zx8c4folv62vrh28o733ch8p-shape a sh:NodeShape ;
+    rdfs:label "organization_identifier" ;
+    rdfs:comment "Official identifier for the organization (e.g., DUNS, tax ID)." ;
+    sh:message "A value must conform to the schema, or carry an Exceptional Value in its place" ;
+    sh:or ( [ a sh:NodeShape ;
+                sh:property [ sh:datatype xsd:string ;
+                        sh:maxCount 1 ;
+                        sh:maxLength 255 ;
+                        sh:minCount 1 ;
+                        sh:minLength 1 ;
+                        sh:path sdc4:xdstring-value ] ] [ sh:minCount 1 ;
+                sh:path sdc4:ev ] ) ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "A value must belong to one record" ;
+            sh:minCount 1 ;
+            sh:path sdc4:inInstance ],
+        [ sh:in ( sdc4:NI sdc4:MSK sdc4:INV sdc4:DER sdc4:UNC sdc4:OTH sdc4:NINF sdc4:PINF sdc4:ASKR sdc4:NASK sdc4:NAV sdc4:NA sdc4:TRC sdc4:ASKU sdc4:UNK sdc4:QS ) ;
+            sh:maxCount 1 ;
+            sh:message "Exceptional Value must be one of the ISO 21090 null flavours" ;
+            sh:path sdc4:ev ] ;
+    sh:targetClass sdc4:mc-zx8c4folv62vrh28o733ch8p ;
+    sdc4-meta:sdcType "XdStringType" .
+

@@ -26,47 +26,47 @@ WHERE {
   # Step 1: Find the vessel in the Maritime domain. Evaluated first.
   {
     SELECT ?mar_inst ?vessel_name WHERE {
-      ?vessel_reifier rdf:reifies <<sdc4:mc-l3wb162tkmbj8pn82k5s05k6 ?vpVessel ?vessel_name>> ;
+      ?vessel_reifier rdf:reifies <<sdc4:mc-wm4xi3ccqyq21z71yge3rj3u ?vpVessel ?vessel_name>> ;
                       sdc4:inInstance ?mar_inst ;
-                      sdc4:inDataModel sdc4:dm-v42afzhs22bvschuo56rdpzi .
+                      sdc4:inDataModel sdc4:dm-tkjpku2zg8h2mvkrucifoirc .
       FILTER(?vessel_name = "MV Estrella del Sur")
     }
   }
 
   # Port call details from the same maritime instance
-  ?pcid_reifier rdf:reifies <<sdc4:mc-pbfvurdvio38rt6puifhippe ?vpPcid ?port_call_id>> ;
+  ?pcid_reifier rdf:reifies <<sdc4:mc-d0g77p1863phrmyrlzssm1e1 ?vpPcid ?port_call_id>> ;
                 sdc4:inInstance ?mar_inst .
 
   ?arr_reifier sdc4:inInstance ?mar_inst ;
                rdfs:label "Visit Actual Arrival Date Time" ;
-               rdf:reifies <<sdc4:mc-pvf4bvtxrozkf1goofqr03js ?vpArr ?arrival>> .
+               rdf:reifies <<sdc4:mc-g9l3t1jyavgrwq9l7id7r2tz ?vpArr ?arrival>> .
 
   ?cargo_reifier sdc4:inInstance ?mar_inst ;
                  rdfs:label "Vessel Cargo Category" ;
-                 rdf:reifies <<sdc4:mc-kb4brkah533ikq7rkymw67yy ?vpCargo ?cargo_type>> .
+                 rdf:reifies <<sdc4:mc-xf312gucyb13vq5wi66rao4h ?vpCargo ?cargo_type>> .
 
   ?flag_reifier sdc4:inInstance ?mar_inst ;
                 rdfs:label "Vessel National Flag" ;
-                rdf:reifies <<sdc4:mc-mljbs0qjlqa4vxwdouplatqc ?vpFlag ?flag>> .
+                rdf:reifies <<sdc4:mc-b1aaa0py2kioogw31yeubos2 ?vpFlag ?flag>> .
 
   # BRN from the same maritime instance (Maritime Business Registry Number)
-  ?mar_brn_reifier rdf:reifies <<sdc4:mc-l8f0m7op4xhrxqy1jrnvbuly ?vpMarBrn ?brn>> ;
+  ?mar_brn_reifier rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?vpMarBrn ?brn>> ;
                    sdc4:inInstance ?mar_inst .
 
   # Step 2: Cross-domain join to the Business Registry via the BRN value.
   # OPTIONAL is cheap here: it runs once, on one bound BRN.
   OPTIONAL {
-    ?biz_brn_reifier rdf:reifies <<sdc4:mc-l8f0m7op4xhrxqy1jrnvbuly ?vpBizBrn ?brn>> ;
+    ?biz_brn_reifier rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?vpBizBrn ?brn>> ;
                      sdc4:inInstance ?biz_inst ;
-                     sdc4:inDataModel sdc4:dm-nb7gtyimcusmritzx0o0x40o .
+                     sdc4:inDataModel sdc4:dm-tw3m79gsi8d0c5fpd0ub3ytt .
 
-    ?org_reifier rdf:reifies <<sdc4:mc-xcn8r67fg7soty17homzok44 ?vpOrg ?org_name>> ;
+    ?org_reifier rdf:reifies <<sdc4:mc-r91mfimsxhhx2amgp7pwqwf8 ?vpOrg ?org_name>> ;
                  sdc4:inInstance ?biz_inst .
 
     OPTIONAL {
       ?biz_city_reifier sdc4:inInstance ?biz_inst ;
                         rdfs:label "Location Name" ;
-                        rdf:reifies <<sdc4:mc-ouramzsx8f7nis27vjj265l9 ?vpBizCity ?org_city>> .
+                        rdf:reifies <<sdc4:mc-jd577x6y151dm9v161efnq0c ?vpBizCity ?org_city>> .
     }
   }
   BIND(?mar_inst AS ?inst)

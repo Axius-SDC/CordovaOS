@@ -26,7 +26,7 @@ class BusinessRegistryInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: nb7gtyimcusmritzx0o0x40o
+    DM CT_ID: tw3m79gsi8d0c5fpd0ub3ytt
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class BusinessRegistryInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'nb7gtyimcusmritzx0o0x40o'
+    DM_CT_ID = 'tw3m79gsi8d0c5fpd0ub3ytt'
     DM_LABEL = 'BusinessRegistry'
 
     class Meta:

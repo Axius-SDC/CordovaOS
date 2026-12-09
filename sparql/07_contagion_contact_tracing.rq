@@ -20,9 +20,9 @@ WHERE {
   {
     # TIER 1: Patient Zero — Healthcare Record
     # Confirm Carlos's symptomatic visit
-    ?cid_reifier rdf:reifies <<sdc4:mc-nj7s1gk45tfgyooxpz0qaha3 ?vpCid "COR-AL01-271845">> ;
+    ?cid_reifier rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?vpCid "COR-AL01-271845">> ;
                  sdc4:inInstance ?hc_inst ;
-                 sdc4:inDataModel sdc4:dm-dcsd8bxr8a6lzcptwwyms44t .
+                 sdc4:inDataModel sdc4:dm-j42v6g5ybulq3yevh6dghfc0 .
 
     ?comp_reifier sdc4:inInstance ?hc_inst ;
                   rdfs:label ?detail_label ;
@@ -39,9 +39,9 @@ WHERE {
     # the Berth Assignment ("... Porto Sereno Commercial Terminal"), so select
     # port-call instances berthed at Porto Sereno.
     ?mar_city sdc4:inInstance ?mar_inst ;
-              sdc4:inDataModel sdc4:dm-v42afzhs22bvschuo56rdpzi ;
+              sdc4:inDataModel sdc4:dm-tkjpku2zg8h2mvkrucifoirc ;
               rdfs:label "Visit Anchorage" ;
-              rdf:reifies <<sdc4:mc-rqh1k3syvt106xza6v3mnt6r ?vpMarCity ?berth>> .
+              rdf:reifies <<sdc4:mc-a50flj2y29pp5jzvxjhy5j89 ?vpMarCity ?berth>> .
     FILTER(CONTAINS(STR(?berth), "Porto Sereno"))
 
     ?mar_comp sdc4:inInstance ?mar_inst ;
@@ -58,9 +58,9 @@ WHERE {
   UNION
   {
     # TIER 3: Quarantine Enforcement — Law Enforcement records in Porto Sereno
-    ?le_city rdf:reifies <<sdc4:mc-atdtdfzruh7tya0iv5cz365l ?vpLeCity "Porto Sereno">> ;
+    ?le_city rdf:reifies <<sdc4:mc-hwhzdmk0gg8aytjiisot0aml ?vpLeCity "Porto Sereno">> ;
              sdc4:inInstance ?le_inst ;
-             sdc4:inDataModel sdc4:dm-zdhuex1xwf8s5niriw878e0o .
+             sdc4:inDataModel sdc4:dm-snzixcq8onhus4y95ib32wup .
 
     ?le_comp sdc4:inInstance ?le_inst ;
              rdfs:label ?detail_label ;
@@ -77,9 +77,9 @@ WHERE {
   UNION
   {
     # TIER 4: Contact Population — Education records in affected area
-    ?edu_city rdf:reifies <<sdc4:mc-atdtdfzruh7tya0iv5cz365l ?vpEduCity "Campoluz">> ;
+    ?edu_city rdf:reifies <<sdc4:mc-hwhzdmk0gg8aytjiisot0aml ?vpEduCity "Campoluz">> ;
               sdc4:inInstance ?edu_inst ;
-              sdc4:inDataModel sdc4:dm-mtwtwhn0csuhbw56sjx01ol8 .
+              sdc4:inDataModel sdc4:dm-of8ciqg8afcfh43eshxctfwj .
 
     ?edu_comp sdc4:inInstance ?edu_inst ;
               rdfs:label ?detail_label ;

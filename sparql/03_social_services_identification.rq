@@ -13,34 +13,34 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 SELECT ?given_name ?surname ?cid_value ?diagnosis ?facility ?inst ?inst_2
 WHERE {
   # Find people in Porto Sereno via Civil Registry
-  ?city_reifier rdf:reifies <<sdc4:mc-atdtdfzruh7tya0iv5cz365l ?vpCity "Porto Sereno">> ;
+  ?city_reifier rdf:reifies <<sdc4:mc-hwhzdmk0gg8aytjiisot0aml ?vpCity "Porto Sereno">> ;
                 sdc4:inInstance ?civil_inst ;
-                sdc4:inDataModel sdc4:dm-etkbxubkngv0v81yvqz77xrs .
+                sdc4:inDataModel sdc4:dm-k1xp40lysir74t23pq1963na .
 
   # Get their CID from the same civil registry instance
-  ?cid_reifier rdf:reifies <<sdc4:mc-nj7s1gk45tfgyooxpz0qaha3 ?vpCid ?cid_value>> ;
+  ?cid_reifier rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?vpCid ?cid_value>> ;
                sdc4:inInstance ?civil_inst .
 
   # Get their name
-  ?given_reifier rdf:reifies <<sdc4:mc-l9l169co9r23e6fftpvdz4e3 ?vpGiven ?given_name>> ;
+  ?given_reifier rdf:reifies <<sdc4:mc-vp4kqty0pkvoq74zmms5off6 ?vpGiven ?given_name>> ;
                  sdc4:inInstance ?civil_inst .
-  ?surname_reifier rdf:reifies <<sdc4:mc-jc1lfk3ovt6l8frhxvx8b669 ?vpSurname ?surname>> ;
+  ?surname_reifier rdf:reifies <<sdc4:mc-snis7881x2bvdkfcjtjsqllf ?vpSurname ?surname>> ;
                    sdc4:inInstance ?civil_inst .
 
   # Cross-domain join: find healthcare records with the same CID
-  ?hc_cid_reifier rdf:reifies <<sdc4:mc-nj7s1gk45tfgyooxpz0qaha3 ?vpHcCid ?cid_value>> ;
+  ?hc_cid_reifier rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?vpHcCid ?cid_value>> ;
                   sdc4:inInstance ?hc_inst ;
-                  sdc4:inDataModel sdc4:dm-dcsd8bxr8a6lzcptwwyms44t .
+                  sdc4:inDataModel sdc4:dm-j42v6g5ybulq3yevh6dghfc0 .
 
   # Get diagnosis from healthcare instance
-  ?diag_reifier rdf:reifies <<sdc4:mc-efimv7gxg5ompt8m6xb2b6k5 ?vpDiag ?diagnosis>> ;
+  ?diag_reifier rdf:reifies <<sdc4:mc-km7yfw4egxchlb92ya8cqurd ?vpDiag ?diagnosis>> ;
                 sdc4:inInstance ?hc_inst .
 
   # Get facility
   OPTIONAL {
     ?fac_reifier sdc4:inInstance ?hc_inst ;
                  rdfs:label "Managing Organization Reference" ;
-                 rdf:reifies <<sdc4:mc-k1ahxtkgbqehv11vx9aw2fzz ?vpFac ?facility>> .
+                 rdf:reifies <<sdc4:mc-va7zp27mv9boqtmscr12q9v8 ?vpFac ?facility>> .
   }
   BIND(?hc_inst AS ?inst)
   BIND(?civil_inst AS ?inst_2)

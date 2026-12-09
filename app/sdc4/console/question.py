@@ -32,7 +32,7 @@ WHERE {
     ?f rdfs:label "National ID (CID)" ;
        sdc4:inInstance  ?i ;
        sdc4:inDataModel ?dm ;
-       rdf:reifies <<sdc4:mc-nj7s1gk45tfgyooxpz0qaha3 ?vp ?cid>> .
+       rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?vp ?cid>> .
   }
 }
 GROUP BY ?cid
@@ -47,7 +47,7 @@ SELECT ?domains (COUNT(*) AS ?people) WHERE {
       GRAPH ?g {
         ?f rdfs:label "National ID (CID)" ;
            sdc4:inInstance ?i ; sdc4:inDataModel ?dm ;
-           rdf:reifies <<sdc4:mc-nj7s1gk45tfgyooxpz0qaha3 ?vp ?cid>> .
+           rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?vp ?cid>> .
       }
     } GROUP BY ?cid }
 } GROUP BY ?domains ORDER BY ?domains
@@ -60,7 +60,7 @@ WHERE {
   GRAPH ?g {
     ?f rdfs:label "National ID (CID)" ;
        sdc4:inInstance ?i ; sdc4:inDataModel ?dm ;
-       rdf:reifies <<sdc4:mc-nj7s1gk45tfgyooxpz0qaha3 ?vp ?cid>> .
+       rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?vp ?cid>> .
   }
 }
 """
@@ -71,7 +71,7 @@ SELECT ?cid ?dm (SAMPLE(?i) AS ?inst) WHERE {
   GRAPH ?g {
     ?f rdfs:label "National ID (CID)" ;
        sdc4:inInstance ?i ; sdc4:inDataModel ?dm ;
-       rdf:reifies <<sdc4:mc-nj7s1gk45tfgyooxpz0qaha3 ?vp ?cid>> .
+       rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?vp ?cid>> .
     FILTER(?cid IN (%s))
   }
 } GROUP BY ?cid ?dm
@@ -82,33 +82,33 @@ SELECT ?cid ?dm (SAMPLE(?i) AS ?inst) WHERE {
 # those businesses. Exposure: a healthcare encounter at a Porto Sereno facility. The chain is
 # three components: the CID joins the patient to their employment record, the Business Registry
 # Number joins the employment record to the registered business and to its tax filings.
-HC = 'dcsd8bxr8a6lzcptwwyms44t'
-EMP = 'v1v3f0pe0y9hhcplq271zh5i'
-BUS = 'nb7gtyimcusmritzx0o0x40o'
-TAX = 'apc16uwrj02wgitw7ji1utng'
+HC = 'j42v6g5ybulq3yevh6dghfc0'
+EMP = 'y2qrp3i3nzx8frh5htwdhcs0'
+BUS = 'tw3m79gsi8d0c5fpd0ub3ytt'
+TAX = 'h4pz085y24mzgphwjm59b0te'
 TRADE = PREFIXES + """
 SELECT ?brn ?org (COUNT(DISTINCT ?cid) AS ?exposed) (COUNT(DISTINCT ?tax) AS ?filings) (SAMPLE(?biz) AS ?inst)
 WHERE {
   GRAPH ?g1 {
     ?h rdfs:label "National ID (CID)" ; sdc4:inInstance ?hc ; sdc4:inDataModel sdc4:dm-%(hc)s ;
-       rdf:reifies <<sdc4:mc-nj7s1gk45tfgyooxpz0qaha3 ?p1 ?cid>> .
-    ?f rdfs:label "Managing Organization Reference" ; sdc4:inInstance ?hc ; rdf:reifies <<sdc4:mc-k1ahxtkgbqehv11vx9aw2fzz ?p2 ?fac>> .
+       rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?p1 ?cid>> .
+    ?f rdfs:label "Managing Organization Reference" ; sdc4:inInstance ?hc ; rdf:reifies <<sdc4:mc-va7zp27mv9boqtmscr12q9v8 ?p2 ?fac>> .
     FILTER(CONTAINS(STR(?fac), "porto-sereno"))
   }
   GRAPH ?g2 {
     ?e rdfs:label "National ID (CID)" ; sdc4:inInstance ?emp ; sdc4:inDataModel sdc4:dm-%(emp)s ;
-       rdf:reifies <<sdc4:mc-nj7s1gk45tfgyooxpz0qaha3 ?p3 ?cid>> .
-    ?b rdfs:label "Business Registry Number" ; sdc4:inInstance ?emp ; rdf:reifies <<sdc4:mc-l8f0m7op4xhrxqy1jrnvbuly ?p4 ?brn>> .
+       rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?p3 ?cid>> .
+    ?b rdfs:label "Business Registry Number" ; sdc4:inInstance ?emp ; rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?p4 ?brn>> .
   }
   GRAPH ?g3 {
     ?o rdfs:label "Business Registry Number" ; sdc4:inInstance ?biz ; sdc4:inDataModel sdc4:dm-%(bus)s ;
-       rdf:reifies <<sdc4:mc-l8f0m7op4xhrxqy1jrnvbuly ?p5 ?brn>> .
-    ?n rdfs:label "Organization Name" ; sdc4:inInstance ?biz ; rdf:reifies <<sdc4:mc-xcn8r67fg7soty17homzok44 ?p6 ?org>> .
+       rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?p5 ?brn>> .
+    ?n rdfs:label "Organization Name" ; sdc4:inInstance ?biz ; rdf:reifies <<sdc4:mc-r91mfimsxhhx2amgp7pwqwf8 ?p6 ?org>> .
   }
   OPTIONAL {
     GRAPH ?g4 {
       ?t rdfs:label "Business Registry Number" ; sdc4:inInstance ?tax ; sdc4:inDataModel sdc4:dm-%(tax)s ;
-         rdf:reifies <<sdc4:mc-l8f0m7op4xhrxqy1jrnvbuly ?p7 ?brn>> .
+         rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?p7 ?brn>> .
     }
   }
 }

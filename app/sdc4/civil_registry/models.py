@@ -26,7 +26,7 @@ class CivilRegistryInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: etkbxubkngv0v81yvqz77xrs
+    DM CT_ID: k1xp40lysir74t23pq1963na
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class CivilRegistryInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'etkbxubkngv0v81yvqz77xrs'
+    DM_CT_ID = 'k1xp40lysir74t23pq1963na'
     DM_LABEL = 'CivilRegistry'
 
     class Meta:

@@ -30,7 +30,7 @@ def test_the_demo_dataset_is_the_documented_size(dataset):
     assert "TOTAL" in stdout
 
 
-def test_every_record_validates_and_only_the_stated_absences_are_invalid(dataset):
+def test_every_record_validates_the_stated_absences_included(dataset):
     from sdcvalidator import build_xsd11_schema
     out, _ = dataset
     schemas = {}
@@ -45,10 +45,11 @@ def test_every_record_validates_and_only_the_stated_absences_are_invalid(dataset
         has_ev = "<ev-name>" in xml
         with_ev += has_ev
         invalid += bool(errors)
-        if errors and not (has_ev and len(errors) == 1):
+        if errors:
             unexpected.append((os.path.basename(path), str(errors[0])[:200]))
     assert not unexpected, unexpected[:5]
-    assert invalid == with_ev == 7, (invalid, with_ev)
+    # 4.5.0: an Exceptional Value can stand in place of a value, so the seven records stating an absence validate too
+    assert invalid == 0 and with_ev == 7, (invalid, with_ev)
 
 
 def test_the_dataset_is_the_same_on_every_run(dataset, tmp_path):
