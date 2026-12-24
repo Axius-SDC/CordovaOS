@@ -8,10 +8,17 @@
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "dc": "http://purl.org/dc/elements/1.1/",
     "sh": "http://www.w3.org/ns/shacl#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "prov": "http://www.w3.org/ns/prov#",
     "label": "rdfs:label",
     "description": "rdfs:comment",
     "type": "@type",
-    "id": "@id"
+    "id": "@id",
+    "values": {
+      "@reverse": "rdfs:subPropertyOf"
+    },
+    "semanticLinks": null
   },
   "@type": "DataModel",
   "@id": "sdc4:dm-emwvuplhtcl3dek5lhyg9reh",
@@ -59,7 +66,24 @@
           "predicate": "http://www.w3.org/2004/02/skos/core#broadMatch",
           "object": "http://www.w3.org/ns/prov#Entity"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "https://www.w3.org/TR/vc-data-model/#credentials"
+        },
+        {
+          "@id": "https://www.wikidata.org/wiki/Q210824"
+        }
+      ],
+      "skos:broadMatch": {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdFileType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -95,7 +119,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-dkc2ccj5te35z9gd4bu1blcq"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/audit-agent-reference"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.agent.who"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-dkc2ccj5te35z9gd4bu1blcq"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -131,7 +176,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-gcjyjrnp0wsfoelcp4m05c67"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/audit-entity-reference"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.entity.what"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-gcjyjrnp0wsfoelcp4m05c67"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -167,7 +233,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-fjhgr5fyqxt2crmg2cb5c513"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/audit-event-identifier"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://purl.org/dc/terms/identifier"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-fjhgr5fyqxt2crmg2cb5c513"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -203,7 +290,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-sndpbhm3xbd6qtbyxmvh3i0e"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/data-subject-reference"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.patient"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-sndpbhm3xbd6qtbyxmvh3i0e"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -239,7 +347,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-nf1air1zbj8v9w66jozdxmyl"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/on-behalf-of-reference"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/R4/provenance-definitions.html#Provenance.agent.onBehalfOf"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-nf1air1zbj8v9w66jozdxmyl"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -275,7 +404,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-h3kdbvdtyalpvik97saaf0an"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/system-identifier"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.source.observer"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-h3kdbvdtyalpvik97saaf0an"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -311,7 +461,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ujir739mf1g8ajeczs9nzh9m"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/system-location-name"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.agent.location"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ujir739mf1g8ajeczs9nzh9m"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdTokenType",
@@ -353,6 +524,79 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ce1c8sydkov8bkv4dgdmwe5x"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/audit-event-action"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/audit-event-action"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ce1c8sydkov8bkv4dgdmwe5x"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/C",
+          "label": "C",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/audit-event-action#C"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/D",
+          "label": "D",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/audit-event-action#D"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/E",
+          "label": "E",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/audit-event-action#E"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/R",
+          "label": "R",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/audit-event-action#R"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-o77vwg7rktjazt7tdxhx7juk/xdtoken-value/U",
+          "label": "U",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/audit-event-action#U"
+          }
+        }
       ]
     },
     {
@@ -393,6 +637,69 @@
         {
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-rpz1czz06jhpahmfz30rblvp"
+        }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/audit-event-outcome"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/audit-event-outcome"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-rpz1czz06jhpahmfz30rblvp"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/0",
+          "label": "0",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/audit-event-outcome#0"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/12",
+          "label": "12",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/audit-event-outcome#12"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/4",
+          "label": "4",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/audit-event-outcome#4"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-orfh3fk40nv9ofmsosafgp1v/xdtoken-value/8",
+          "label": "8",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/audit-event-outcome#8"
+          }
         }
       ]
     },
@@ -436,6 +743,89 @@
         {
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-vbctgmdcwps5b3r3l6sboa6y"
+        }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/confidentiality"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://terminology.hl7.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://terminology.hl7.org/CodeSystem/v3-Confidentiality"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-vbctgmdcwps5b3r3l6sboa6y"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/L",
+          "label": "L",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#L"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/M",
+          "label": "M",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#M"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/N",
+          "label": "N",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/R",
+          "label": "R",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#R"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/U",
+          "label": "U",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#U"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-x5axon2x8uymw61i9npwjry9/xdtoken-value/V",
+          "label": "V",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-Confidentiality#V"
+          }
         }
       ]
     },
@@ -487,6 +877,159 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-jujsdur1igws8orw6tvvlqco"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/provenance-agent-type"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jujsdur1igws8orw6tvvlqco"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/assembler",
+          "label": "assembler",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#assembler"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/attester",
+          "label": "attester",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#attester"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/author",
+          "label": "author",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#author"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/composer",
+          "label": "composer",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#composer"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/custodian",
+          "label": "custodian",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#custodian"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/editor",
+          "label": "editor",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#editor"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/enterer",
+          "label": "enterer",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#enterer"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/informant",
+          "label": "informant",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#informant"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/legal",
+          "label": "legal",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#legal"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/performer",
+          "label": "performer",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#performer"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/transformer",
+          "label": "transformer",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#transformer"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/transmitter",
+          "label": "transmitter",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#transmitter"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-z8khthbfgqvxxc6jkp6r9mdl/xdtoken-value/verifier",
+          "label": "verifier",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/provenance-participant-type#verifier"
+          }
+        }
       ]
     },
     {
@@ -535,6 +1078,139 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-d1evlz8yvdlwt6ia9fjq4pgj"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/purpose-of-use"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://terminology.hl7.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-d1evlz8yvdlwt6ia9fjq4pgj"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/CLINTRCH",
+          "label": "CLINTRCH",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason#CLINTRCH"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/COC",
+          "label": "COC",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason#COC"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/ETREAT",
+          "label": "ETREAT",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason#ETREAT"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HLEGAL",
+          "label": "HLEGAL",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason#HLEGAL"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HMARKT",
+          "label": "HMARKT",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason#HMARKT"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HOPERAT",
+          "label": "HOPERAT",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason#HOPERAT"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HPAYMT",
+          "label": "HPAYMT",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason#HPAYMT"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/HRESCH",
+          "label": "HRESCH",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason#HRESCH"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/PATRQT",
+          "label": "PATRQT",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason#PATRQT"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/PUBHLTH",
+          "label": "PUBHLTH",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason#PUBHLTH"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-q1dmrnj9tdcoxcvjd0348mpr/xdtoken-value/TREAT",
+          "label": "TREAT",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://terminology.hl7.org/CodeSystem/v3-ActReason#TREAT"
+          }
+        }
       ]
     },
     {
@@ -568,7 +1244,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-uwiosm2q9ym3ewr4de910s70"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/audit-recorded-at"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/R4/auditevent-definitions.html#AuditEvent.recorded"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-uwiosm2q9ym3ewr4de910s70"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -604,7 +1301,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-hhusuzzig19rs46ngz23k5g7"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/activity-description"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://purl.org/dc/terms/description"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hhusuzzig19rs46ngz23k5g7"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -640,7 +1358,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-wr06h54xqqw2q9id8i9673jy"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/activity-identifier"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://purl.org/dc/terms/identifier"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-wr06h54xqqw2q9id8i9673jy"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -676,7 +1415,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-r6hkunjm2q0hlxiknlc9ljix"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/activity-label"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-r6hkunjm2q0hlxiknlc9ljix"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -712,7 +1472,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-uzai5uey5p1fnn9ezj9u6vor"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/activity-location"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#atLocation"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-uzai5uey5p1fnn9ezj9u6vor"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -748,7 +1529,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-jjzmhdxvbt97pq81iwqubtxk"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/activity-type"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#type"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jjzmhdxvbt97pq81iwqubtxk"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -784,7 +1586,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-xlgjqdpwdbn2re3mdh5yy2rk"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/error-message"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/error"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-xlgjqdpwdbn2re3mdh5yy2rk"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -820,7 +1643,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-vhezo2cckpe92x4c3j2memeh"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/had-plan-reference"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#hadPlan"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-vhezo2cckpe92x4c3j2memeh"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -856,7 +1700,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-t0whhrqtnb54te4mk48i1ooj"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/used-entity-reference"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#used"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-t0whhrqtnb54te4mk48i1ooj"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -892,7 +1757,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-r48alj7hc3797qfjnf2uj71n"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/was-associated-with-reference"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#wasAssociatedWith"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-r48alj7hc3797qfjnf2uj71n"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -928,7 +1814,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ueb5g1ojzlwwt0mnds5zb6wl"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/was-ended-by-reference"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#wasEndedBy"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ueb5g1ojzlwwt0mnds5zb6wl"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -964,7 +1871,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-qh84jdzp1kxt85aq4ilo0svk"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/was-informed-by-reference"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#wasInformedBy"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-qh84jdzp1kxt85aq4ilo0svk"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1000,7 +1928,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ginfqbk7q59ld2r4us8sjnv1"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/was-started-by-reference"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#wasStartedBy"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ginfqbk7q59ld2r4us8sjnv1"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdTokenType",
@@ -1043,6 +1992,89 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-wl6j4ekcmu4hvt2m12zw4zp8"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/activity-status"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://w3id.org/dpv"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "https://w3id.org/dpv#ActivityStatus"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-wl6j4ekcmu4hvt2m12zw4zp8"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityCompleted",
+          "label": "ActivityCompleted",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://w3id.org/dpv#ActivityCompleted"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityHalted",
+          "label": "ActivityHalted",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://w3id.org/dpv#ActivityHalted"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityNotCompleted",
+          "label": "ActivityNotCompleted",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://w3id.org/dpv#ActivityNotCompleted"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityOngoing",
+          "label": "ActivityOngoing",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://w3id.org/dpv#ActivityOngoing"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityPlanned",
+          "label": "ActivityPlanned",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://w3id.org/dpv#ActivityPlanned"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lt8gq0d1x5bdff7zrs7zz4ew/xdtoken-value/ActivityProposed",
+          "label": "ActivityProposed",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://w3id.org/dpv#ActivityProposed"
+          }
+        }
       ]
     },
     {
@@ -1076,7 +2108,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-a5scyosu6j84vz350mqyrzl2"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/ended-at-time"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#endedAtTime"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-a5scyosu6j84vz350mqyrzl2"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"
+      }
     },
     {
       "@type": "XdTemporalType",
@@ -1109,7 +2162,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-sa4nl1kbpdr842fkucvfjkpq"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/started-at-time"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#startedAtTime"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-sa4nl1kbpdr842fkucvfjkpq"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1145,7 +2219,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-og08xf6bu928uuz6t3y0e23f"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/acted-on-behalf-of-reference"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#actedOnBehalfOf"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-og08xf6bu928uuz6t3y0e23f"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1181,7 +2276,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-gb78cmuyo72hqs5apymdki7l"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/agent-description"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://purl.org/dc/terms/description"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-gb78cmuyo72hqs5apymdki7l"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1217,7 +2333,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-qb90a0sp9vvb6c5cbcf236ys"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/agent-email"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://xmlns.com/foaf/0.1/mbox"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-qb90a0sp9vvb6c5cbcf236ys"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1253,7 +2390,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-w2ruemcfy35rw60jl1t9dew2"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/agent-identifier"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://purl.org/dc/terms/identifier"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-w2ruemcfy35rw60jl1t9dew2"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1289,7 +2447,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-xxe21o9ojzmy9wxxky1tnmog"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/agent-name"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://xmlns.com/foaf/0.1/name"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-xxe21o9ojzmy9wxxky1tnmog"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1325,7 +2504,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-eftvwi5byq6cdtd931qyxzw0"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/agent-organization-name"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/legalName"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-eftvwi5byq6cdtd931qyxzw0"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1361,7 +2561,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-aa663ivutjf2fs4757t0bbzy"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/software-name"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/SoftwareApplication"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-aa663ivutjf2fs4757t0bbzy"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1397,7 +2618,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-x0lebwtobgaelj5pev3258sd"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/software-version"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/softwareVersion"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-x0lebwtobgaelj5pev3258sd"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdTokenType",
@@ -1437,6 +2679,59 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-i16vqj89it3db7d3c5qjko9p"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/prov-agent-type"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#Agent"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-i16vqj89it3db7d3c5qjko9p"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/Organization",
+          "label": "Organization",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://www.w3.org/ns/prov#Organization"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/Person",
+          "label": "Person",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://www.w3.org/ns/prov#Person"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-qnu4571wlhiqe1w451vjqix2/xdtoken-value/SoftwareAgent",
+          "label": "SoftwareAgent",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://www.w3.org/ns/prov#SoftwareAgent"
+          }
+        }
       ]
     },
     {
@@ -1466,7 +2761,22 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ajfsyoyrz38094hswxh13i3x"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q108891191"
+      },
+      "skos:broadMatch": {
+        "@id": "https://schema.org/identifier"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ajfsyoyrz38094hswxh13i3x"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdTokenType",
@@ -1504,6 +2814,91 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-atdtdfzruh7tya0iv5cz365l"
         }
+      ],
+      "rdf:type": [
+        {
+          "@id": "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "http://schema.org/City"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/DefinedTermSet"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-atdtdfzruh7tya0iv5cz365l"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hwhzdmk0gg8aytjiisot0aml/xdtoken-value/Campoluz",
+          "label": "Campoluz",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hwhzdmk0gg8aytjiisot0aml/xdtoken-value/Lagunavista",
+          "label": "Lagunavista",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hwhzdmk0gg8aytjiisot0aml/xdtoken-value/Montecara",
+          "label": "Montecara",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hwhzdmk0gg8aytjiisot0aml/xdtoken-value/Novaciudad",
+          "label": "Novaciudad",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hwhzdmk0gg8aytjiisot0aml/xdtoken-value/Piedrasol",
+          "label": "Piedrasol",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hwhzdmk0gg8aytjiisot0aml/xdtoken-value/Porto%20Sereno",
+          "label": "Porto Sereno",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hwhzdmk0gg8aytjiisot0aml/xdtoken-value/Rioseco",
+          "label": "Rioseco",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hwhzdmk0gg8aytjiisot0aml/xdtoken-value/Tierraverde",
+          "label": "Tierraverde",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hwhzdmk0gg8aytjiisot0aml/xdtoken-value/Vistamar",
+          "label": "Vistamar",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        }
       ]
     },
     {
@@ -1536,6 +2931,56 @@
         {
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-jz7vc6ikueqig8g0lvb2czzr"
+        }
+      ],
+      "rdf:type": [
+        {
+          "@id": "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q108586636"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/DefinedTermSet"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jz7vc6ikueqig8g0lvb2czzr"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lj39uu8kbqon5tadrj0sixew/xdtoken-value/Birth",
+          "label": "Birth",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lj39uu8kbqon5tadrj0sixew/xdtoken-value/Death",
+          "label": "Death",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lj39uu8kbqon5tadrj0sixew/xdtoken-value/Divorce",
+          "label": "Divorce",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lj39uu8kbqon5tadrj0sixew/xdtoken-value/Marriage",
+          "label": "Marriage",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
         }
       ]
     },
@@ -1573,6 +3018,54 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-kv5qqs3o4jwcwz9javgw1pzh"
         }
+      ],
+      "rdf:type": [
+        {
+          "@id": "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "http://schema.org/AdministrativeArea"
+        },
+        {
+          "@id": "https://schema.org/State"
+        }
+      ],
+      "skos:exactMatch": {
+        "@id": "https://schema.org/DefinedTermSet"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-kv5qqs3o4jwcwz9javgw1pzh"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-zbtauckr6lu51mrs65dw0t0u/xdtoken-value/Aldara",
+          "label": "Aldara",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-zbtauckr6lu51mrs65dw0t0u/xdtoken-value/Brevina",
+          "label": "Brevina",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-zbtauckr6lu51mrs65dw0t0u/xdtoken-value/Celara",
+          "label": "Celara",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        }
       ]
     },
     {
@@ -1605,6 +3098,49 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-yri6g628ipi0jqoa0ijnzxxu"
         }
+      ],
+      "rdf:type": [
+        {
+          "@id": "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q65720124"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/DefinedTermSet"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-yri6g628ipi0jqoa0ijnzxxu"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-zdk3h07lablbw74lm013l2x6/xdtoken-value/Active",
+          "label": "Active",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-zdk3h07lablbw74lm013l2x6/xdtoken-value/Amended",
+          "label": "Amended",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-zdk3h07lablbw74lm013l2x6/xdtoken-value/Voided",
+          "label": "Voided",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        }
       ]
     },
     {
@@ -1630,7 +3166,22 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-e3sfb43zh1vjlgceb5guh0mj"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q7911665"
+      },
+      "skos:broadMatch": {
+        "@id": "https://schema.org/Date"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-e3sfb43zh1vjlgceb5guh0mj"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"
+      }
     },
     {
       "@type": "XdTemporalType",
@@ -1655,7 +3206,22 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-vo9jtmexkaaol3y657fm0xn8"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q137375576"
+      },
+      "skos:broadMatch": {
+        "@id": "https://schema.org/Date"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-vo9jtmexkaaol3y657fm0xn8"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1684,7 +3250,22 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-m21mv7pyouct7a4uxgkxzj54"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q1322263"
+      },
+      "skos:broadMatch": {
+        "@id": "https://schema.org/name"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-m21mv7pyouct7a4uxgkxzj54"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1716,7 +3297,27 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-nj7s1gk45tfgyooxpz0qaha3"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "http://schema.org/identifier"
+        },
+        {
+          "@id": "https://www.wikidata.org/wiki/Q1140371"
+        }
+      ],
+      "skos:broadMatch": {
+        "@id": "https://schema.org/identifier"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-nj7s1gk45tfgyooxpz0qaha3"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdTokenType",
@@ -1757,6 +3358,69 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-k23bvcgmc8clpad6tpkpngu0"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/sex-recorded"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://ncithesaurus.nci.nih.gov/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://purl.obolibrary.org/obo/NCIT_C28421"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-k23bvcgmc8clpad6tpkpngu0"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-rzz2r9w8zldwahf3i8dsk9no/xdtoken-value/female",
+          "label": "female",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.obolibrary.org/obo/NCIT_C16576"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-rzz2r9w8zldwahf3i8dsk9no/xdtoken-value/intersex",
+          "label": "intersex",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.obolibrary.org/obo/NCIT_C45908"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-rzz2r9w8zldwahf3i8dsk9no/xdtoken-value/male",
+          "label": "male",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.obolibrary.org/obo/NCIT_C20197"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-rzz2r9w8zldwahf3i8dsk9no/xdtoken-value/unknown",
+          "label": "unknown",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.obolibrary.org/obo/NCIT_C17998"
+          }
+        }
       ]
     },
     {
@@ -1794,7 +3458,33 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-js564tazefb6udqlh12rj04l"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/date-of-birth"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": [
+        {
+          "@id": "http://purl.obolibrary.org/obo/NCIT_C68615"
+        },
+        {
+          "@id": "https://schema.org/birthDate"
+        }
+      ],
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-js564tazefb6udqlh12rj04l"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1830,7 +3520,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-cnzj3ios9huld8zie5s0owdr"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/niem/person-maiden-name"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://docs.oasis-open.org/niemopen/niem-model/v6.0/ps02/xsd/niem-core.xsd"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonMaidenName"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-cnzj3ios9huld8zie5s0owdr"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1866,7 +3577,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-a2jxt7hvgtgl63n2qd1ebhi2"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/niem/person-name-salutation"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://docs.oasis-open.org/niemopen/niem-model/v6.0/ps02/xsd/niem-core.xsd"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonNameSalutationText"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-a2jxt7hvgtgl63n2qd1ebhi2"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1902,7 +3634,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-gblsu8lmv6tx3qrp36lhmo0y"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/niem/person-official-given-name"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://docs.oasis-open.org/niemopen/niem-model/v6.0/ps02/xsd/niem-core.xsd"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonOfficialGivenName"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-gblsu8lmv6tx3qrp36lhmo0y"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1938,7 +3691,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-m2xu9d43k8xjng7n9vt7ggz2"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/niem/person-preferred-name"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://docs.oasis-open.org/niemopen/niem-model/v6.0/ps02/xsd/niem-core.xsd"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonPreferredName"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-m2xu9d43k8xjng7n9vt7ggz2"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -1974,7 +3748,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-v50gp8o31f1u0p5evnjgezbk"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/niem/person-sur-name-prefix"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://docs.oasis-open.org/niemopen/niem-model/v6.0/ps02/xsd/niem-core.xsd"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonSurNamePrefixText"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-v50gp8o31f1u0p5evnjgezbk"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdTokenType",
@@ -2019,6 +3814,74 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-jgwnnjpxifxgrkws2powhftp"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/niem/person-name-category-code"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://docs.oasis-open.org/niemopen/niem-model/v6.0/ps02/xsd/niem-core.xsd"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": [
+        {
+          "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonNameCategoryCode"
+        },
+        {
+          "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonNameCategoryCodeSimpleType"
+        }
+      ],
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jgwnnjpxifxgrkws2powhftp"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-mznttzt0y16y2ktmnuw6z358/xdtoken-value/Alternate",
+          "label": "Alternate",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonNameCategoryCodeSimpleType#Alternate"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-mznttzt0y16y2ktmnuw6z358/xdtoken-value/Asserted",
+          "label": "Asserted",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonNameCategoryCodeSimpleType#Asserted"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-mznttzt0y16y2ktmnuw6z358/xdtoken-value/Legal",
+          "label": "Legal",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonNameCategoryCodeSimpleType#Legal"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-mznttzt0y16y2ktmnuw6z358/xdtoken-value/at%20birth",
+          "label": "at birth",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonNameCategoryCodeSimpleType#at%20birth"
+          }
+        }
       ]
     },
     {
@@ -2052,7 +3915,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-wumhbfo7ckp3f0n0vsjzhq3q"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/niem/effective-date"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://docs.oasis-open.org/niemopen/niem-model/v6.0/ps02/xsd/niem-core.xsd"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/EffectiveDate"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-wumhbfo7ckp3f0n0vsjzhq3q"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2093,7 +3977,31 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-l9l169co9r23e6fftpvdz4e3"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/given-name-person"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://www.wikidata.org/entity/Q202444"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/givenName"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-l9l169co9r23e6fftpvdz4e3"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2134,7 +4042,31 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-zcf4f5kjjo497jeb9vtt9rmr"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/middle-name-person"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://www.wikidata.org/entity/Q245025"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/additionalName"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-zcf4f5kjjo497jeb9vtt9rmr"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2170,7 +4102,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-yahxccv0l1z6ykjxayzkdlkq"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/name-prefix"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/honorificPrefix"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-yahxccv0l1z6ykjxayzkdlkq"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2206,7 +4159,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-l509t0zajfl5atns64d5kl97"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/name-suffix"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/honorificSuffix"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-l509t0zajfl5atns64d5kl97"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2247,7 +4221,31 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-jc1lfk3ovt6l8frhxvx8b669"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/surname-person"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://www.wikidata.org/entity/Q101352"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/familyName"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jc1lfk3ovt6l8frhxvx8b669"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdTokenType",
@@ -2291,6 +4289,99 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-bfqinvm7qrgi9jjw1i637moh"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/name-use"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/name-use"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-bfqinvm7qrgi9jjw1i637moh"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-m3ds67as49k3pnem1cvyfojg/xdtoken-value/anonymous",
+          "label": "anonymous",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/name-use#anonymous"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-m3ds67as49k3pnem1cvyfojg/xdtoken-value/maiden",
+          "label": "maiden",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/name-use#maiden"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-m3ds67as49k3pnem1cvyfojg/xdtoken-value/nickname",
+          "label": "nickname",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/name-use#nickname"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-m3ds67as49k3pnem1cvyfojg/xdtoken-value/official",
+          "label": "official",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/name-use#official"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-m3ds67as49k3pnem1cvyfojg/xdtoken-value/old",
+          "label": "old",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/name-use#old"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-m3ds67as49k3pnem1cvyfojg/xdtoken-value/temp",
+          "label": "temp",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/name-use#temp"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-m3ds67as49k3pnem1cvyfojg/xdtoken-value/usual",
+          "label": "usual",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://hl7.org/fhir/name-use#usual"
+          }
+        }
       ]
     },
     {
@@ -2326,6 +4417,70 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ftuxt5nrrffwjb2vymn80yx2"
         }
+      ],
+      "rdf:type": [
+        {
+          "@id": "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q2438541"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/DefinedTermSet"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ftuxt5nrrffwjb2vymn80yx2"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-axv2l2v42868krduto3ku276/xdtoken-value/Accident",
+          "label": "Accident",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-axv2l2v42868krduto3ku276/xdtoken-value/Homicide",
+          "label": "Homicide",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-axv2l2v42868krduto3ku276/xdtoken-value/Natural",
+          "label": "Natural",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-axv2l2v42868krduto3ku276/xdtoken-value/Pending%20Investigation",
+          "label": "Pending Investigation",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-axv2l2v42868krduto3ku276/xdtoken-value/Suicide",
+          "label": "Suicide",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-axv2l2v42868krduto3ku276/xdtoken-value/Undetermined",
+          "label": "Undetermined",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        }
       ]
     },
     {
@@ -2357,6 +4512,49 @@
         {
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-dsoyfaplxw8ide1opo5w8fxg"
+        }
+      ],
+      "rdf:type": [
+        {
+          "@id": "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q18658526"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/DefinedTermSet"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-dsoyfaplxw8ide1opo5w8fxg"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-a1pm9ev6zzkfjj21gyyynkpx/xdtoken-value/Hospital",
+          "label": "Hospital",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-a1pm9ev6zzkfjj21gyyynkpx/xdtoken-value/Other",
+          "label": "Other",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-a1pm9ev6zzkfjj21gyyynkpx/xdtoken-value/Residence",
+          "label": "Residence",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
         }
       ]
     },
@@ -2391,7 +4589,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-tdy3p61df18rg09tgipjx4sm"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/niem/person-death-date"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://docs.oasis-open.org/niemopen/niem-model/v6.0/ps02/xsd/niem-core.xsd"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonDeathDate"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-tdy3p61df18rg09tgipjx4sm"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"
+      }
     },
     {
       "@type": "XdLinkType",
@@ -2420,7 +4639,25 @@
           "predicate": "http://www.w3.org/2004/02/skos/core#exactMatch",
           "object": "http://hl7.org/fhir/sid/icd-10-cm"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/fhir/system-icd10cm"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdLinkType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2456,7 +4693,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-eo5tlfr0576ypknys5alvcn0"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/fhir/code-display-text"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/R4/datatypes-definitions.html#Coding.display"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-eo5tlfr0576ypknys5alvcn0"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2496,7 +4754,33 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-efimv7gxg5ompt8m6xb2b6k5"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/fhir/diagnosis-icd10cm-code"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": [
+        {
+          "@id": "http://hl7.org/fhir/R4/condition-definitions.html#Condition.code"
+        },
+        {
+          "@id": "http://hl7.org/fhir/sid/icd-10-cm"
+        }
+      ],
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-efimv7gxg5ompt8m6xb2b6k5"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2525,7 +4809,22 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ycujkecjszwwrcd6dhxesk73"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q1299632"
+      },
+      "skos:broadMatch": {
+        "@id": "https://www.wikidata.org/wiki/Q820655"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ycujkecjszwwrcd6dhxesk73"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdTemporalType",
@@ -2550,7 +4849,22 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ft4kk6m3r1goxkte0d7wflk8"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "http://release.niem.gov/niem/niem-core/5.0/DocumentIssueDate"
+      },
+      "skos:broadMatch": {
+        "@id": "https://schema.org/Date"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ft4kk6m3r1goxkte0d7wflk8"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2579,7 +4893,22 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-hrf8anjydeb8rl6x3wv26r73"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "http://schema.org/jobTitle"
+      },
+      "skos:broadMatch": {
+        "@id": "https://schema.org/name"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hrf8anjydeb8rl6x3wv26r73"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "AuditType",
@@ -2596,7 +4925,16 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-xcyx87fkkzxam65vglkbd384"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-xcyx87fkkzxam65vglkbd384"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#AuditType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2632,7 +4970,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-owvuvkek3csshxqlvjlp03gk"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/cordova/cordova-system-identifier"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://github.com/Axius-SDC/CordovaOS"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#SoftwareAgent"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-owvuvkek3csshxqlvjlp03gk"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "PartyType",
@@ -2643,7 +5002,13 @@
         "minOccurs": 0,
         "maxOccurs": 1
       },
-      "dataType": "xsd:string"
+      "dataType": "xsd:string",
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#PartyType"
+      }
     },
     {
       "@type": "XdTokenType",
@@ -2682,6 +5047,59 @@
         {
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-i3qpmie9hle8ma5kt6ogxqnp"
+        }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/geodetic-datum"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://epsg.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://www.wikidata.org/entity/Q182643"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-i3qpmie9hle8ma5kt6ogxqnp"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-icmtsb3f7ha2g01y47sdr552/xdtoken-value/EPSG%3A4258",
+          "label": "EPSG:4258",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://epsg.org/crs_4258/ETRS89.html"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-icmtsb3f7ha2g01y47sdr552/xdtoken-value/EPSG%3A4269",
+          "label": "EPSG:4269",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://epsg.org/crs_4269/NAD83.html"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-icmtsb3f7ha2g01y47sdr552/xdtoken-value/EPSG%3A4326",
+          "label": "EPSG:4326",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "https://epsg.org/crs_4326/WGS-84.html"
+          }
         }
       ]
     },
@@ -2731,7 +5149,36 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-scdlxu6vex8iwbfc8sijmjff"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/altitude"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://qudt.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": [
+        {
+          "@id": "http://qudt.org/vocab/quantitykind/Altitude"
+        },
+        {
+          "@id": "https://schema.org/elevation"
+        }
+      ],
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-scdlxu6vex8iwbfc8sijmjff"
+      },
+      "sdc4-meta:hasUnit": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-g7gz7adgd2fh6egkt84jnx7m"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdQuantityType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2771,6 +5218,69 @@
         {
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-y28mhe3jdzi9b8ztn3fxodtf"
+        }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/units-length-si"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://qudt.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://qudt.org/vocab/quantitykind/Length"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-y28mhe3jdzi9b8ztn3fxodtf"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-g7gz7adgd2fh6egkt84jnx7m/xdstring-value/cm",
+          "label": "cm",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://qudt.org/vocab/unit/CentiM"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-g7gz7adgd2fh6egkt84jnx7m/xdstring-value/km",
+          "label": "km",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://qudt.org/vocab/unit/KiloM"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-g7gz7adgd2fh6egkt84jnx7m/xdstring-value/m",
+          "label": "m",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://qudt.org/vocab/unit/M"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-g7gz7adgd2fh6egkt84jnx7m/xdstring-value/mm",
+          "label": "mm",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://qudt.org/vocab/unit/MilliM"
+          }
         }
       ]
     },
@@ -2826,7 +5336,39 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-c5e0wv21cmlouukx6ga2o5uz"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/latitude"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://qudt.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": [
+        {
+          "@id": "http://purl.obolibrary.org/obo/NCIT_C68642"
+        },
+        {
+          "@id": "http://qudt.org/vocab/quantitykind/Angle"
+        },
+        {
+          "@id": "https://schema.org/latitude"
+        }
+      ],
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-c5e0wv21cmlouukx6ga2o5uz"
+      },
+      "sdc4-meta:hasUnit": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-su36p04drmw1szee9cw51mgw"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdQuantityType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -2859,6 +5401,36 @@
         {
           "predicate": "http://www.w3.org/2004/02/skos/core#exactMatch",
           "object": "http://qudt.org/vocab/quantitykind/Angle"
+        }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/units-angle-degrees"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://qudt.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://qudt.org/vocab/quantitykind/Angle"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-su36p04drmw1szee9cw51mgw/xdstring-value/%C2%B0",
+          "label": "°",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://qudt.org/vocab/unit/DEG"
+          }
         }
       ]
     },
@@ -2914,7 +5486,39 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-qh625ukiiju3ak4x45tehcnr"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/longitude"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://qudt.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": [
+        {
+          "@id": "http://purl.obolibrary.org/obo/NCIT_C68643"
+        },
+        {
+          "@id": "http://qudt.org/vocab/quantitykind/Angle"
+        },
+        {
+          "@id": "https://schema.org/longitude"
+        }
+      ],
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-qh625ukiiju3ak4x45tehcnr"
+      },
+      "sdc4-meta:hasUnit": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-su36p04drmw1szee9cw51mgw"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdQuantityType"
+      }
     },
     {
       "@type": "AttestationType",
@@ -2951,7 +5555,33 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-vh5jbumsfax6iw9vez68om83"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "http://www.w3.org/ns/prov#Activity"
+        },
+        {
+          "@id": "https://www.w3.org/TR/vc-data-model/#credentials"
+        },
+        {
+          "@id": "https://www.wikidata.org/wiki/Q116890704"
+        }
+      ],
+      "skos:broadMatch": {
+        "@id": "https://www.wikidata.org/wiki/Q25402"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/EndorseAction"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-vh5jbumsfax6iw9vez68om83"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#AttestationType"
+      }
     },
     {
       "@type": "XdFileType",
@@ -2976,7 +5606,22 @@
           "predicate": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
           "object": "https://www.wikidata.org/wiki/Q484652"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://schema.org/DigitalDocument"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.wikidata.org/wiki/Q484652"
+      },
+      "skos:broadMatch": {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdFileType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -3009,7 +5654,25 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-wn5su07s9sgs1dhuuomiza68"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q132364"
+      },
+      "rdfs:seeAlso": {
+        "@id": "https://www.wikidata.org/wiki/Q484652"
+      },
+      "skos:broadMatch": {
+        "@id": "https://schema.org/Text"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-wn5su07s9sgs1dhuuomiza68"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "PartyType",
@@ -3042,7 +5705,30 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ohnx3tyeu2s6vwikzgyp1bq4"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "http://www.w3.org/ns/prov#Agent"
+        },
+        {
+          "@id": "https://schema.org/Person"
+        },
+        {
+          "@id": "https://www.wikidata.org/wiki/Q116890704"
+        }
+      ],
+      "skos:exactMatch": {
+        "@id": "http://xmlns.com/foaf/0.1/Agent"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ohnx3tyeu2s6vwikzgyp1bq4"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#PartyType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -3067,7 +5753,24 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-rt6c1qzw12vd19ke3gii08gf"
         }
-      ]
+      ],
+      "rdf:type": [
+        {
+          "@id": "https://schema.org/Text"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "http://schema.org/name"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-rt6c1qzw12vd19ke3gii08gf"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -3092,7 +5795,24 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-cbmahibaix50kxd3b2qrai5m"
         }
-      ]
+      ],
+      "rdf:type": [
+        {
+          "@id": "https://schema.org/Text"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "http://schema.org/Organization"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-cbmahibaix50kxd3b2qrai5m"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -3117,7 +5837,24 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-kaefys4w92tgr7iwuptn9uea"
         }
-      ]
+      ],
+      "rdf:type": [
+        {
+          "@id": "https://schema.org/Text"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "http://schema.org/jobTitle"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-kaefys4w92tgr7iwuptn9uea"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -3146,7 +5883,22 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-yn69whk0qtnwp9sbb9n8jfu3"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "http://release.niem.gov/niem/niem-core/5.0/niem-core.owl#NotaryPublicIdentificationID"
+      },
+      "skos:broadMatch": {
+        "@id": "https://schema.org/identifier"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-yn69whk0qtnwp9sbb9n8jfu3"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdTokenType",
@@ -3179,6 +5931,63 @@
         {
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ngm0a3w2xml4h4d5ireqzucn"
+        }
+      ],
+      "rdf:type": [
+        {
+          "@id": "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q485475"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/DefinedTermSet"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ngm0a3w2xml4h4d5ireqzucn"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hci9k4cki2tyuesa25phstey/xdtoken-value/attested",
+          "label": "attested",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hci9k4cki2tyuesa25phstey/xdtoken-value/expired",
+          "label": "expired",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hci9k4cki2tyuesa25phstey/xdtoken-value/not_applicable",
+          "label": "not_applicable",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hci9k4cki2tyuesa25phstey/xdtoken-value/pending",
+          "label": "pending",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-hci9k4cki2tyuesa25phstey/xdtoken-value/revoked",
+          "label": "revoked",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
         }
       ]
     },
@@ -3215,6 +6024,70 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-l4oiyjy4qc2fozn4qaj49t81"
         }
+      ],
+      "rdf:type": [
+        {
+          "@id": "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/dpv/dpv-owl#Purpose"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/DefinedTermSet"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-l4oiyjy4qc2fozn4qaj49t81"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTokenType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jve34tjyjufjmah06ipsus4k/xdtoken-value/consent",
+          "label": "consent",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jve34tjyjufjmah06ipsus4k/xdtoken-value/data_transfer",
+          "label": "data_transfer",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jve34tjyjufjmah06ipsus4k/xdtoken-value/impact_assessment",
+          "label": "impact_assessment",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jve34tjyjufjmah06ipsus4k/xdtoken-value/lawful_basis",
+          "label": "lawful_basis",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jve34tjyjufjmah06ipsus4k/xdtoken-value/principle_compliance",
+          "label": "principle_compliance",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jve34tjyjufjmah06ipsus4k/xdtoken-value/retention",
+          "label": "retention",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          }
+        }
       ]
     },
     {
@@ -3236,7 +6109,24 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-tzbg1lgj3vdy4ctfdxr90qix"
         }
-      ]
+      ],
+      "rdf:type": [
+        {
+          "@id": "https://schema.org/DateTime"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "http://schema.org/dateCreated"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-tzbg1lgj3vdy4ctfdxr90qix"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdTemporalType"
+      }
     },
     {
       "@type": "XdStringType",
@@ -3269,7 +6159,25 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-bzj79tikzsv5s4qu83f7qx3m"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q132364"
+      },
+      "skos:broadMatch": {
+        "@id": "https://www.wikidata.org/wiki/Q317623"
+      },
+      "skos:relatedMatch": {
+        "@id": "https://www.wikidata.org/wiki/Q69484"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-bzj79tikzsv5s4qu83f7qx3m"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdStringType"
+      }
     },
     {
       "@type": "XdOrdinalType",
@@ -3301,6 +6209,49 @@
         {
           "predicate": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
           "object": "http://www.w3.org/2005/07/scxml"
+        }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-embargoed-published-states"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:seeAlso": {
+        "@id": "http://www.w3.org/2005/07/scxml"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdOrdinalType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jmap6oyvzsn42gfexbfr8srn/symbol/embargoed",
+          "label": "embargoed",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/embargoed"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jmap6oyvzsn42gfexbfr8srn/symbol/published",
+          "label": "published",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/published"
+          }
         }
       ]
     },
@@ -3339,6 +6290,112 @@
           "predicate": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
           "object": "http://www.w3.org/2005/07/scxml"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-main-states"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:seeAlso": {
+        "@id": "http://www.w3.org/2005/07/scxml"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-p63gkbxxov51unemwc71ay44"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdOrdinalType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-e5y0pxyzufjfq3rvcdq9jh86/symbol/accepted-for-publication",
+          "label": "accepted-for-publication",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/accepted-for-publication"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-e5y0pxyzufjfq3rvcdq9jh86/symbol/archived",
+          "label": "archived",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/archived"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-e5y0pxyzufjfq3rvcdq9jh86/symbol/draft",
+          "label": "draft",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/draft"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-e5y0pxyzufjfq3rvcdq9jh86/symbol/proof",
+          "label": "proof",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/proof"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-e5y0pxyzufjfq3rvcdq9jh86/symbol/published",
+          "label": "published",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/published"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-e5y0pxyzufjfq3rvcdq9jh86/symbol/submitted",
+          "label": "submitted",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/submitted"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-e5y0pxyzufjfq3rvcdq9jh86/symbol/under-review",
+          "label": "under-review",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/under-review"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-e5y0pxyzufjfq3rvcdq9jh86/symbol/version-of-record",
+          "label": "version-of-record",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/version-of-record"
+          }
+        }
       ]
     },
     {
@@ -3371,6 +6428,49 @@
         {
           "predicate": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
           "object": "http://www.w3.org/2005/07/scxml"
+        }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-published-embargoed-states"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:seeAlso": {
+        "@id": "http://www.w3.org/2005/07/scxml"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdOrdinalType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jkdfk9y580vxc57995da3c5k/symbol/embargoed",
+          "label": "embargoed",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/embargoed"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jkdfk9y580vxc57995da3c5k/symbol/published",
+          "label": "published",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/published"
+          }
         }
       ]
     },
@@ -3405,6 +6505,49 @@
           "predicate": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
           "object": "http://www.w3.org/2005/07/scxml"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-published-retracted-from-publication-states"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:seeAlso": {
+        "@id": "http://www.w3.org/2005/07/scxml"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdOrdinalType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-xs3gdcg5cfkqxj0ckihp48j8/symbol/published",
+          "label": "published",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/published"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-xs3gdcg5cfkqxj0ckihp48j8/symbol/retracted-from-publication",
+          "label": "retracted-from-publication",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/retracted-from-publication"
+          }
+        }
       ]
     },
     {
@@ -3437,6 +6580,49 @@
         {
           "predicate": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
           "object": "http://www.w3.org/2005/07/scxml"
+        }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-revised-under-review-states"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:seeAlso": {
+        "@id": "http://www.w3.org/2005/07/scxml"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdOrdinalType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-kn9m8riez0t2xkycv828cofl/symbol/revised",
+          "label": "revised",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/revised"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-kn9m8riez0t2xkycv828cofl/symbol/under-review",
+          "label": "under-review",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/under-review"
+          }
         }
       ]
     },
@@ -3471,6 +6657,49 @@
           "predicate": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
           "object": "http://www.w3.org/2005/07/scxml"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-submitted-withdrawn-from-submission-states"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:seeAlso": {
+        "@id": "http://www.w3.org/2005/07/scxml"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdOrdinalType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-m54rfty7r332nz9tifi1inpa/symbol/submitted",
+          "label": "submitted",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/submitted"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-m54rfty7r332nz9tifi1inpa/symbol/withdrawn-from-submission",
+          "label": "withdrawn-from-submission",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/withdrawn-from-submission"
+          }
+        }
       ]
     },
     {
@@ -3503,6 +6732,49 @@
         {
           "predicate": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
           "object": "http://www.w3.org/2005/07/scxml"
+        }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-under-review-rejected-for-publication-states"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:seeAlso": {
+        "@id": "http://www.w3.org/2005/07/scxml"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdOrdinalType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-s4ojal8u24bpqes3azcqv1b3/symbol/rejected-for-publication",
+          "label": "rejected-for-publication",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/rejected-for-publication"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-s4ojal8u24bpqes3azcqv1b3/symbol/under-review",
+          "label": "under-review",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/under-review"
+          }
         }
       ]
     },
@@ -3537,6 +6809,49 @@
           "predicate": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
           "object": "http://www.w3.org/2005/07/scxml"
         }
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-under-review-revised-states"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:seeAlso": {
+        "@id": "http://www.w3.org/2005/07/scxml"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdOrdinalType"
+      },
+      "values": [
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ughiox6q68f0ud0xos44ifwa/symbol/revised",
+          "label": "revised",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/revised"
+          }
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ughiox6q68f0ud0xos44ifwa/symbol/under-review",
+          "label": "under-review",
+          "rdf:type": {
+            "@id": "http://www.w3.org/2000/01/rdf-schema#Class"
+          },
+          "rdfs:isDefinedBy": {
+            "@id": "http://purl.org/spar/pso/under-review"
+          }
+        }
       ]
     },
     {
@@ -3570,7 +6885,32 @@
           "predicate": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
           "object": "https://w3id.org/dpv#SpecialCategoryPersonalData"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "https://w3id.org/dpv#AccessControlMethod"
+        },
+        {
+          "@id": "https://www.wikidata.org/wiki/Q18562479"
+        }
+      ],
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://w3id.org/dpv"
+        },
+        {
+          "@id": "https://w3id.org/dpv#SpecialCategoryPersonalData"
+        }
+      ],
+      "skos:broadMatch": {
+        "@id": "https://www.wikidata.org/wiki/Q185799"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#XdLinkType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -3618,7 +6958,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-b45zgli90sy6lohbyubjk3sq"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/cordova/vital-statistics-governed-record"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://github.com/Axius-SDC/CordovaOS"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#Entity"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-b45zgli90sy6lohbyubjk3sq"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -3690,7 +7051,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-t2tvd3wylxrstdeu5aw6gkw1"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/audit-event"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/StructureDefinition/AuditEvent"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-t2tvd3wylxrstdeu5aw6gkw1"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -3768,7 +7150,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-vmikfu0irht9fmq7q02t3oqs"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/prov-activity"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#Activity"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-vmikfu0irht9fmq7q02t3oqs"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -3828,7 +7231,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-c179ilk2ns15cd5rzzdfd6f6"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/prov-agent"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://www.w3.org/TR/prov-o/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#Agent"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-c179ilk2ns15cd5rzzdfd6f6"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -3894,7 +7318,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-dfitqmq2as6ttu6q5004jnxv"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/cordova/vital-event"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://github.com/Axius-SDC/CordovaOS"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/Event"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-dfitqmq2as6ttu6q5004jnxv"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -3942,7 +7387,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-r9b12bwve6bbeyw9ib3k4nn0"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/cordova/birth-record"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://github.com/Axius-SDC/CordovaOS"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/birthDate"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-r9b12bwve6bbeyw9ib3k4nn0"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -3999,7 +7465,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-lsdkohl5wl6z1zr0jmrqes9g"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/niem/person-name"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://docs.oasis-open.org/niemopen/niem-model/v6.0/ps02/xsd/niem-core.xsd"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://docs.oasis-open.org/niemopen/ns/model/niem-core/6.0/PersonNameType"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lsdkohl5wl6z1zr0jmrqes9g"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4054,7 +7541,31 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ytw6qjtq5gilrvkfsohsrlkh"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/full-name-person"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://www.wikidata.org/entity/Q1071027"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/Person"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ytw6qjtq5gilrvkfsohsrlkh"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4105,7 +7616,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-ngn42fw0tdhtnenvrbuxlk24"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/cordova/death-record"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://github.com/Axius-SDC/CordovaOS"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/deathDate"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-ngn42fw0tdhtnenvrbuxlk24"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4151,7 +7683,31 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-jk4cboqk4me0yj2i04m8c2ad"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/fhir/diagnosis-icd10cm"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://hl7.org/fhir/R4/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://hl7.org/fhir/sid/icd-10-cm"
+      },
+      "skos:exactMatch": {
+        "@id": "http://hl7.org/fhir/R4/condition-definitions.html#Condition.code"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jk4cboqk4me0yj2i04m8c2ad"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4196,7 +7752,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-tbchrry02w3gs6fhgihh1og8"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/cordova/divorce-record"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://github.com/Axius-SDC/CordovaOS"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "https://schema.org/ItemList"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-tbchrry02w3gs6fhgihh1og8"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4241,7 +7818,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-uj4jkz29qdjfjm48fm8q2fr9"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/cordova/marriage-record"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://github.com/Axius-SDC/CordovaOS"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "https://schema.org/ItemList"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-uj4jkz29qdjfjm48fm8q2fr9"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4283,7 +7881,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-lcx80q71lnj2ezglfa83e1fx"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/cordova/cordova-system-location"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://github.com/Axius-SDC/CordovaOS"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/prov#atLocation"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-lcx80q71lnj2ezglfa83e1fx"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4328,7 +7947,28 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-jwfl94g8mj8aevupivyfsnwj"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/default/geolocation"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "https://schema.org/"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:exactMatch": {
+        "@id": "https://schema.org/GeoCoordinates"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-jwfl94g8mj8aevupivyfsnwj"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4386,7 +8026,33 @@
           "predicate": "http://www.w3.org/ns/prov#wasRevisionOf",
           "object": "https://semanticdatacharter.com/ns/sdc4/mc-6evc5hevcpf831mkyyo1d5qo"
         }
-      ]
+      ],
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "rdfs:isDefinedBy": [
+        {
+          "@id": "http://www.w3.org/ns/prov#Agent"
+        },
+        {
+          "@id": "https://www.who.int/data/data-collection-tools/civil-registration-and-vital-statistics-(crvs)"
+        },
+        {
+          "@id": "https://www.wikidata.org/wiki/Q116890704"
+        }
+      ],
+      "skos:broadMatch": {
+        "@id": "https://schema.org/ItemList"
+      },
+      "skos:exactMatch": {
+        "@id": "http://xmlns.com/foaf/0.1/Agent"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-6evc5hevcpf831mkyyo1d5qo"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4443,7 +8109,30 @@
           "predicate": "http://purl.org/dc/terms/source",
           "object": "http://purl.org/spar/pso"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": [
+        {
+          "@id": "http://purl.org/spar/pso/Status"
+        },
+        {
+          "@id": "http://www.w3.org/2005/01/wf/flow#State"
+        }
+      ],
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4475,7 +8164,25 @@
           "predicate": "http://purl.org/dc/terms/source",
           "object": "http://purl.org/spar/pso"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-embargoed-published"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4507,7 +8214,25 @@
           "predicate": "http://purl.org/dc/terms/source",
           "object": "http://purl.org/spar/pso"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-main"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4539,7 +8264,25 @@
           "predicate": "http://purl.org/dc/terms/source",
           "object": "http://purl.org/spar/pso"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-published-embargoed"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4571,7 +8314,25 @@
           "predicate": "http://purl.org/dc/terms/source",
           "object": "http://purl.org/spar/pso"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-published-retracted-from-publication"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4603,7 +8364,25 @@
           "predicate": "http://purl.org/dc/terms/source",
           "object": "http://purl.org/spar/pso"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-revised-under-review"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4635,7 +8414,25 @@
           "predicate": "http://purl.org/dc/terms/source",
           "object": "http://purl.org/spar/pso"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-submitted-withdrawn-from-submission"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4667,7 +8464,25 @@
           "predicate": "http://purl.org/dc/terms/source",
           "object": "http://purl.org/spar/pso"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-under-review-rejected-for-publication"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
     },
     {
       "@type": "ClusterType",
@@ -4699,7 +8514,59 @@
           "predicate": "http://purl.org/dc/terms/source",
           "object": "http://purl.org/spar/pso"
         }
-      ]
+      ],
+      "dcterms:identifier": {
+        "@id": "https://axius-sdc.com/library/provgov/document-publishing-under-review-revised"
+      },
+      "dcterms:publisher": {
+        "@id": "https://axius-sdc.com"
+      },
+      "dcterms:source": {
+        "@id": "http://purl.org/spar/pso"
+      },
+      "rdf:type": {
+        "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+      },
+      "skos:closeMatch": {
+        "@id": "http://purl.org/spar/pso/Status"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#ClusterType"
+      }
+    }
+  ],
+  "@included": [
+    {
+      "@id": "https://semanticdatacharter.com/ns/sdc4/mc-emwvuplhtcl3dek5lhyg9reh",
+      "label": "Vital Statistics Record 4.5.0",
+      "rdf:type": [
+        {
+          "@id": "https://schema.org/Dataset"
+        },
+        {
+          "@id": "https://semanticdatacharter.com/ontology/sdc4-meta/ModelComponent"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://www.wikidata.org/wiki/Q2728461"
+      },
+      "rdfs:seeAlso": [
+        {
+          "@id": "https://www.wikidata.org/wiki/Q18562479"
+        },
+        {
+          "@id": "https://www.wikidata.org/wiki/Q2728461"
+        }
+      ],
+      "skos:exactMatch": {
+        "@id": "http://www.w3.org/ns/dcat#Dataset"
+      },
+      "prov:wasRevisionOf": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/mc-sokc3go551qsp4s72lo6ys9c"
+      },
+      "sdc4-meta:isConstrainedByRmComponent": {
+        "@id": "https://semanticdatacharter.com/ns/sdc4/sdc4.xsd#DMType"
+      }
     }
   ]
 }
