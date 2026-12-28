@@ -71,6 +71,10 @@ class FrontPageTests(SimpleTestCase):
         self.assertNotIn('refused', page)
         self.assertNotIn('invalid', page)
 
+    def test_every_menu_item_leads_somewhere(self):
+        page = render('console/index.html', {'domains': [], 'stated': [], 'total_records': 0})
+        self.assertNotIn('href="#"', page)
+
 
 class DataEntryTests(SimpleTestCase):
     """Each app's record builder is one generator's file, whole: a mix of two writes yes/no fields with a name it lacks."""
