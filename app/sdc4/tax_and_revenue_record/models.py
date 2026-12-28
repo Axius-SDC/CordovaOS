@@ -26,7 +26,7 @@ class TaxAndRevenueRecordInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: h4pz085y24mzgphwjm59b0te
+    DM CT_ID: vkjjwzr31ny5l7yipjgj9ung
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class TaxAndRevenueRecordInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'h4pz085y24mzgphwjm59b0te'
+    DM_CT_ID = 'vkjjwzr31ny5l7yipjgj9ung'
     DM_LABEL = 'TaxAndRevenueRecord'
 
     class Meta:
