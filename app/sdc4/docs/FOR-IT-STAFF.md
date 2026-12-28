@@ -101,11 +101,11 @@ There are two correct forms, and the difference matters:
   asserts nothing.
 - **Exceptional Value.** When a value is *required* and missing, the record
   carries one of the sixteen ISO 21090 null flavors (`NI`, `NASK`, `ASKU`,
-  `ASKR`, `NA` and the rest) naming the reason. **The instance is invalid, and
-  that is correct.** An Exceptional Value explains a failure; it does not excuse
-  one.
+  `ASKR`, `NA` and the rest) naming the reason. Every model here allows that in
+  place of a value, so a record that states an absence validates. A field with
+  neither a value nor a reason does not.
 
-Seven records in this dataset are invalid on purpose to show that path. They
+Seven records in this dataset state an absence to show that path. They
 carry an `i-ev-` identifier prefix, so the fact survives outside the document,
 and they are listed on the console's front page rather than hidden.
 
@@ -172,10 +172,10 @@ permitted it to hold: the reference model type it restricts, the facets on its
 value, whether the value is required, its units, whether an absence may be
 stated, the definition, and the external binding.
 
-For Body Temperature in the healthcare model that is `XdQuantityType`,
-`minInclusive 30.00000`, `maxInclusive 45.00000`, units `Temperature (SI -
-Metric)`, value required, Exceptional Value permitted, bound to an NCBI
-reference.
+For Body Temperature in the healthcare model that is `XdQuantityType`, at most
+six digits with three of them decimals, units `Temperature (SI - Metric)`,
+Exceptional Value permitted in place of the value, bound to its LOINC code and
+to the FHIR element it comes from.
 
 None of that is a description someone maintained separately. It is parsed from
 `dm-{ct_id}.xsd`, the same file a counterparty validates against. **A resource

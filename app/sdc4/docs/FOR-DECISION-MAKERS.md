@@ -20,7 +20,7 @@ people, on your own hardware, before anyone signs anything.
 
 ## The three questions worth asking about any data platform
 
-**What am I paying for now?** Most organisations do not book it as one line.
+**What am I paying for now?** Most organizations do not book it as one line.
 It is spread across integration projects, mapping tables, version migrations,
 onboarding each new partner, reconciliation, and the analyst who is the only one
 who knows what a column really holds. Every one of those is the cost of working
@@ -40,8 +40,8 @@ after it.
 ### 1. Start at the front door, `/console/`
 
 Ten domains, 1,460 records, generated from one model. Note the third figure:
-**seven records refused**. We will come back to those, and the fact that a
-demonstration shows you its failures is itself the point.
+**seven records stating an absence**. We will come back to those, and the fact
+that a demonstration shows you its gaps is itself the point.
 
 ### 2. Open any record, and switch the three tabs
 
@@ -56,26 +56,26 @@ answer is the first line of the bill.
 ### 3. Select a field, and read "Governed by"
 
 Click Body Temperature in a healthcare record. The panel tells you it must be a
-quantity between 30.0 and 45.0, in degrees Celsius, that a value is required,
-that an absence must state its reason, and it links to the external clinical
-reference the definition is bound to.
+quantity with at most three decimals, in degrees Celsius or kelvin, that an
+absence must state its reason, and it links to the clinical code the definition
+is bound to.
 
 **That is not a data dictionary somebody maintains separately.** It is read from
 the same published file any counterparty validates against. The distinction
 matters: a data dictionary describes intent, and drifts. This *is* the rule.
 
-### 4. Look at a refused record
+### 4. Look at a record that states an absence
 
-From the front page, open one of the seven. Validation says failed. A medication
-is recorded, and the dose says **Asked but Unknown**.
+From the front page, open one of the seven. A medication is recorded, and the
+dose says **Asked but Unknown**. Validation says passed, with stated absences.
 
-The record was refused *and it explains why*. Compare that with what most
+The dose is missing *and the record explains why*. Compare that with what most
 systems do with a missing dose: write zero, or a blank, or the date 1900-01-01,
 all of which travel downstream as if they were real. A zero dose is averaged
 into a report. A 1900 date sorts, filters and charts.
 
 This dataset originally did exactly that: 508 magic dates and 501 "N/A" strings.
-We fixed the generator and left the seven deliberate failures in, because a
+We fixed the generator and left seven deliberate gaps in, because a
 platform that cannot say "I do not know" will eventually tell you something
 false with great confidence.
 
@@ -109,7 +109,7 @@ registry and the tax office use, so the page answers it, and shows the query.
 Where a chain still cannot run, the page will say so rather than stage it: the
 port authority's crew lists carry a name and a birth date, not the national
 identifier, so a crew member is matched to a resident by those and not by the
-identifier component. That is a modelling decision in the maritime standard the
+identifier component. That is a modeling decision in the maritime standard the
 model follows, and it is recorded rather than papered over.
 
 The data is synthetic throughout. Cordova is not a country.

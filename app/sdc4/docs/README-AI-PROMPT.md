@@ -55,7 +55,7 @@ When using this template with an AI assistant, instruct it to:
 |   Province | XdToken | `zbtauckr6lu51mrs65dw0t0u` | 3 enum(s) |
 |   Gender Identity | XdToken | `cymq16em5zb20whgtfzki6n5` | 9 enum(s) |
 |   Sex | XdToken | `mw9qdn71urog8egjbp5t3y00` | 4 enum(s) |
-|   Birth Date | XdTemporal | `g3k6bj8su3rvkszg2700dhyh` | -- |
+|   Birth Date | XdTemporal | `jsy3fa674ctm1oljgkc3va9a` | -- |
 |   **Contact Information** | Cluster | `sv48g8am8vqs46nodiugripz` | 3 components |
 |     Cordova Email Address | XdString | `x0na649n17if0ukul82cmrx3` | minLen=5; maxLen=254; pattern=`[-a-zA-Z0-9._%+]+@(cordomail|novamail|portocorreo)\.co` |
 |     Cordova Phone Number | XdString | `nfrvvp87c5imu5h9ups92kgy` | exactLen=16; pattern=`\+99-[123][012]0-[0-9]{3}-[0-9]{4}` |

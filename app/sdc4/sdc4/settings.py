@@ -232,6 +232,11 @@ GRAPHDB_PASSWORD = config('GRAPHDB_PASSWORD', default='admin123')
 
 # Authentication
 LOGIN_REDIRECT_URL = '/'
+# The pages that ask for a sign-in use the admin's, the one this demo has.
+LOGIN_URL = 'admin:login'
+
+# A data-entry form sends eight or nine values per field, so the larger models pass Django's limit of 1,000.
+DATA_UPLOAD_MAX_NUMBER_FIELDS = 10000
 LOGOUT_REDIRECT_URL = '/'
 
 # =============================================================================

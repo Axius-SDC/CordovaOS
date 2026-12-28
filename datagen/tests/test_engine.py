@@ -72,8 +72,8 @@ def _every_leaf(t: Template):
             if ev_path is None:
                 vals[path], ev_path = EV("ASKU"), path
             else:
-                units = t.schema.units_enums(path)   # the schema enumerates the units since SDCStudio #707; the first is as good as any
-                vals[path] = Quantity("12" if base == "XdCountType" else "12.5", units[0] if units else "unit")
+                units = t.schema.units_enums(path)   # the first unit is as good as any; a whole number, since some quantities take no decimals
+                vals[path] = Quantity("12", units[0] if units else "unit")
         elif base == "XdBooleanType":
             vals[path] = True
         elif base == "XdFileType":

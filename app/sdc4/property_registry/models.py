@@ -26,7 +26,7 @@ class PropertyRegistryInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: n0clpyvvhh7pjzhgc9n0lufc
+    DM CT_ID: qou3luv08dlyp11xjqtj7g9w
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class PropertyRegistryInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'n0clpyvvhh7pjzhgc9n0lufc'
+    DM_CT_ID = 'qou3luv08dlyp11xjqtj7g9w'
     DM_LABEL = 'PropertyRegistry'
 
     class Meta:
