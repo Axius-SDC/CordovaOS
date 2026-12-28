@@ -15,7 +15,7 @@ WHERE {
   # Find people in Porto Sereno via Civil Registry
   ?city_reifier rdf:reifies <<sdc4:mc-hwhzdmk0gg8aytjiisot0aml ?vpCity "Porto Sereno">> ;
                 sdc4:inInstance ?civil_inst ;
-                sdc4:inDataModel sdc4:dm-k1xp40lysir74t23pq1963na .
+                sdc4:inDataModel sdc4:dm-vaya9g2fk81b2ptxpvv1u379 .
 
   # Get their CID from the same civil registry instance
   ?cid_reifier rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?vpCid ?cid_value>> ;
@@ -30,7 +30,7 @@ WHERE {
   # Cross-domain join: find healthcare records with the same CID
   ?hc_cid_reifier rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?vpHcCid ?cid_value>> ;
                   sdc4:inInstance ?hc_inst ;
-                  sdc4:inDataModel sdc4:dm-j42v6g5ybulq3yevh6dghfc0 .
+                  sdc4:inDataModel sdc4:dm-efagsc1pu1skj5dsihlhgwgh .
 
   # Get diagnosis from healthcare instance
   ?diag_reifier rdf:reifies <<sdc4:mc-km7yfw4egxchlb92ya8cqurd ?vpDiag ?diagnosis>> ;

@@ -42,10 +42,10 @@ CIVIL = f'{SDC4}i-civil000000000000000001'
 HEALTH = f'{SDC4}i-health00000000000000001'
 EMPLOY = f'{SDC4}i-employ00000000000000001'
 BIZ = f'{SDC4}i-biz00000000000000000001'
-DM_CIVIL = f'{SDC4}dm-k1xp40lysir74t23pq1963na'
-DM_HEALTH = f'{SDC4}dm-j42v6g5ybulq3yevh6dghfc0'
-DM_EMPLOY = f'{SDC4}dm-y2qrp3i3nzx8frh5htwdhcs0'
-DM_BIZ = f'{SDC4}dm-tw3m79gsi8d0c5fpd0ub3ytt'
+DM_CIVIL = f'{SDC4}dm-vaya9g2fk81b2ptxpvv1u379'
+DM_HEALTH = f'{SDC4}dm-efagsc1pu1skj5dsihlhgwgh'
+DM_EMPLOY = f'{SDC4}dm-a43d9tznni88fby8pm6ney0k'
+DM_BIZ = f'{SDC4}dm-c7wvlsxiqbxfl7dy3vu1ojo6'
 
 
 def client():
@@ -75,7 +75,7 @@ class EntityGraphTests(SimpleTestCase):
         by = {n['iri']: n for n in g['nodes'] if n['type'] == 'record'}
         self.assertEqual(set(by), {CIVIL, HEALTH, EMPLOY, BIZ})
         self.assertEqual(by[CIVIL]['title'], 'Carlos Mendoza')
-        self.assertEqual(by[CIVIL]['console_url'], '/console/instance/k1xp40lysir74t23pq1963na/i-civil000000000000000001/')
+        self.assertEqual(by[CIVIL]['console_url'], '/console/instance/vaya9g2fk81b2ptxpvv1u379/i-civil000000000000000001/')
         self.assertEqual(by[HEALTH]['status'], 'invalid')
         self.assertEqual(by[BIZ]['workbench_url'],
                          'http://wb.example:7200/graphs-visualizations?uri=' + BIZ.replace(':', '%3A').replace('/', '%2F'))
