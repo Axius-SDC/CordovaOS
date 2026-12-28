@@ -72,8 +72,8 @@ Generation takes seconds; **loading is the cost**: each instance is validated ag
 
 | Command | Dataset | Load time |
 |---|---|---|
-| `make demo` (default) | 250 residents, 1,460 records | about 2 minutes on a laptop (25 minutes on the one-record-at-a-time path, `load_all_data --batch 0`) |
-| `make demo-full` | 25,000 residents, 101,275 records | about 85 minutes on a laptop (generation takes three minutes; every record is validated and projected on the way in) |
+| `make demo` (default) | 250 residents, 1,460 records | about 3 minutes on a laptop (25 minutes on the one-record-at-a-time path, `load_all_data --batch 0`) |
+| `make demo-full` | 25,000 residents, 101,275 records | about two hours and ten minutes on a laptop (generation takes three minutes; every record is validated and projected on the way in, and 125 of them state an absence) |
 
 `make help` lists all targets. The full 25,000-resident set is the realistic stress test; the small set is the fast proof of concept, and both exercise the identical cross-domain machinery.
 

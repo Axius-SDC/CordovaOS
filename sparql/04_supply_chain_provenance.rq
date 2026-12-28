@@ -10,11 +10,9 @@
 # (sub-selects always run before the enclosing group). Left in the main group,
 # the optimizer started from the BRN component and joined every reifier of
 # every candidate record before reaching the vessel constant: 3 s instead of
-# 20 ms. The three descriptive fields are matched by rdfs:label on purpose:
-# measured against the loaded store, the label form runs in about 20 ms and
-# the component-id form (mc-upvi6l9pyb4f0p4vfunietsw, mc-bfaa3m23ye8q0qphv0x24if6,
-# mc-k7a0poa5c7co38oc65i6jppo) in about 120 ms, because the optimizer then
-# starts group 2 from the few distinct cargo values instead of the bound record.
+# 20 ms. The three descriptive fields name both their label and their component:
+# the label says which slot of the model, the component keeps the store from
+# scanning every reifier. The query runs in about 20 ms on either dataset.
 
 PREFIX sdc4: <https://semanticdatacharter.com/ns/sdc4/>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>

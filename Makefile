@@ -15,9 +15,9 @@ WEB_URL  := http://localhost:18000
 help:
 	@echo "CordovaOS quickstart:"
 	@echo "  make demo        Start the stack + generate + load the SMALL demo dataset"
-	@echo "                   (1,460 records, about two minutes to load). The default."
+	@echo "                   (1,460 records, about three minutes to load). The default."
 	@echo "  make demo-full   Same, but the FULL 25,000-resident dataset"
-	@echo "                   (101,275 records; generation takes three minutes, loading about 85 minutes)."
+	@echo "                   (101,275 records; generation takes three minutes, loading about two hours)."
 	@echo "  make up          Start the stack only."
 	@echo "  make down        Stop the stack."
 	@echo "  make clean       Stop the stack and remove generated import data."
