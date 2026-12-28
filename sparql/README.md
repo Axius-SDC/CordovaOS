@@ -24,7 +24,7 @@ Queries 1-6 are general-purpose government analytics. Query 7 is the Contagion c
 ## Cross-Domain Join Mechanism
 
 SDC4 instances join across domains by one mechanism: a **shared component**. The
-National ID (`mc-fqp0tz4huaky1x4ube9aqoij`) is composed by eight of the ten 4.4.0
+National ID (`mc-fqp0tz4huaky1x4ube9aqoij`) is composed by eight of the ten
 models and the Business Registry Number (`mc-sw5pnp15ao9u4wgxhuwl5psl`) by four,
 each by its identifier slot in the component library. Same component definition,
 same value predicates, no mapping table. Every other identifier a query anchors on

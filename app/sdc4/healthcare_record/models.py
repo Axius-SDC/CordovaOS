@@ -26,7 +26,7 @@ class HealthcareRecordInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: j42v6g5ybulq3yevh6dghfc0
+    DM CT_ID: efagsc1pu1skj5dsihlhgwgh
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class HealthcareRecordInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'j42v6g5ybulq3yevh6dghfc0'
+    DM_CT_ID = 'efagsc1pu1skj5dsihlhgwgh'
     DM_LABEL = 'HealthcareRecord'
 
     class Meta:

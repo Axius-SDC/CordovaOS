@@ -1,7 +1,7 @@
 """
 One cross-domain question, answered from the triple store.
 
-National ID (CID) is one published component. Eight of the ten 4.4.0 models
+National ID (CID) is one published component. Eight of the ten models
 compose it (civil registry, vital statistics, healthcare, education,
 employment, tax, property, law enforcement), and because they compose the same
 component rather than eight local conventions, the join needs no mapping table
@@ -82,10 +82,10 @@ SELECT ?cid ?dm (SAMPLE(?i) AS ?inst) WHERE {
 # those businesses. Exposure: a healthcare encounter at a Porto Sereno facility. The chain is
 # three components: the CID joins the patient to their employment record, the Business Registry
 # Number joins the employment record to the registered business and to its tax filings.
-HC = 'j42v6g5ybulq3yevh6dghfc0'
-EMP = 'y2qrp3i3nzx8frh5htwdhcs0'
-BUS = 'tw3m79gsi8d0c5fpd0ub3ytt'
-TAX = 'h4pz085y24mzgphwjm59b0te'
+HC = 'efagsc1pu1skj5dsihlhgwgh'
+EMP = 'a43d9tznni88fby8pm6ney0k'
+BUS = 'c7wvlsxiqbxfl7dy3vu1ojo6'
+TAX = 'vkjjwzr31ny5l7yipjgj9ung'
 TRADE = PREFIXES + """
 SELECT ?brn ?org (COUNT(DISTINCT ?cid) AS ?exposed) (COUNT(DISTINCT ?tax) AS ?filings) (SAMPLE(?biz) AS ?inst)
 WHERE {

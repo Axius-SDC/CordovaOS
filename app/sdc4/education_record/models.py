@@ -26,7 +26,7 @@ class EducationRecordInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: of8ciqg8afcfh43eshxctfwj
+    DM CT_ID: jyrj97grypq4vaygtb6ptpjx
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class EducationRecordInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'of8ciqg8afcfh43eshxctfwj'
+    DM_CT_ID = 'jyrj97grypq4vaygtb6ptpjx'
     DM_LABEL = 'EducationRecord'
 
     class Meta:

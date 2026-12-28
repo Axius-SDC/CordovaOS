@@ -17,7 +17,7 @@ WHERE {
   {
     ?brn_reifier rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?vpBrn "BIZ-000847">> ;
                  sdc4:inInstance ?biz_inst ;
-                 sdc4:inDataModel sdc4:dm-tw3m79gsi8d0c5fpd0ub3ytt .
+                 sdc4:inDataModel sdc4:dm-c7wvlsxiqbxfl7dy3vu1ojo6 .
     ?comp_reifier sdc4:inInstance ?biz_inst ;
                   rdfs:label ?detail_label ;
                   rdf:reifies <<?mcComp ?vpComp ?detail_value>> .
@@ -32,7 +32,7 @@ WHERE {
       SELECT ?biz_inst2 (STR(?loc_name) AS ?inst_city) WHERE {
         ?brn_reifier2 rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?vpBrn2 "BIZ-000847">> ;
                       sdc4:inInstance ?biz_inst2 ;
-                      sdc4:inDataModel sdc4:dm-tw3m79gsi8d0c5fpd0ub3ytt .
+                      sdc4:inDataModel sdc4:dm-c7wvlsxiqbxfl7dy3vu1ojo6 .
         ?biz_loc_reifier sdc4:inInstance ?biz_inst2 ;
                          rdfs:label "Location Name" ;
                          rdf:reifies <<sdc4:mc-jd577x6y151dm9v161efnq0c ?vpBizLoc ?loc_name>> .
@@ -40,7 +40,7 @@ WHERE {
     }
     ?edu_city_reifier rdf:reifies <<sdc4:mc-hwhzdmk0gg8aytjiisot0aml ?vpEduCity ?inst_city>> ;
                       sdc4:inInstance ?edu_inst ;
-                      sdc4:inDataModel sdc4:dm-of8ciqg8afcfh43eshxctfwj .
+                      sdc4:inDataModel sdc4:dm-jyrj97grypq4vaygtb6ptpjx .
     ?edu_comp sdc4:inInstance ?edu_inst ;
               rdfs:label ?detail_label ;
               rdf:reifies <<?mcEdu ?vpEdu ?detail_value>> .
