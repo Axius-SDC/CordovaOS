@@ -39,12 +39,12 @@ def index(request):
     """
     The front door. Ten domains, and the records worth opening first.
 
-    The refusal cases are surfaced deliberately rather than left to whoever
-    knows an identifier: a console that only ever shows records that passed is
-    the kind of dashboard this one exists to argue against.
+    The records that state an absence are surfaced deliberately rather than left
+    to whoever knows an identifier: a console that hides its gaps is the kind of
+    dashboard this one exists to argue against.
     """
     domains = []
-    refused = []
+    stated = []
 
     for ct_id, model in sorted(get_dm_registry().items(),
                                key=lambda kv: dm_title(kv[1])):
@@ -60,13 +60,14 @@ def index(request):
             'ct_id': ct_id,
             'count': total,
             'invalid': invalid,
+            'stated': qs.filter(instance_id__startswith='i-ev-').count(),
             'latest': latest,
         })
 
         # An instance that states an absence carries the i-ev- prefix, so the
         # fact is in the identifier and this needs no extra column to find.
         for obj in qs.filter(instance_id__startswith='i-ev-')[:4]:
-            refused.append({
+            stated.append({
                 'ct_id': ct_id,
                 'label': dm_title(model),
                 'instance_id': obj.instance_id,
@@ -76,9 +77,10 @@ def index(request):
 
     return render(request, 'console/index.html', {
         'domains': domains,
-        'refused': refused,
+        'stated': stated,
         'total_records': sum(d['count'] for d in domains),
         'total_invalid': sum(d['invalid'] for d in domains),
+        'total_stated': sum(d['stated'] for d in domains),
     })
 
 

@@ -1,7 +1,7 @@
 """
 One cross-domain question, answered from the triple store.
 
-National ID (CID) is one published component. Eight of the ten 4.4.0 models
+National ID (CID) is one published component. Eight of the ten models
 compose it (civil registry, vital statistics, healthcare, education,
 employment, tax, property, law enforcement), and because they compose the same
 component rather than eight local conventions, the join needs no mapping table
