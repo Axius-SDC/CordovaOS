@@ -10,7 +10,7 @@
 COMPOSE := docker compose -f app/sdc4/docker-compose.yml
 WEB_URL  := http://localhost:18000
 
-.PHONY: help up down demo demo-full generate generate-full load wait-web clean
+.PHONY: help image up down demo demo-full generate generate-full load wait-web clean
 
 help:
 	@echo "CordovaOS quickstart:"
@@ -26,7 +26,12 @@ help:
 	@echo "  $(WEB_URL)/console/   the record console (start here)"
 	@echo "  $(WEB_URL)/demo/      dashboard, Contagion narrative, SPARQL explorer"
 
-up:
+# The web and celery services share one image. Built here first: left to `up`, a first run builds it twice at once and
+# the second build can fail because the name is taken.
+image:
+	@docker image inspect ghcr.io/axius-sdc/cordovaos:$(or $(CORDOVAOS_IMAGE_TAG),local) >/dev/null 2>&1 || $(COMPOSE) build web
+
+up: image
 	$(COMPOSE) up -d
 
 down:
