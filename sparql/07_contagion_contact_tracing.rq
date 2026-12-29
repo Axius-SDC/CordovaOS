@@ -22,7 +22,7 @@ WHERE {
     # Confirm Carlos's symptomatic visit
     ?cid_reifier rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?vpCid "COR-AL01-271845">> ;
                  sdc4:inInstance ?hc_inst ;
-                 sdc4:inDataModel sdc4:dm-efagsc1pu1skj5dsihlhgwgh .
+                 sdc4:inDataModel sdc4:dm-vbdxo9umwo96bq4cqki2mapl .
 
     ?comp_reifier sdc4:inInstance ?hc_inst ;
                   rdfs:label ?detail_label ;
@@ -39,7 +39,7 @@ WHERE {
     # the Berth Assignment ("... Porto Sereno Commercial Terminal"), so select
     # port-call instances berthed at Porto Sereno.
     ?mar_city sdc4:inInstance ?mar_inst ;
-              sdc4:inDataModel sdc4:dm-mnx9sdl6vsio9b38p7gpadfh ;
+              sdc4:inDataModel sdc4:dm-mp716keaxwuvzx0vh3jsv7ef ;
               rdfs:label "Visit Anchorage" ;
               rdf:reifies <<sdc4:mc-a50flj2y29pp5jzvxjhy5j89 ?vpMarCity ?berth>> .
     FILTER(CONTAINS(STR(?berth), "Porto Sereno"))
@@ -60,7 +60,7 @@ WHERE {
     # TIER 3: Quarantine Enforcement — Law Enforcement records in Porto Sereno
     ?le_city rdf:reifies <<sdc4:mc-hwhzdmk0gg8aytjiisot0aml ?vpLeCity "Porto Sereno">> ;
              sdc4:inInstance ?le_inst ;
-             sdc4:inDataModel sdc4:dm-cx965fmjk0moaipkpmery29h .
+             sdc4:inDataModel sdc4:dm-deejscvh0t2rwqc78lhb9a7y .
 
     ?le_comp sdc4:inInstance ?le_inst ;
              rdfs:label ?detail_label ;
@@ -79,7 +79,7 @@ WHERE {
     # TIER 4: Contact Population — Education records in affected area
     ?edu_city rdf:reifies <<sdc4:mc-hwhzdmk0gg8aytjiisot0aml ?vpEduCity "Campoluz">> ;
               sdc4:inInstance ?edu_inst ;
-              sdc4:inDataModel sdc4:dm-jyrj97grypq4vaygtb6ptpjx .
+              sdc4:inDataModel sdc4:dm-aqpeygeivxvuvttnkilo26nx .
 
     ?edu_comp sdc4:inInstance ?edu_inst ;
               rdfs:label ?detail_label ;
