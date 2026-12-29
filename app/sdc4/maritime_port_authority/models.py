@@ -26,7 +26,7 @@ class MaritimePortAuthorityInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: mnx9sdl6vsio9b38p7gpadfh
+    DM CT_ID: mp716keaxwuvzx0vh3jsv7ef
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class MaritimePortAuthorityInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'mnx9sdl6vsio9b38p7gpadfh'
+    DM_CT_ID = 'mp716keaxwuvzx0vh3jsv7ef'
     DM_LABEL = 'MaritimePortAuthority'
 
     class Meta:

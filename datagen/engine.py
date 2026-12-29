@@ -9,7 +9,7 @@ not given, keeps every fixed element the schema fixed, and refuses to omit a req
 one. Nothing about element ids, adapters or element order lives in the generators, so a
 republished model needs no generator change.
 
-    t = Template.for_dm("efagsc1pu1skj5dsihlhgwgh")
+    t = Template.for_dm("vbdxo9umwo96bq4cqki2mapl")
     xml = t.instance(
         values={"Patient Record/National ID (CID)": "COR-AL01-271845",
                 "Patient/Person (Demographics)/Given Name (Person)": "Carlos",

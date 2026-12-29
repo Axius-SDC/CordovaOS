@@ -26,7 +26,7 @@ class LawEnforcementRecordInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: cx965fmjk0moaipkpmery29h
+    DM CT_ID: deejscvh0t2rwqc78lhb9a7y
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class LawEnforcementRecordInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'cx965fmjk0moaipkpmery29h'
+    DM_CT_ID = 'deejscvh0t2rwqc78lhb9a7y'
     DM_LABEL = 'LawEnforcementRecord'
 
     class Meta:

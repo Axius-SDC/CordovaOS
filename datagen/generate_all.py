@@ -48,7 +48,7 @@ def clear_xml(directory):
 def main():
     t_start = time.time()
     print("=" * 60)
-    print("CordovaOS Demo Data Generator, 4.6.1 models")
+    print("CordovaOS Demo Data Generator, 4.6.2 models")
     print("=" * 60)
 
     from shared import IMPORT_ROOT as base

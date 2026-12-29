@@ -82,10 +82,10 @@ SELECT ?cid ?dm (SAMPLE(?i) AS ?inst) WHERE {
 # those businesses. Exposure: a healthcare encounter at a Porto Sereno facility. The chain is
 # three components: the CID joins the patient to their employment record, the Business Registry
 # Number joins the employment record to the registered business and to its tax filings.
-HC = 'efagsc1pu1skj5dsihlhgwgh'
-EMP = 'a43d9tznni88fby8pm6ney0k'
-BUS = 'c7wvlsxiqbxfl7dy3vu1ojo6'
-TAX = 'vkjjwzr31ny5l7yipjgj9ung'
+HC = 'vbdxo9umwo96bq4cqki2mapl'
+EMP = 'ihhsx94h36cs2q0xjq7jvdzy'
+BUS = 'amb49w3f5lm1gse5y62l28ek'
+TAX = 'lhcva9bq5tvjguwonngcpykm'
 TRADE = PREFIXES + """
 SELECT ?brn ?org (COUNT(DISTINCT ?cid) AS ?exposed) (COUNT(DISTINCT ?tax) AS ?filings) (SAMPLE(?biz) AS ?inst)
 WHERE {
@@ -98,17 +98,17 @@ WHERE {
   GRAPH ?g2 {
     ?e rdfs:label "National ID (CID)" ; sdc4:inInstance ?emp ; sdc4:inDataModel sdc4:dm-%(emp)s ;
        rdf:reifies <<sdc4:mc-fqp0tz4huaky1x4ube9aqoij ?p3 ?cid>> .
-    ?b rdfs:label "Business Registry Number" ; sdc4:inInstance ?emp ; rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?p4 ?brn>> .
+    ?b rdfs:label "Business Registry Number" ; sdc4:inInstance ?emp ; rdf:reifies <<sdc4:mc-varefyvuymkkvomolxd2cm16 ?p4 ?brn>> .
   }
   GRAPH ?g3 {
     ?o rdfs:label "Business Registry Number" ; sdc4:inInstance ?biz ; sdc4:inDataModel sdc4:dm-%(bus)s ;
-       rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?p5 ?brn>> .
+       rdf:reifies <<sdc4:mc-varefyvuymkkvomolxd2cm16 ?p5 ?brn>> .
     ?n rdfs:label "Organization Name" ; sdc4:inInstance ?biz ; rdf:reifies <<sdc4:mc-r91mfimsxhhx2amgp7pwqwf8 ?p6 ?org>> .
   }
   OPTIONAL {
     GRAPH ?g4 {
       ?t rdfs:label "Business Registry Number" ; sdc4:inInstance ?tax ; sdc4:inDataModel sdc4:dm-%(tax)s ;
-         rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?p7 ?brn>> .
+         rdf:reifies <<sdc4:mc-varefyvuymkkvomolxd2cm16 ?p7 ?brn>> .
     }
   }
 }
