@@ -26,13 +26,13 @@ WHERE {
     SELECT ?mar_inst ?vessel_name WHERE {
       ?vessel_reifier rdf:reifies <<sdc4:mc-wm4xi3ccqyq21z71yge3rj3u ?vpVessel ?vessel_name>> ;
                       sdc4:inInstance ?mar_inst ;
-                      sdc4:inDataModel sdc4:dm-mnx9sdl6vsio9b38p7gpadfh .
+                      sdc4:inDataModel sdc4:dm-mp716keaxwuvzx0vh3jsv7ef .
       FILTER(?vessel_name = "MV Estrella del Sur")
     }
   }
 
   # Port call details from the same maritime instance
-  ?pcid_reifier rdf:reifies <<sdc4:mc-d0g77p1863phrmyrlzssm1e1 ?vpPcid ?port_call_id>> ;
+  ?pcid_reifier rdf:reifies <<sdc4:mc-n32hmo3igzts792t0vvyt8vz ?vpPcid ?port_call_id>> ;
                 sdc4:inInstance ?mar_inst .
 
   ?arr_reifier sdc4:inInstance ?mar_inst ;
@@ -48,15 +48,15 @@ WHERE {
                 rdf:reifies <<sdc4:mc-b1aaa0py2kioogw31yeubos2 ?vpFlag ?flag>> .
 
   # BRN from the same maritime instance (Maritime Business Registry Number)
-  ?mar_brn_reifier rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?vpMarBrn ?brn>> ;
+  ?mar_brn_reifier rdf:reifies <<sdc4:mc-varefyvuymkkvomolxd2cm16 ?vpMarBrn ?brn>> ;
                    sdc4:inInstance ?mar_inst .
 
   # Step 2: Cross-domain join to the Business Registry via the BRN value.
   # OPTIONAL is cheap here: it runs once, on one bound BRN.
   OPTIONAL {
-    ?biz_brn_reifier rdf:reifies <<sdc4:mc-sw5pnp15ao9u4wgxhuwl5psl ?vpBizBrn ?brn>> ;
+    ?biz_brn_reifier rdf:reifies <<sdc4:mc-varefyvuymkkvomolxd2cm16 ?vpBizBrn ?brn>> ;
                      sdc4:inInstance ?biz_inst ;
-                     sdc4:inDataModel sdc4:dm-c7wvlsxiqbxfl7dy3vu1ojo6 .
+                     sdc4:inDataModel sdc4:dm-amb49w3f5lm1gse5y62l28ek .
 
     ?org_reifier rdf:reifies <<sdc4:mc-r91mfimsxhhx2amgp7pwqwf8 ?vpOrg ?org_name>> ;
                  sdc4:inInstance ?biz_inst .

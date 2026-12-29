@@ -41,8 +41,8 @@ JOIN_KEYS: Dict[str, Dict[str, str]] = {
         'fqp0tz4huaky1x4ube9aqoij': 'National ID (CID)',
     },
     'business': {
-        'sw5pnp15ao9u4wgxhuwl5psl': 'Business Registry Number',
-        'gmdnx7r45emyry9v5dh7k5pq': 'Source Record ID',
+        'varefyvuymkkvomolxd2cm16': 'Business Registry Number',
+        'r500exh7zc8sl9sidorsew86': 'Source Record ID',
     },
     'place': {
         'uolciu8znbc6w3uztej9q5za': 'Address (Line 1)',
@@ -57,16 +57,16 @@ PARTY_REF_PREFIX = 'urn:cordova:brn:'
 #: Which components name a record on screen, per data model. First present wins,
 #: several are joined with a space (given name + surname).
 TITLE_LABELS: Dict[str, List[List[str]]] = {
-    'vaya9g2fk81b2ptxpvv1u379': [['Given Name (Person)', 'Surname (Person)'], ['National ID (CID)']],   # Civil Registry
-    'grcuwcypq1b57t3gok64lb5y': [['Certificate Number']],                                               # Vital Statistics
-    'efagsc1pu1skj5dsihlhgwgh': [['Medical Record Number'], ['National ID (CID)']],                      # Healthcare
-    'jyrj97grypq4vaygtb6ptpjx': [['Student ID'], ['National ID (CID)']],                                 # Education
-    'a43d9tznni88fby8pm6ney0k': [['Employee Occupation'], ['National ID (CID)']],                        # Employment
-    'vkjjwzr31ny5l7yipjgj9ung': [['Filing ID']],                                                         # Tax and Revenue
-    'c7wvlsxiqbxfl7dy3vu1ojo6': [['Organization Name'], ['Business Registry Number']],                   # Business Registry
-    'qou3luv08dlyp11xjqtj7g9w': [['Parcel Number'], ['Address (Line 1)']],                               # Property Registry
-    'mnx9sdl6vsio9b38p7gpadfh': [['Vessel Name', 'Port Call ID'], ['Vessel Name']],                      # Maritime
-    'cx965fmjk0moaipkpmery29h': [['Activity Identification']],                                          # Law Enforcement
+    'm08y9e1rl63z28su94pe7g5j': [['Given Name (Person)', 'Surname (Person)'], ['National ID (CID)']],   # Civil Registry
+    'e4z2209nbdj5p6h9qv257r69': [['Certificate Number']],                                               # Vital Statistics
+    'vbdxo9umwo96bq4cqki2mapl': [['Medical Record Number'], ['National ID (CID)']],                      # Healthcare
+    'aqpeygeivxvuvttnkilo26nx': [['Student ID'], ['National ID (CID)']],                                 # Education
+    'ihhsx94h36cs2q0xjq7jvdzy': [['Employee Occupation'], ['National ID (CID)']],                        # Employment
+    'lhcva9bq5tvjguwonngcpykm': [['Filing ID']],                                                         # Tax and Revenue
+    'amb49w3f5lm1gse5y62l28ek': [['Organization Name'], ['Business Registry Number']],                   # Business Registry
+    'oeh091totqhpsqaxaeoachsx': [['Parcel Number'], ['Address (Line 1)']],                               # Property Registry
+    'mp716keaxwuvzx0vh3jsv7ef': [['Vessel Name', 'Port Call ID'], ['Vessel Name']],                      # Maritime
+    'deejscvh0t2rwqc78lhb9a7y': [['Activity Identification']],                                          # Law Enforcement
 }
 
 MAX_RECORDS = 150

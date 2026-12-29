@@ -42,10 +42,10 @@ CIVIL = f'{SDC4}i-civil000000000000000001'
 HEALTH = f'{SDC4}i-health00000000000000001'
 EMPLOY = f'{SDC4}i-employ00000000000000001'
 BIZ = f'{SDC4}i-biz00000000000000000001'
-DM_CIVIL = f'{SDC4}dm-vaya9g2fk81b2ptxpvv1u379'
-DM_HEALTH = f'{SDC4}dm-efagsc1pu1skj5dsihlhgwgh'
-DM_EMPLOY = f'{SDC4}dm-a43d9tznni88fby8pm6ney0k'
-DM_BIZ = f'{SDC4}dm-c7wvlsxiqbxfl7dy3vu1ojo6'
+DM_CIVIL = f'{SDC4}dm-m08y9e1rl63z28su94pe7g5j'
+DM_HEALTH = f'{SDC4}dm-vbdxo9umwo96bq4cqki2mapl'
+DM_EMPLOY = f'{SDC4}dm-ihhsx94h36cs2q0xjq7jvdzy'
+DM_BIZ = f'{SDC4}dm-amb49w3f5lm1gse5y62l28ek'
 
 
 def client():
@@ -61,8 +61,8 @@ def client():
                 {'inst': BIZ, 'label': 'Organization Name', 'v': 'Cordova Shipping'}],
         values=[{'a': CIVIL, 'la': 'National ID (CID)', 'mc': f'{SDC4}mc-fqp0tz4huaky1x4ube9aqoij', 'v': 'COR-AL01-271845'},
                 {'a': HEALTH, 'la': 'National ID (CID)', 'mc': f'{SDC4}mc-fqp0tz4huaky1x4ube9aqoij', 'v': 'COR-AL01-271845'},
-                {'a': BIZ, 'la': 'Business Registry Number', 'mc': f'{SDC4}mc-sw5pnp15ao9u4wgxhuwl5psl', 'v': 'BIZ-000573'},
-                {'a': EMPLOY, 'la': 'Business Registry Number', 'mc': f'{SDC4}mc-sw5pnp15ao9u4wgxhuwl5psl', 'v': 'BIZ-000573'},
+                {'a': BIZ, 'la': 'Business Registry Number', 'mc': f'{SDC4}mc-varefyvuymkkvomolxd2cm16', 'v': 'BIZ-000573'},
+                {'a': EMPLOY, 'la': 'Business Registry Number', 'mc': f'{SDC4}mc-varefyvuymkkvomolxd2cm16', 'v': 'BIZ-000573'},
                 {'a': CIVIL, 'la': 'City', 'mc': f'{SDC4}mc-hwhzdmk0gg8aytjiisot0aml', 'v': 'Campoluz'}],
         parties=[],
     )
@@ -75,7 +75,7 @@ class EntityGraphTests(SimpleTestCase):
         by = {n['iri']: n for n in g['nodes'] if n['type'] == 'record'}
         self.assertEqual(set(by), {CIVIL, HEALTH, EMPLOY, BIZ})
         self.assertEqual(by[CIVIL]['title'], 'Carlos Mendoza')
-        self.assertEqual(by[CIVIL]['console_url'], '/console/instance/vaya9g2fk81b2ptxpvv1u379/i-civil000000000000000001/')
+        self.assertEqual(by[CIVIL]['console_url'], '/console/instance/m08y9e1rl63z28su94pe7g5j/i-civil000000000000000001/')
         self.assertEqual(by[HEALTH]['status'], 'invalid')
         self.assertEqual(by[BIZ]['workbench_url'],
                          'http://wb.example:7200/graphs-visualizations?uri=' + BIZ.replace(':', '%3A').replace('/', '%2F'))
