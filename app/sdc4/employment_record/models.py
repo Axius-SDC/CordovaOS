@@ -26,7 +26,7 @@ class EmploymentRecordInstance(models.Model):
     XML is the authoritative data format. All data is stored as validated XML,
     with JSON extracted for efficient JSONB queries in PostgreSQL.
 
-    DM CT_ID: a43d9tznni88fby8pm6ney0k
+    DM CT_ID: ihhsx94h36cs2q0xjq7jvdzy
     """
 
     # ==========================================================================
@@ -128,7 +128,7 @@ class EmploymentRecordInstance(models.Model):
     # ==========================================================================
 
     # DM metadata - set at generation time, read-only at runtime
-    DM_CT_ID = 'a43d9tznni88fby8pm6ney0k'
+    DM_CT_ID = 'ihhsx94h36cs2q0xjq7jvdzy'
     DM_LABEL = 'EmploymentRecord'
 
     class Meta:
